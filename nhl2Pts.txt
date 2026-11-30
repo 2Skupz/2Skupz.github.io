@@ -11,19 +11,19 @@ SEATTLE                24    9   10    5    -4    23
 Calgary                28   10   15    3   -25    23
 Los Angeles            24    7   12    5    -8    19
 San Jose               29    5   15    9   -30    19
-Vancouver              28    3   21    4   -47    10
+Vancouver              29    3   21    5   -48    11
 
 --------------------------------------------------------------------------------
 Central                GP    W    L    T    GD   Pts
 --------------------------------------------------------------------------------
-Minnesota              28   17    4    7    35    41
+Minnesota              29   17    5    7    34    41
 Colorado               26   15    7    4    32    34
 Nashville              26   11    6    9     4    31
 St. Louis              27   12   10    5     3    29
 Winnipeg               28   11   10    7    -2    29
 Dallas                 26   10    8    8     8    28
 Utah                   28   11   11    6    -4    28
-Chicago                26    7   14    5   -29    19
+Chicago                27    8   14    5   -28    21
 
 --------------------------------------------------------------------------------
 Metropolitan           GP    W    L    T    GD   Pts
@@ -43,7 +43,7 @@ Atlantic               GP    W    L    T    GD   Pts
 Ottawa                 28   14    8    6    11    34
 Tampa Bay              26   14    8    4    11    32
 Florida                27   13    9    5     7    31
-Boston                 25   12    9    4    18    28
+Boston                 26   12    9    5    19    29
 Montreal               27    9    9    9    -5    27
 Buffalo                26    9   11    6    -9    24
 Toronto                28    9   14    5    -9    23

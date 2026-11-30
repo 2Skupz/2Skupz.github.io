@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-11-29 06:28",
-  "games_counted": 168,
+  "generated": "2026-11-30 06:28",
+  "games_counted": 178,
   "AFC": {
     "has_ties": false,
     "divisions": {
@@ -34,10 +34,10 @@
           "abbr": "LV",
           "name": "Las Vegas Raiders",
           "division": "West",
-          "tb_w": 6,
+          "tb_w": 7,
           "tb_t": 0,
-          "tb_l": 9,
-          "tb_pct": ".400",
+          "tb_l": 8,
+          "tb_pct": ".467",
           "rank": 3,
           "in_wc": false
         },
@@ -80,10 +80,10 @@
           "abbr": "CLE",
           "name": "Cleveland Browns",
           "division": "North",
-          "tb_w": 8,
+          "tb_w": 7,
           "tb_t": 0,
-          "tb_l": 7,
-          "tb_pct": ".533",
+          "tb_l": 8,
+          "tb_pct": ".467",
           "rank": 3,
           "in_wc": false
         },
@@ -128,10 +128,10 @@
           "abbr": "NYJ",
           "name": "New York Jets",
           "division": "East",
-          "tb_w": 5,
+          "tb_w": 6,
           "tb_t": 0,
-          "tb_l": 10,
-          "tb_pct": ".333",
+          "tb_l": 9,
+          "tb_pct": ".400",
           "rank": 3,
           "in_wc": false
         },
@@ -139,10 +139,10 @@
           "abbr": "MIA",
           "name": "Miami Dolphins",
           "division": "East",
-          "tb_w": 3,
+          "tb_w": 2,
           "tb_t": 0,
-          "tb_l": 12,
-          "tb_pct": ".200",
+          "tb_l": 13,
+          "tb_pct": ".133",
           "rank": 4,
           "in_wc": false
         }
@@ -273,18 +273,6 @@
         "in_wc": true
       },
       {
-        "abbr": "CLE",
-        "name": "Cleveland Browns",
-        "division": "North",
-        "tb_w": 8,
-        "tb_t": 0,
-        "tb_l": 7,
-        "tb_pct": ".533",
-        "wc_rank": 4,
-        "in_wc": false,
-        "tie_number": 4
-      },
-      {
         "abbr": "HOU",
         "name": "Houston Texans",
         "division": "South",
@@ -292,29 +280,41 @@
         "tb_t": 0,
         "tb_l": 7,
         "tb_pct": ".533",
-        "wc_rank": 5,
-        "in_wc": false,
-        "tie_number": 4
+        "wc_rank": 4,
+        "in_wc": false
       },
       {
         "abbr": "LV",
         "name": "Las Vegas Raiders",
         "division": "West",
-        "tb_w": 6,
+        "tb_w": 7,
         "tb_t": 0,
-        "tb_l": 9,
-        "tb_pct": ".400",
+        "tb_l": 8,
+        "tb_pct": ".467",
+        "wc_rank": 5,
+        "in_wc": false,
+        "tie_number": 4
+      },
+      {
+        "abbr": "CLE",
+        "name": "Cleveland Browns",
+        "division": "North",
+        "tb_w": 7,
+        "tb_t": 0,
+        "tb_l": 8,
+        "tb_pct": ".467",
         "wc_rank": 6,
-        "in_wc": false
+        "in_wc": false,
+        "tie_number": 4
       },
       {
         "abbr": "NYJ",
         "name": "New York Jets",
         "division": "East",
-        "tb_w": 5,
+        "tb_w": 6,
         "tb_t": 0,
-        "tb_l": 10,
-        "tb_pct": ".333",
+        "tb_l": 9,
+        "tb_pct": ".400",
         "wc_rank": 7,
         "in_wc": false
       },
@@ -327,20 +327,7 @@
         "tb_l": 12,
         "tb_pct": ".200",
         "wc_rank": 8,
-        "in_wc": false,
-        "tie_number": 5
-      },
-      {
-        "abbr": "MIA",
-        "name": "Miami Dolphins",
-        "division": "East",
-        "tb_w": 3,
-        "tb_t": 0,
-        "tb_l": 12,
-        "tb_pct": ".200",
-        "wc_rank": 9,
-        "in_wc": false,
-        "tie_number": 5
+        "in_wc": false
       },
       {
         "abbr": "IND",
@@ -350,9 +337,21 @@
         "tb_t": 0,
         "tb_l": 13,
         "tb_pct": ".133",
+        "wc_rank": 9,
+        "in_wc": false,
+        "tie_number": 5
+      },
+      {
+        "abbr": "MIA",
+        "name": "Miami Dolphins",
+        "division": "East",
+        "tb_w": 2,
+        "tb_t": 0,
+        "tb_l": 13,
+        "tb_pct": ".133",
         "wc_rank": 10,
         "in_wc": false,
-        "tie_number": 6
+        "tie_number": 5
       },
       {
         "abbr": "LAC",
@@ -364,7 +363,7 @@
         "tb_pct": ".133",
         "wc_rank": 11,
         "in_wc": false,
-        "tie_number": 6
+        "tie_number": 5
       },
       {
         "abbr": "TEN",
@@ -417,38 +416,27 @@
       },
       {
         "teams": [
-          "CLE",
-          "HOU"
+          "LV",
+          "CLE"
         ],
-        "record": "8-7",
+        "record": "7-8",
         "steps": [
-          "CLE over HOU on head-to-head (1-0)"
+          "LV over CLE on head-to-head (1-0)"
         ],
         "number": 4,
         "label": "AFC Wild Card"
       },
       {
         "teams": [
-          "BAL",
-          "MIA"
-        ],
-        "record": "3-12",
-        "steps": [
-          "BAL over MIA on conference record (2-5 vs. 1-6)"
-        ],
-        "number": 5,
-        "label": "AFC Wild Card"
-      },
-      {
-        "teams": [
           "IND",
+          "MIA",
           "LAC"
         ],
         "record": "2-13",
         "steps": [
-          "IND over LAC on conference record (2-6 vs. 1-6)"
+          "Record against each other: LAC 0-2, MIA 1-1, IND 2-0"
         ],
-        "number": 6,
+        "number": 5,
         "label": "AFC Wild Card"
       }
     ],
@@ -472,7 +460,7 @@
             "name": "Jacksonville Jaguars",
             "seed": 2
           },
-          "note": "JAX over PIT on conference record (6-2 vs. 4-3)"
+          "note": "JAX over PIT on conference record (7-2 vs. 4-3)"
         },
         {
           "teams": [
@@ -534,7 +522,7 @@
             "name": "New England Patriots",
             "seed": 1
           },
-          "note": "NE over KC on conference record (5-1 vs. 6-2)"
+          "note": "NE over KC on conference record (6-1 vs. 6-2)"
         },
         {
           "teams": [
@@ -554,7 +542,7 @@
             "name": "Buffalo Bills",
             "seed": 5
           },
-          "note": "BUF over JAX on conference record (7-1 vs. 6-2)"
+          "note": "BUF over JAX on conference record (7-1 vs. 7-2)"
         }
       ],
       "championship": [
@@ -627,10 +615,10 @@
           "abbr": "ARI",
           "name": "Arizona Cardinals",
           "division": "West",
-          "tb_w": 3,
+          "tb_w": 2,
           "tb_t": 0,
-          "tb_l": 12,
-          "tb_pct": ".200",
+          "tb_l": 13,
+          "tb_pct": ".133",
           "rank": 4,
           "in_wc": false
         }
@@ -673,10 +661,10 @@
           "abbr": "GB",
           "name": "Green Bay Packers",
           "division": "North",
-          "tb_w": 9,
+          "tb_w": 8,
           "tb_t": 0,
-          "tb_l": 6,
-          "tb_pct": ".600",
+          "tb_l": 7,
+          "tb_pct": ".533",
           "rank": 4,
           "in_wc": false
         }
@@ -686,25 +674,23 @@
           "abbr": "WAS",
           "name": "Washington Commanders",
           "division": "East",
-          "tb_w": 6,
+          "tb_w": 8,
           "tb_t": 0,
-          "tb_l": 9,
-          "tb_pct": ".400",
+          "tb_l": 7,
+          "tb_pct": ".533",
           "rank": 1,
-          "in_wc": false,
-          "tie_number": 1
+          "in_wc": false
         },
         {
           "abbr": "NYG",
           "name": "New York Giants",
           "division": "East",
-          "tb_w": 6,
+          "tb_w": 7,
           "tb_t": 0,
-          "tb_l": 9,
-          "tb_pct": ".400",
+          "tb_l": 8,
+          "tb_pct": ".467",
           "rank": 2,
-          "in_wc": false,
-          "tie_number": 1
+          "in_wc": false
         },
         {
           "abbr": "DAL",
@@ -721,10 +707,10 @@
           "abbr": "PHI",
           "name": "Philadelphia Eagles",
           "division": "East",
-          "tb_w": 1,
+          "tb_w": 2,
           "tb_t": 0,
-          "tb_l": 14,
-          "tb_pct": ".067",
+          "tb_l": 13,
+          "tb_pct": ".133",
           "rank": 4,
           "in_wc": false
         }
@@ -739,20 +725,7 @@
           "tb_l": 6,
           "tb_pct": ".600",
           "rank": 1,
-          "in_wc": false,
-          "tie_number": 2
-        },
-        {
-          "abbr": "ATL",
-          "name": "Atlanta Falcons",
-          "division": "South",
-          "tb_w": 9,
-          "tb_t": 0,
-          "tb_l": 6,
-          "tb_pct": ".600",
-          "rank": 2,
-          "in_wc": false,
-          "tie_number": 2
+          "in_wc": false
         },
         {
           "abbr": "TB",
@@ -762,8 +735,21 @@
           "tb_t": 0,
           "tb_l": 8,
           "tb_pct": ".467",
+          "rank": 2,
+          "in_wc": false,
+          "tie_number": 1
+        },
+        {
+          "abbr": "ATL",
+          "name": "Atlanta Falcons",
+          "division": "South",
+          "tb_w": 7,
+          "tb_t": 0,
+          "tb_l": 8,
+          "tb_pct": ".467",
           "rank": 3,
-          "in_wc": false
+          "in_wc": false,
+          "tie_number": 1
         },
         {
           "abbr": "NO",
@@ -813,10 +799,10 @@
         "abbr": "WAS",
         "name": "Washington Commanders",
         "division": "East",
-        "tb_w": 6,
+        "tb_w": 8,
         "tb_t": 0,
-        "tb_l": 9,
-        "tb_pct": ".400",
+        "tb_l": 7,
+        "tb_pct": ".533",
         "rank": 4
       }
     ],
@@ -842,7 +828,7 @@
         "tb_pct": ".733",
         "wc_rank": 2,
         "in_wc": true,
-        "tie_number": 3
+        "tie_number": 2
       },
       {
         "abbr": "DET",
@@ -854,31 +840,30 @@
         "tb_pct": ".733",
         "wc_rank": 3,
         "in_wc": true,
-        "tie_number": 3
-      },
-      {
-        "abbr": "ATL",
-        "name": "Atlanta Falcons",
-        "division": "South",
-        "tb_w": 9,
-        "tb_t": 0,
-        "tb_l": 6,
-        "tb_pct": ".600",
-        "wc_rank": 4,
-        "in_wc": false,
-        "tie_number": 4
+        "tie_number": 2
       },
       {
         "abbr": "GB",
         "name": "Green Bay Packers",
         "division": "North",
-        "tb_w": 9,
+        "tb_w": 8,
         "tb_t": 0,
-        "tb_l": 6,
-        "tb_pct": ".600",
+        "tb_l": 7,
+        "tb_pct": ".533",
+        "wc_rank": 4,
+        "in_wc": false
+      },
+      {
+        "abbr": "NYG",
+        "name": "New York Giants",
+        "division": "East",
+        "tb_w": 7,
+        "tb_t": 0,
+        "tb_l": 8,
+        "tb_pct": ".467",
         "wc_rank": 5,
         "in_wc": false,
-        "tie_number": 4
+        "tie_number": 3
       },
       {
         "abbr": "TB",
@@ -889,18 +874,20 @@
         "tb_l": 8,
         "tb_pct": ".467",
         "wc_rank": 6,
-        "in_wc": false
+        "in_wc": false,
+        "tie_number": 3
       },
       {
-        "abbr": "NYG",
-        "name": "New York Giants",
-        "division": "East",
-        "tb_w": 6,
+        "abbr": "ATL",
+        "name": "Atlanta Falcons",
+        "division": "South",
+        "tb_w": 7,
         "tb_t": 0,
-        "tb_l": 9,
-        "tb_pct": ".400",
+        "tb_l": 8,
+        "tb_pct": ".467",
         "wc_rank": 7,
-        "in_wc": false
+        "in_wc": false,
+        "tie_number": 3
       },
       {
         "abbr": "SEA",
@@ -914,18 +901,6 @@
         "in_wc": false
       },
       {
-        "abbr": "ARI",
-        "name": "Arizona Cardinals",
-        "division": "West",
-        "tb_w": 3,
-        "tb_t": 0,
-        "tb_l": 12,
-        "tb_pct": ".200",
-        "wc_rank": 9,
-        "in_wc": false,
-        "tie_number": 5
-      },
-      {
         "abbr": "DAL",
         "name": "Dallas Cowboys",
         "division": "East",
@@ -933,21 +908,32 @@
         "tb_t": 0,
         "tb_l": 12,
         "tb_pct": ".200",
-        "wc_rank": 10,
-        "in_wc": false,
-        "tie_number": 5
+        "wc_rank": 9,
+        "in_wc": false
       },
       {
         "abbr": "PHI",
         "name": "Philadelphia Eagles",
         "division": "East",
-        "tb_w": 1,
+        "tb_w": 2,
         "tb_t": 0,
-        "tb_l": 14,
-        "tb_pct": ".067",
+        "tb_l": 13,
+        "tb_pct": ".133",
+        "wc_rank": 10,
+        "in_wc": false,
+        "tie_number": 4
+      },
+      {
+        "abbr": "ARI",
+        "name": "Arizona Cardinals",
+        "division": "West",
+        "tb_w": 2,
+        "tb_t": 0,
+        "tb_l": 13,
+        "tb_pct": ".133",
         "wc_rank": 11,
         "in_wc": false,
-        "tie_number": 6
+        "tie_number": 4
       },
       {
         "abbr": "NO",
@@ -958,33 +944,20 @@
         "tb_l": 14,
         "tb_pct": ".067",
         "wc_rank": 12,
-        "in_wc": false,
-        "tie_number": 6
+        "in_wc": false
       }
     ],
     "ties": [
       {
         "teams": [
-          "WAS",
-          "NYG"
-        ],
-        "record": "6-9",
-        "steps": [
-          "WAS over NYG on head-to-head (1-0-1)"
-        ],
-        "number": 1,
-        "label": "NFC East"
-      },
-      {
-        "teams": [
-          "CAR",
+          "TB",
           "ATL"
         ],
-        "record": "9-6",
+        "record": "7-8",
         "steps": [
-          "CAR over ATL on head-to-head (1-0)"
+          "TB over ATL on head-to-head (1-0)"
         ],
-        "number": 2,
+        "number": 1,
         "label": "NFC South"
       },
       {
@@ -994,45 +967,35 @@
         ],
         "record": "11-4",
         "steps": [
-          "LAR over DET on strength of victory (28-44-2 vs. 31-52)"
+          "LAR over DET on strength of victory (31-46-2 vs. 34-55)"
+        ],
+        "number": 2,
+        "label": "NFC Wild Card"
+      },
+      {
+        "teams": [
+          "NYG",
+          "TB",
+          "ATL"
+        ],
+        "record": "7-8",
+        "steps": [
+          "Division rule: ATL ranked behind their division mate",
+          "NYG over TB on conference record (3-3-1 vs. 3-4)"
         ],
         "number": 3,
         "label": "NFC Wild Card"
       },
       {
         "teams": [
-          "ATL",
-          "GB"
+          "PHI",
+          "ARI"
         ],
-        "record": "9-6",
+        "record": "2-13",
         "steps": [
-          "ATL over GB on head-to-head (1-0)"
+          "PHI over ARI on conference record (2-6 vs. 2-7)"
         ],
         "number": 4,
-        "label": "NFC Wild Card"
-      },
-      {
-        "teams": [
-          "ARI",
-          "DAL"
-        ],
-        "record": "3-12",
-        "steps": [
-          "ARI over DAL on head-to-head (1-0)"
-        ],
-        "number": 5,
-        "label": "NFC Wild Card"
-      },
-      {
-        "teams": [
-          "PHI",
-          "NO"
-        ],
-        "record": "1-14",
-        "steps": [
-          "PHI over NO on conference record (2-6 vs. 1-5)"
-        ],
-        "number": 6,
         "label": "NFC Wild Card"
       }
     ],
@@ -1096,7 +1059,7 @@
             "name": "Chicago Bears",
             "seed": 5
           },
-          "note": "CHI over WAS on conference record (7-2 vs. 3-4-1)"
+          "note": "CHI over WAS on conference record (7-2 vs. 4-4-1)"
         }
       ],
       "divisional": [
@@ -1118,7 +1081,7 @@
             "name": "San Francisco 49ers",
             "seed": 1
           },
-          "note": "SF over DET on conference record (6-1 vs. 5-2)"
+          "note": "SF over DET on conference record (7-1 vs. 5-2)"
         },
         {
           "teams": [
@@ -1160,7 +1123,7 @@
             "name": "San Francisco 49ers",
             "seed": 1
           },
-          "note": "SF over CHI on conference record (6-1 vs. 7-2)"
+          "note": "SF over CHI on conference record (7-1 vs. 7-2)"
         }
       ],
       "champion": {
