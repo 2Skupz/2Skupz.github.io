@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-11-30 06:28",
-  "games_counted": 178,
+  "generated": "2026-12-01 06:28",
+  "games_counted": 179,
   "AFC": {
     "has_ties": false,
     "divisions": {
@@ -984,18 +984,18 @@
           "abbr": "CAR",
           "name": "Carolina Panthers",
           "division": "South",
-          "tb_w": 5,
+          "tb_w": 6,
           "tb_t": 0,
           "tb_l": 5,
-          "tb_pct": ".500",
-          "w": 5,
+          "tb_pct": ".545",
+          "w": 6,
           "l": 5,
           "t": 0,
-          "pct": ".500",
-          "div": "2-1",
-          "conf": "4-3",
-          "streak": "W2",
-          "diff": "-15",
+          "pct": ".545",
+          "div": "3-1",
+          "conf": "5-3",
+          "streak": "W3",
+          "diff": "+3",
           "rank": 1,
           "in_wc": false,
           "gb": "-"
@@ -1006,19 +1006,20 @@
           "division": "South",
           "tb_w": 3,
           "tb_t": 0,
-          "tb_l": 7,
-          "tb_pct": ".300",
+          "tb_l": 8,
+          "tb_pct": ".273",
           "w": 3,
-          "l": 7,
+          "l": 8,
           "t": 0,
-          "pct": ".300",
-          "div": "2-0",
-          "conf": "3-4",
-          "streak": "L2",
-          "diff": "+14",
+          "pct": ".273",
+          "div": "2-1",
+          "conf": "3-5",
+          "streak": "L3",
+          "diff": "-4",
           "rank": 2,
           "in_wc": false,
-          "gb": "2"
+          "tie_number": 2,
+          "gb": "3"
         },
         {
           "abbr": "ATL",
@@ -1039,7 +1040,7 @@
           "rank": 3,
           "in_wc": false,
           "tie_number": 2,
-          "gb": "2.5"
+          "gb": "3"
         },
         {
           "abbr": "NO",
@@ -1060,7 +1061,7 @@
           "rank": 4,
           "in_wc": false,
           "tie_number": 2,
-          "gb": "2.5"
+          "gb": "3"
         }
       ]
     },
@@ -1123,18 +1124,18 @@
         "abbr": "CAR",
         "name": "Carolina Panthers",
         "division": "South",
-        "tb_w": 5,
+        "tb_w": 6,
         "tb_t": 0,
         "tb_l": 5,
-        "tb_pct": ".500",
-        "w": 5,
+        "tb_pct": ".545",
+        "w": 6,
         "l": 5,
         "t": 0,
-        "pct": ".500",
-        "div": "2-1",
-        "conf": "4-3",
-        "streak": "W2",
-        "diff": "-15",
+        "pct": ".545",
+        "div": "3-1",
+        "conf": "5-3",
+        "streak": "W3",
+        "diff": "+3",
         "rank": 4
       }
     ],
@@ -1309,19 +1310,20 @@
         "division": "South",
         "tb_w": 3,
         "tb_t": 0,
-        "tb_l": 7,
-        "tb_pct": ".300",
+        "tb_l": 8,
+        "tb_pct": ".273",
         "w": 3,
-        "l": 7,
+        "l": 8,
         "t": 0,
-        "pct": ".300",
-        "div": "2-0",
-        "conf": "3-4",
-        "streak": "L2",
-        "diff": "+14",
+        "pct": ".273",
+        "div": "2-1",
+        "conf": "3-5",
+        "streak": "L3",
+        "diff": "-4",
         "wc_rank": 9,
         "in_wc": false,
-        "wcgb": "4.5"
+        "tie_number": 5,
+        "wcgb": "5"
       },
       {
         "abbr": "ATL",
@@ -1401,12 +1403,13 @@
       },
       {
         "teams": [
+          "TB",
           "ATL",
           "NO"
         ],
         "record": "3-8",
         "steps": [
-          "ATL over NO on head-to-head (1-0)"
+          "Record against each other: ATL 1-1, NO 0-2, TB 2-0"
         ],
         "number": 2,
         "label": "NFC South"
@@ -1437,11 +1440,13 @@
       },
       {
         "teams": [
+          "TB",
           "ATL",
           "NO"
         ],
         "record": "3-8",
         "steps": [
+          "Division rule: ATL/NO ranked behind their division mate",
           "Division rule: NO ranked behind their division mate"
         ],
         "number": 5,
