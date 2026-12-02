@@ -19,11 +19,6 @@ Sporting KC            34   7   5  22  26 -41
 
 MLS West Fixtures
 -----------------
-Saturday, November 28
-  Houston                3–2   San Jose
-Sunday, November 29
-  LAFC                   4–1   St. Louis
-  Portland               2–2   Dallas
 Thursday, December 03
   Dallas                 0–0   Portland
   St. Louis              vs    LAFC
@@ -52,10 +47,6 @@ Montreal               34   6   8  20  26 -32
 
 MLS East Fixtures
 -----------------
-Saturday, November 28
-  Charlotte              2–1   Chicago
-  Philadelphia           1–0   New England
-  Cincinnati             1–0   Nashville
 Thursday, December 03
   New England            vs    Philadelphia
   Inter Miami            0–0   Columbus
@@ -120,18 +111,19 @@ M'gladbach             11   1   2   8   5 -14
 
 Bundesliga Fixtures
 -------------------
-Saturday, November 28
-  FC Cologne             5–0   SV Elversberg
-  Hamburg SV             0–0   Bayern Munich
-  Mainz                  2–1   1. FC Union Berlin
-  SC Paderborn 07        8–1   Schalke 04
-  VfB Stuttgart          2–2   E. Frankfurt
 Sunday, November 29
   SC Freiburg            2–2   RB Leipzig
   TSG Hoffenheim         0–4   FC Augsburg
   Borussia Dortmund      1–2   Bayer Leverkusen
 Friday, December 04
   Bayern Munich          vs    SC Paderborn 07
+Saturday, December 05
+  1. FC Union Berlin     vs    Hamburg SV
+  Bayer Leverkusen       vs    M'gladbach
+  FC Augsburg            vs    FC Cologne
+  RB Leipzig             vs    Mainz
+  SC Freiburg            vs    TSG Hoffenheim
+  E. Frankfurt           vs    Werder Bremen
 
 
 Premier League
@@ -150,9 +142,9 @@ Everton                12   4   5   3  17  -2
 Chelsea                12   5   1   6  16  -1
 Newcastle United       12   4   4   4  16  -2
 Aston Villa            12   3   6   3  15  -3
+Coventry City          13   5   0   8  15  -9
 Nottingham Forest      12   3   3   6  12  -5
-Ipswich Town           12   3   3   6  12  -7
-Coventry City          12   4   0   8  12 -11
+Ipswich Town           13   3   3   7  12  -9
 Fulham                 12   2   5   5  11  -3
 Sunderland             12   2   3   7   9 -11
 Manchester United      12   1   5   6   8 -13
@@ -160,10 +152,6 @@ Crystal Palace         12   2   1   9   7 -16
 
 Premier League Fixtures
 -----------------------
-Saturday, November 28
-  Leeds United           3–0   Coventry City
-  Manchester United      0–4   Brentford
-  Ipswich Town           2–2   Aston Villa
 Sunday, November 29
   Everton                1–1   Liverpool
   Brighton & Hove Albion 0–1   Newcastle United
@@ -172,7 +160,7 @@ Sunday, November 29
   Sunderland             0–2   Tottenham Hotspur
   Arsenal                2–2   Manchester City
 Tuesday, December 01
-  Coventry City          vs    Ipswich Town
+  Coventry City          2–0   Ipswich Town
 Wednesday, December 02
   Chelsea                vs    Crystal Palace
   Hull City              vs    Nottingham Forest
@@ -184,6 +172,14 @@ Wednesday, December 02
   Newcastle United       vs    Manchester United
 Thursday, December 03
   Tottenham Hotspur      vs    Fulham
+Saturday, December 05
+  Chelsea                vs    Liverpool
+  AFC Bournemouth        vs    Hull City
+  Aston Villa            vs    Crystal Palace
+  Leeds United           vs    Ipswich Town
+  Manchester United      vs    Coventry City
+  Nottingham Forest      vs    Brighton & Hove Albion
+  Brentford              vs    Manchester City
 
 
 Ligue 1
@@ -210,18 +206,18 @@ Le Havre AC            12   0   2  10   2 -17
 
 Ligue 1 Fixtures
 ----------------
-Saturday, November 28
-  Angers                 2–5   Lens
-  Le Havre AC            1–3   Strasbourg
-  Le Mans                2–1   Lille
-  Nice                   4–1   Troyes
-  Paris S-G              2–0   Lorient
 Sunday, November 29
   AJ Auxerre             0–2   Marseille
   Toulouse               3–2   Stade Rennais
   Lyon                   1–3   AS Monaco
 Friday, December 04
   Toulouse               vs    Paris S-G
+Saturday, December 05
+  Lille                  vs    AJ Auxerre
+  AS Monaco              vs    Angers
+  Lens                   vs    Le Havre AC
+  Paris FC               vs    Le Mans
+  Strasbourg             vs    Lorient
 
 
 Serie A
@@ -250,10 +246,6 @@ Venezia                13   2   1  10   7 -17
 
 Serie A Fixtures
 ----------------
-Saturday, November 28
-  Frosinone              3–0   Parma
-  Torino                 1–2   Lazio
-  Internazionale         4–0   Genoa
 Sunday, November 29
   Udinese                1–0   Fiorentina
   Sassuolo               0–0   Napoli
@@ -264,6 +256,10 @@ Monday, November 30
   Cagliari               0–1   AC Milan
 Friday, December 04
   Bologna                vs    AS Roma
+Saturday, December 05
+  Monza                  vs    Como
+  Frosinone              vs    Internazionale
+  Napoli                 vs    Lecce
 
 
 La Liga
@@ -292,11 +288,6 @@ Málaga                 14   0   5   9   5 -16
 
 La Liga Fixtures
 ----------------
-Saturday, November 28
-  Real Betis             0–1   Rayo Vallecano
-  Málaga                 3–4   Athletic Club
-  Elche                  2–3   Atlético Madrid
-  Real Madrid            1–2   Alavés
 Sunday, November 29
   Valencia               1–1   Osasuna
   Deportivo              1–5   Barcelona
@@ -309,6 +300,11 @@ Wednesday, December 02
   Barcelona              vs    Atlético Madrid
 Friday, December 04
   Alavés                 vs    Espanyol
+Saturday, December 05
+  Racing Santander       vs    Deportivo
+  Rayo Vallecano         vs    Levante
+  Villarreal             vs    Real Sociedad
+  Barcelona              vs    Celta Vigo
 
 
 Scottish Premiership
@@ -329,12 +325,6 @@ Kilmarnock             15   3   3   9  12 -15
 
 Scottish Premiership Fixtures
 -----------------------------
-Saturday, November 28
-  Aberdeen               2–0   Dundee
-  Dundee United          2–7   St Johnstone
-  Rangers                2–1   Falkirk
-  St Mirren              1–4   Kilmarnock
-  Motherwell             3–0   Hibernian
 Sunday, November 29
   Heart of Midlothian    3–1   Celtic
 Wednesday, December 02
@@ -344,6 +334,12 @@ Wednesday, December 02
   Kilmarnock             vs    Hibernian
   Rangers                vs    Dundee United
   St Johnstone           vs    St Mirren
+Saturday, December 05
+  Aberdeen               vs    Dundee United
+  Celtic                 vs    St Johnstone
+  Dundee                 vs    Falkirk
+  Motherwell             vs    Kilmarnock
+  St Mirren              vs    Heart of Midlothian
 
 
 Liga MX
@@ -370,9 +366,6 @@ FC Juárez              17   3   3  11  12 -21
 
 Liga MX Fixtures
 ----------------
-Sunday, November 29
-  Atlas                  2–2   Toluca
-  América                0–2   Monterrey
 Monday, November 30
   Guadalajara            4–1   Pachuca
   Cruz Azul              2–2   León
@@ -464,4 +457,4 @@ ISR Hapoel Be'er            5   0   1   4   1  -8
 ARM Ararat-Armenia          5   0   0   5   0 -12
 
 
-Standings from ESPN.com 12.01.26
+Standings from ESPN.com 12.02.26
