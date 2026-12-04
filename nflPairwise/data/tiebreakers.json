@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-03 06:28",
-  "games_counted": 179,
+  "generated": "2026-12-04 06:28",
+  "games_counted": 180,
   "conferences": {
     "AFC": {
       "teams": [
@@ -73,9 +73,9 @@
           "abbr": "KC",
           "name": "Kansas City Chiefs",
           "division": "West",
-          "record": "8-3",
-          "pf": 281,
-          "pa": 176
+          "record": "9-3",
+          "pf": 298,
+          "pa": 186
         },
         {
           "abbr": "LAC",
@@ -1645,8 +1645,8 @@
             },
             {
               "step": "Common games",
-              "team1": "4-0",
-              "team2": "3-1",
+              "team1": "5-0",
+              "team2": "4-1",
               "applied": true,
               "winner": "DEN",
               "available": true,
@@ -3297,9 +3297,9 @@
           "abbr": "LAR",
           "name": "Los Angeles Rams",
           "division": "West",
-          "record": "7-4",
-          "pf": 274,
-          "pa": 200
+          "record": "7-5",
+          "pf": 284,
+          "pa": 217
         },
         {
           "abbr": "MIN",

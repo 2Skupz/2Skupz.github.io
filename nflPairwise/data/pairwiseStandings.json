@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-03 06:28",
-  "games_counted": 179,
+  "generated": "2026-12-04 06:28",
+  "games_counted": 180,
   "AFC": {
     "has_ties": false,
     "divisions": {
@@ -385,7 +385,7 @@
         ],
         "record": "11-4",
         "steps": [
-          "DEN over KC on common games (4-0 vs. 3-1)"
+          "DEN over KC on common games (5-0 vs. 4-1)"
         ],
         "number": 1,
         "label": "AFC West"

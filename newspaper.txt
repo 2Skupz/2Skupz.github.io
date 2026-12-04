@@ -34,16 +34,16 @@ Brighton & Hove Albion 13   7   2   4  26  10  16  23               Falkirk     
 AFC Bournemouth        13   6   4   3  20  15   5  22               St Johnstone           16   5   5   6  26  28  -2  20
 Brentford              13   5   6   2  25  12  13  21               Dundee United          15   5   5   5  23  27  -4  20
 Leeds United           13   5   5   3  17  11   6  20               Motherwell             16   4   5   7  20  24  -4  17
-Chelsea                13   6   1   6  24  24   0  19               Aberdeen               16   5   2   9  21  27  -6  17
-Newcastle United       13   5   4   4  18  19  -1  19               Hibernian              16   5   2   9  19  26  -7  17
-Hull City              13   4   6   3  17  14   3  18               Dundee                 16   5   2   9  20  30 -10  17
-Tottenham Hotspur      12   5   3   4  14  11   3  18               St Mirren              16   5   2   9  18  31 -13  17
+Tottenham Hotspur      13   5   4   4  15  12   3  19               Aberdeen               16   5   2   9  21  27  -6  17
+Chelsea                13   6   1   6  24  24   0  19               Hibernian              16   5   2   9  19  26  -7  17
+Newcastle United       13   5   4   4  18  19  -1  19               Dundee                 16   5   2   9  20  30 -10  17
+Hull City              13   4   6   3  17  14   3  18               St Mirren              16   5   2   9  18  31 -13  17
 Aston Villa            13   4   6   3  18  20  -2  18               Kilmarnock             16   3   3  10  20  36 -16  12
 Everton                13   4   5   4  14  17  -3  17               
 Coventry City          13   5   0   8  15  24  -9  15               
 Nottingham Forest      13   3   4   6  13  18  -5  13               
+Fulham                 13   2   6   5  13  16  -3  12               
 Ipswich Town           13   3   3   7  17  26  -9  12               
-Fulham                 12   2   5   5  12  15  -3  11               
 Sunderland             13   2   3   8   9  21 -12   9               
 Manchester United      13   1   5   7  15  29 -14   8               
 Crystal Palace         13   2   1  10  15  32 -17   7               
@@ -62,9 +62,9 @@ Wednesday, December 02                                                Falkirk   
   Brentford              1–1   Arsenal                                Celtic                 vs    St Johnstone
   Newcastle United       2–1   Manchester United                      Dundee                 vs    Falkirk
 Thursday, December 03                                                 Motherwell             vs    Kilmarnock
-  Tottenham Hotspur      vs    Fulham                                 St Mirren              vs    Heart of Midlothian
-Saturday, December 05                                               
-  Chelsea                vs    Liverpool                            
+  Tottenham Hotspur      1–1   Fulham                                 St Mirren              vs    Heart of Midlothian
+Saturday, December 05                                               Monday, December 07
+  Chelsea                vs    Liverpool                              Hibernian              vs    Rangers
   AFC Bournemouth        vs    Hull City                            
   Aston Villa            vs    Crystal Palace                       
   Leeds United           vs    Ipswich Town                         
@@ -101,23 +101,23 @@ Málaga                 14   0   5   9  12  28 -16   5               Venezia    
 
 La Liga Fixtures                                                    Serie A Fixtures
 ----------------                                                    ----------------
-Monday, November 30                                                 Monday, November 30
-  Espanyol               0–0   Getafe                                 Lecce                  1–2   Atalanta
-Wednesday, December 02                                                Cagliari               0–1   AC Milan
-  Real Sociedad          0–4   Real Madrid                          Friday, December 04
-  Barcelona              2–1   Atlético Madrid                        Bologna                vs    AS Roma
-Friday, December 04                                                 Saturday, December 05
-  Alavés                 vs    Espanyol                               Monza                  vs    Como
-Saturday, December 05                                                 Frosinone              vs    Internazionale
-  Racing Santander       vs    Deportivo                              Napoli                 vs    Lecce
-  Rayo Vallecano         vs    Levante                              Sunday, December 06
-  Villarreal             vs    Real Sociedad                          Genoa                  vs    Torino
-  Barcelona              vs    Celta Vigo                             Lazio                  vs    Atalanta
-Sunday, December 06                                                   Juventus               vs    Udinese
-  Osasuna                vs    Elche                                  AC Milan               vs    Parma
-  Athletic Club          vs    Real Madrid                          
-  Getafe                 vs    Valencia                             
+Wednesday, December 02                                              Friday, December 04
+  Real Sociedad          0–4   Real Madrid                            Bologna                vs    AS Roma
+  Barcelona              2–1   Atlético Madrid                      Saturday, December 05
+Friday, December 04                                                   Monza                  vs    Como
+  Alavés                 vs    Espanyol                               Frosinone              vs    Internazionale
+Saturday, December 05                                                 Napoli                 vs    Lecce
+  Racing Santander       vs    Deportivo                            Sunday, December 06
+  Rayo Vallecano         vs    Levante                                Genoa                  vs    Torino
+  Villarreal             vs    Real Sociedad                          Lazio                  vs    Atalanta
+  Barcelona              vs    Celta Vigo                             Juventus               vs    Udinese
+Sunday, December 06                                                   AC Milan               vs    Parma
+  Osasuna                vs    Elche                                Monday, December 07
+  Athletic Club          vs    Real Madrid                            Venezia                vs    Sassuolo
+  Getafe                 vs    Valencia                               Fiorentina             vs    Cagliari
   Atlético Madrid        vs    Real Betis                           
+Monday, December 07                                                 
+  Sevilla                vs    Málaga                               
 
 Bundesliga                                                          Ligue 1
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
@@ -181,9 +181,11 @@ Degerfors IF           30   5   6  19  23  50 -27  21               Necaxa      
                                                                     Thursday, December 03
                                                                       Toluca                 2–1   Cruz Azul
                                                                     Friday, December 04
-                                                                      Monterrey              vs    Guadalajara
+                                                                      Monterrey              0–0   Guadalajara
                                                                     Sunday, December 06
                                                                       Cruz Azul              vs    Toluca
+                                                                    Monday, December 07
+                                                                      Guadalajara            vs    Monterrey
 
 
 
@@ -227,4 +229,4 @@ CZE Slavia Prague           5   0   1   4   5  10  -5   1           ISR Hapoel B
 SVK Slovan Bratislava       5   0   0   5   1  19 -18   0           ARM Ararat-Armenia          5   0   0   5   4  16 -12   0
 
 
-Standings from ESPN.com 12.03.26
+Standings from ESPN.com 12.04.26

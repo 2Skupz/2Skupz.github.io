@@ -124,16 +124,16 @@ Brighton & Hove Albion 13   7   2   4  23  16
 AFC Bournemouth        13   6   4   3  22   5
 Brentford              13   5   6   2  21  13
 Leeds United           13   5   5   3  20   6
+Tottenham Hotspur      13   5   4   4  19   3
 Chelsea                13   6   1   6  19   0
 Newcastle United       13   5   4   4  19  -1
 Hull City              13   4   6   3  18   3
-Tottenham Hotspur      12   5   3   4  18   3
 Aston Villa            13   4   6   3  18  -2
 Everton                13   4   5   4  17  -3
 Coventry City          13   5   0   8  15  -9
 Nottingham Forest      13   3   4   6  13  -5
+Fulham                 13   2   6   5  12  -3
 Ipswich Town           13   3   3   7  12  -9
-Fulham                 12   2   5   5  11  -3
 Sunderland             13   2   3   8   9 -12
 Manchester United      13   1   5   7   8 -14
 Crystal Palace         13   2   1  10   7 -17
@@ -152,7 +152,7 @@ Wednesday, December 02
   Brentford              1–1   Arsenal
   Newcastle United       2–1   Manchester United
 Thursday, December 03
-  Tottenham Hotspur      vs    Fulham
+  Tottenham Hotspur      1–1   Fulham
 Saturday, December 05
   Chelsea                vs    Liverpool
   AFC Bournemouth        vs    Hull City
@@ -231,9 +231,6 @@ Venezia                13   2   1  10   7 -17
 
 Serie A Fixtures
 ----------------
-Monday, November 30
-  Lecce                  1–2   Atalanta
-  Cagliari               0–1   AC Milan
 Friday, December 04
   Bologna                vs    AS Roma
 Saturday, December 05
@@ -245,6 +242,9 @@ Sunday, December 06
   Lazio                  vs    Atalanta
   Juventus               vs    Udinese
   AC Milan               vs    Parma
+Monday, December 07
+  Venezia                vs    Sassuolo
+  Fiorentina             vs    Cagliari
 
 
 La Liga
@@ -273,8 +273,6 @@ Málaga                 14   0   5   9   5 -16
 
 La Liga Fixtures
 ----------------
-Monday, November 30
-  Espanyol               0–0   Getafe
 Wednesday, December 02
   Real Sociedad          0–4   Real Madrid
   Barcelona              2–1   Atlético Madrid
@@ -290,6 +288,8 @@ Sunday, December 06
   Athletic Club          vs    Real Madrid
   Getafe                 vs    Valencia
   Atlético Madrid        vs    Real Betis
+Monday, December 07
+  Sevilla                vs    Málaga
 
 
 Scottish Premiership
@@ -323,6 +323,8 @@ Saturday, December 05
   Dundee                 vs    Falkirk
   Motherwell             vs    Kilmarnock
   St Mirren              vs    Heart of Midlothian
+Monday, December 07
+  Hibernian              vs    Rangers
 
 
 Liga MX
@@ -352,9 +354,11 @@ Liga MX Fixtures
 Thursday, December 03
   Toluca                 2–1   Cruz Azul
 Friday, December 04
-  Monterrey              vs    Guadalajara
+  Monterrey              0–0   Guadalajara
 Sunday, December 06
   Cruz Azul              vs    Toluca
+Monday, December 07
+  Guadalajara            vs    Monterrey
 
 
 Champions League
@@ -439,4 +443,4 @@ ISR Hapoel Be'er            5   0   1   4   1  -8
 ARM Ararat-Armenia          5   0   0   5   0 -12
 
 
-Standings from ESPN.com 12.03.26
+Standings from ESPN.com 12.04.26

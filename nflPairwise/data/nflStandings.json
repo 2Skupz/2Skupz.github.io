@@ -1,11 +1,31 @@
 {
   "season": 2026,
-  "generated": "2026-12-03 06:28",
-  "games_counted": 179,
+  "generated": "2026-12-04 06:28",
+  "games_counted": 180,
   "AFC": {
     "has_ties": false,
     "divisions": {
       "West": [
+        {
+          "abbr": "KC",
+          "name": "Kansas City Chiefs",
+          "division": "West",
+          "tb_w": 9,
+          "tb_t": 0,
+          "tb_l": 3,
+          "tb_pct": ".750",
+          "w": 9,
+          "l": 3,
+          "t": 0,
+          "pct": ".750",
+          "div": "3-1",
+          "conf": "6-2",
+          "streak": "W1",
+          "diff": "+112",
+          "rank": 1,
+          "in_wc": false,
+          "gb": "-"
+        },
         {
           "abbr": "DEN",
           "name": "Denver Broncos",
@@ -22,31 +42,9 @@
           "conf": "4-2",
           "streak": "L1",
           "diff": "+4",
-          "rank": 1,
-          "in_wc": false,
-          "tie_number": 1,
-          "gb": "-"
-        },
-        {
-          "abbr": "KC",
-          "name": "Kansas City Chiefs",
-          "division": "West",
-          "tb_w": 8,
-          "tb_t": 0,
-          "tb_l": 3,
-          "tb_pct": ".727",
-          "w": 8,
-          "l": 3,
-          "t": 0,
-          "pct": ".727",
-          "div": "3-1",
-          "conf": "6-2",
-          "streak": "L1",
-          "diff": "+105",
           "rank": 2,
           "in_wc": true,
-          "tie_number": 1,
-          "gb": "-"
+          "gb": "0.5"
         },
         {
           "abbr": "LV",
@@ -66,7 +64,7 @@
           "diff": "-49",
           "rank": 3,
           "in_wc": false,
-          "gb": "3.5"
+          "gb": "4"
         },
         {
           "abbr": "LAC",
@@ -86,7 +84,7 @@
           "diff": "-123",
           "rank": 4,
           "in_wc": false,
-          "gb": "7"
+          "gb": "7.5"
         }
       ],
       "North": [
@@ -356,42 +354,22 @@
         "rank": 1
       },
       {
-        "abbr": "DEN",
-        "name": "Denver Broncos",
+        "abbr": "KC",
+        "name": "Kansas City Chiefs",
         "division": "West",
-        "tb_w": 8,
+        "tb_w": 9,
         "tb_t": 0,
         "tb_l": 3,
-        "tb_pct": ".727",
-        "w": 8,
+        "tb_pct": ".750",
+        "w": 9,
         "l": 3,
         "t": 0,
-        "pct": ".727",
+        "pct": ".750",
         "div": "3-1",
-        "conf": "4-2",
-        "streak": "L1",
-        "diff": "+4",
-        "rank": 2,
-        "tie_number": 2
-      },
-      {
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals",
-        "division": "North",
-        "tb_w": 8,
-        "tb_t": 0,
-        "tb_l": 3,
-        "tb_pct": ".727",
-        "w": 8,
-        "l": 3,
-        "t": 0,
-        "pct": ".727",
-        "div": "2-1",
-        "conf": "5-2",
+        "conf": "6-2",
         "streak": "W1",
-        "diff": "+93",
-        "rank": 3,
-        "tie_number": 2
+        "diff": "+112",
+        "rank": 2
       },
       {
         "abbr": "JAX",
@@ -409,14 +387,33 @@
         "conf": "7-2",
         "streak": "W1",
         "diff": "+137",
+        "rank": 3,
+        "tie_number": 1
+      },
+      {
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals",
+        "division": "North",
+        "tb_w": 8,
+        "tb_t": 0,
+        "tb_l": 3,
+        "tb_pct": ".727",
+        "w": 8,
+        "l": 3,
+        "t": 0,
+        "pct": ".727",
+        "div": "2-1",
+        "conf": "5-2",
+        "streak": "W1",
+        "diff": "+93",
         "rank": 4,
-        "tie_number": 2
+        "tie_number": 1
       }
     ],
     "wildcard": [
       {
-        "abbr": "KC",
-        "name": "Kansas City Chiefs",
+        "abbr": "DEN",
+        "name": "Denver Broncos",
         "division": "West",
         "tb_w": 8,
         "tb_t": 0,
@@ -427,9 +424,9 @@
         "t": 0,
         "pct": ".727",
         "div": "3-1",
-        "conf": "6-2",
+        "conf": "4-2",
         "streak": "L1",
-        "diff": "+105",
+        "diff": "+4",
         "wc_rank": 1,
         "in_wc": true,
         "wcgb": "-"
@@ -472,7 +469,7 @@
         "diff": "+4",
         "wc_rank": 3,
         "in_wc": true,
-        "tie_number": 3,
+        "tie_number": 2,
         "wcgb": "2"
       },
       {
@@ -493,7 +490,7 @@
         "diff": "-35",
         "wc_rank": 4,
         "in_wc": false,
-        "tie_number": 3,
+        "tie_number": 2,
         "wcgb": "2"
       },
       {
@@ -554,7 +551,7 @@
         "diff": "-46",
         "wc_rank": 7,
         "in_wc": false,
-        "tie_number": 4,
+        "tie_number": 3,
         "wcgb": "4.5"
       },
       {
@@ -575,7 +572,7 @@
         "diff": "-55",
         "wc_rank": 8,
         "in_wc": false,
-        "tie_number": 4,
+        "tie_number": 3,
         "wcgb": "4.5"
       },
       {
@@ -616,7 +613,7 @@
         "diff": "-104",
         "wc_rank": 10,
         "in_wc": false,
-        "tie_number": 5,
+        "tie_number": 4,
         "wcgb": "7"
       },
       {
@@ -637,7 +634,7 @@
         "diff": "-123",
         "wc_rank": 11,
         "in_wc": false,
-        "tie_number": 5,
+        "tie_number": 4,
         "wcgb": "7"
       },
       {
@@ -658,35 +655,21 @@
         "diff": "-110",
         "wc_rank": 12,
         "in_wc": false,
-        "tie_number": 5,
+        "tie_number": 4,
         "wcgb": "7"
       }
     ],
     "ties": [
       {
         "teams": [
-          "DEN",
-          "KC"
+          "JAX",
+          "CIN"
         ],
         "record": "8-3",
         "steps": [
-          "DEN over KC on common games (4-0 vs. 3-1)"
+          "JAX over CIN on head-to-head (1-0)"
         ],
         "number": 1,
-        "label": "AFC West"
-      },
-      {
-        "teams": [
-          "DEN",
-          "CIN",
-          "JAX"
-        ],
-        "record": "8-3",
-        "steps": [
-          "Record against each other: DEN 1-1, CIN 1-1, JAX 1-1",
-          "No separation among DEN/CIN/JAX; listed in standing order"
-        ],
-        "number": 2,
         "label": "AFC Division Leaders"
       },
       {
@@ -698,7 +681,7 @@
         "steps": [
           "NE over CLE on conference record (6-1 vs. 4-4)"
         ],
-        "number": 3,
+        "number": 2,
         "label": "AFC Wild Card"
       },
       {
@@ -710,7 +693,7 @@
         "steps": [
           "NYJ over BAL on conference record (4-5 vs. 2-6)"
         ],
-        "number": 4,
+        "number": 3,
         "label": "AFC Wild Card"
       },
       {
@@ -723,7 +706,7 @@
         "steps": [
           "Record against each other: LAC 1-1, MIA 2-0, TEN 0-2"
         ],
-        "number": 5,
+        "number": 4,
         "label": "AFC Wild Card"
       }
     ]
@@ -758,19 +741,19 @@
           "division": "West",
           "tb_w": 7,
           "tb_t": 0,
-          "tb_l": 4,
-          "tb_pct": ".636",
+          "tb_l": 5,
+          "tb_pct": ".583",
           "w": 7,
-          "l": 4,
+          "l": 5,
           "t": 0,
-          "pct": ".636",
+          "pct": ".583",
           "div": "1-2",
           "conf": "5-2",
-          "streak": "W5",
-          "diff": "+74",
+          "streak": "L1",
+          "diff": "+67",
           "rank": 2,
           "in_wc": true,
-          "gb": "3"
+          "gb": "3.5"
         },
         {
           "abbr": "SEA",
@@ -1188,19 +1171,19 @@
         "division": "West",
         "tb_w": 7,
         "tb_t": 0,
-        "tb_l": 4,
-        "tb_pct": ".636",
+        "tb_l": 5,
+        "tb_pct": ".583",
         "w": 7,
-        "l": 4,
+        "l": 5,
         "t": 0,
-        "pct": ".636",
+        "pct": ".583",
         "div": "1-2",
         "conf": "5-2",
-        "streak": "W5",
-        "diff": "+74",
+        "streak": "L1",
+        "diff": "+67",
         "wc_rank": 3,
         "in_wc": true,
-        "wcgb": "1"
+        "wcgb": "1.5"
       },
       {
         "abbr": "GB",
