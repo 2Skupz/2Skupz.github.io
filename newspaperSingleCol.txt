@@ -20,8 +20,8 @@ Sporting KC            34   7   5  22  26 -41
 MLS West Fixtures
 -----------------
 Sunday, December 06
-  Dallas                 vs    St. Louis
-  Vancouver Whitecaps    vs    San Jose
+  Dallas                 0–2   St. Louis
+  Vancouver Whitecaps    4–2   San Jose
 
 
 MLS East
@@ -47,7 +47,7 @@ MLS East Fixtures
 -----------------
 Sunday, December 06
   New England            2–1   Columbus
-  Charlotte              vs    Cincinnati
+  Charlotte              3–1   Cincinnati
 
 
 Allsvenskan
@@ -74,22 +74,22 @@ Degerfors IF           30   5   6  19  21 -27
 Bundesliga
 ----------
 Squad                  MP   W   D   L  Pt  GD
+Borussia Dortmund      12   8   3   1  27  10
 Bayern Munich          12   7   5   0  26  21
 Bayer Leverkusen       12   8   1   3  25  10
 SC Freiburg            12   7   3   2  24  11
-Borussia Dortmund      11   7   3   1  24   9
 RB Leipzig             12   7   1   4  22  16
 Werder Bremen          12   5   4   3  19   5
 E. Frankfurt           12   5   4   3  19  -3
 FC Augsburg            12   5   3   4  18   8
 Mainz                  12   5   1   6  16   0
+SV Elversberg          12   5   1   6  16  -4
 Hamburg SV             12   5   1   6  16 -13
-VfB Stuttgart          11   4   2   5  14   0
+VfB Stuttgart          12   4   2   6  14  -3
 FC Cologne             12   3   4   5  13  -1
 SC Paderborn 07        12   3   4   5  13  -1
 TSG Hoffenheim         12   4   1   7  13  -6
-SV Elversberg          11   4   1   6  13  -7
-Schalke 04             11   1   4   6   7 -13
+Schalke 04             12   1   4   7   7 -14
 1. FC Union Berlin     12   1   4   7   7 -20
 M'gladbach             12   1   2   9   5 -16
 
@@ -105,14 +105,14 @@ Saturday, December 05
   SC Freiburg            1–1   TSG Hoffenheim
   E. Frankfurt           2–1   Werder Bremen
 Sunday, December 06
-  Schalke 04             vs    Borussia Dortmund
-  SV Elversberg          vs    VfB Stuttgart
+  Schalke 04             0–1   Borussia Dortmund
+  SV Elversberg          5–2   VfB Stuttgart
 
 
 Premier League
 --------------
 Squad                  MP   W   D   L  Pt  GD
-Arsenal                13   9   3   1  30  10
+Arsenal                14   9   4   1  31  10
 Manchester City        14   8   3   3  27  10
 Liverpool              14   7   4   3  25   6
 Brighton & Hove Albion 14   7   3   4  24  16
@@ -121,22 +121,20 @@ Brentford              14   5   7   2  22  13
 Chelsea                14   7   1   6  22   3
 AFC Bournemouth        14   6   4   4  22   3
 Hull City              14   5   6   3  21   5
-Tottenham Hotspur      13   5   4   4  19   3
-Newcastle United       13   5   4   4  19  -1
+Tottenham Hotspur      14   5   5   4  20   3
 Aston Villa            14   4   7   3  19  -2
-Everton                13   4   5   4  17  -3
+Newcastle United       14   5   4   5  19  -2
+Everton                14   4   6   4  18  -3
 Coventry City          14   5   0   9  15 -11
 Nottingham Forest      14   3   5   6  14  -5
-Fulham                 13   2   6   5  12  -3
+Fulham                 14   2   7   5  13  -3
 Ipswich Town           14   3   3   8  12 -10
+Sunderland             14   3   3   8  12 -11
 Manchester United      14   2   5   7  11 -12
-Sunderland             13   2   3   8   9 -12
 Crystal Palace         14   2   2  10   8 -17
 
 Premier League Fixtures
 -----------------------
-Thursday, December 03
-  Tottenham Hotspur      1–1   Fulham
 Saturday, December 05
   Chelsea                3–0   Liverpool
   AFC Bournemouth        0–2   Hull City
@@ -146,30 +144,30 @@ Saturday, December 05
   Nottingham Forest      0–0   Brighton & Hove Albion
   Brentford              1–1   Manchester City
 Sunday, December 06
-  Everton                vs    Fulham
-  Newcastle United       vs    Sunderland
-  Tottenham Hotspur      vs    Arsenal
+  Everton                2–2   Fulham
+  Newcastle United       0–1   Sunderland
+  Tottenham Hotspur      1–1   Arsenal
 
 
 Ligue 1
 -------
 Squad                  MP   W   D   L  Pt  GD
 Paris S-G              13  10   2   1  32  17
+Marseille              13   8   0   5  24  10
 Paris FC               13   7   3   3  24  10
+Lyon                   13   7   2   4  23   6
 AS Monaco              13   6   5   2  23   5
 Lille                  13   6   4   3  22   5
-Marseille              12   7   0   5  21   9
-Brest                  12   6   3   3  21   8
-Nice                   12   6   2   4  20   5
-Lyon                   12   6   2   4  20   5
+Brest                  13   6   3   4  21   7
+Nice                   13   6   2   5  20   4
+Stade Rennais          13   6   2   5  20   0
 Lorient                13   5   4   4  19   1
 Lens                   13   5   2   6  17   4
 Toulouse               13   4   5   4  17   0
-Stade Rennais          12   5   2   5  17  -1
 Le Mans                13   3   6   4  15  -5
 Strasbourg             13   4   1   8  13  -5
 AJ Auxerre             13   3   3   7  12 -13
-Troyes                 12   3   2   7  11 -11
+Troyes                 13   3   2   8  11 -12
 Angers                 13   2   2   9   8 -18
 Le Havre AC            13   1   2  10   5 -16
 
@@ -184,33 +182,33 @@ Saturday, December 05
   Paris FC               0–0   Le Mans
   Strasbourg             0–2   Lorient
 Sunday, December 06
-  Troyes                 vs    Lyon
-  Stade Rennais          vs    Brest
-  Marseille              vs    Nice
+  Troyes                 1–2   Lyon
+  Stade Rennais          4–3   Brest
+  Marseille              1–0   Nice
 
 
 Serie A
 -------
 Squad                  MP   W   D   L  Pt  GD
-Lazio                  13  11   2   0  35  20
+Lazio                  14  11   3   0  36  20
 AS Roma                14  10   3   1  33  28
 Internazionale         14  10   3   1  33  19
-AC Milan               13   9   3   1  30  15
+AC Milan               14  10   3   1  33  16
 Como                   14   9   2   3  29  11
 Frosinone              14   7   3   4  24   8
+Juventus               14   7   3   4  24   8
 Bologna                14   6   4   4  22   3
-Juventus               13   6   3   4  21   4
 Napoli                 14   5   4   5  19   4
-Atalanta               13   5   3   5  18  -2
-Genoa                  13   5   1   7  16  -7
+Atalanta               14   5   4   5  19  -2
+Genoa                  14   5   2   7  17  -7
 Cagliari               13   5   1   7  16  -8
-Torino                 13   4   2   7  14  -4
+Torino                 14   4   3   7  15  -4
 Monza                  14   4   1   9  13  -7
 Lecce                  14   4   1   9  13 -13
 Fiorentina             13   2   3   8   9 -12
-Udinese                13   2   3   8   9 -12
 Sassuolo               13   2   3   8   9 -15
-Parma                  13   2   2   9   8 -15
+Udinese                14   2   3   9   9 -16
+Parma                  14   2   2  10   8 -16
 Venezia                13   2   1  10   7 -17
 
 Serie A Fixtures
@@ -222,10 +220,10 @@ Saturday, December 05
   Frosinone              4–4   Internazionale
   Napoli                 0–1   Lecce
 Sunday, December 06
-  Genoa                  2–1   Torino
-  Lazio                  vs    Atalanta
-  Juventus               vs    Udinese
-  AC Milan               vs    Parma
+  Genoa                  2–2   Torino
+  Lazio                  2–2   Atalanta
+  Juventus               4–0   Udinese
+  AC Milan               1–0   Parma
 Monday, December 07
   Venezia                vs    Sassuolo
   Fiorentina             vs    Cagliari
@@ -235,24 +233,24 @@ La Liga
 -------
 Squad                  MP   W   D   L  Pt  GD
 Barcelona              16  15   0   1  45  44
-Real Madrid            15  12   0   3  36  25
-Atlético Madrid        15  11   1   3  34  16
-Real Betis             14   8   3   3  27   4
+Real Madrid            16  12   1   3  37  25
+Atlético Madrid        16  11   1   4  34  15
+Real Betis             15   9   3   3  30   5
 Sevilla                14   6   4   4  22   0
 Real Sociedad          16   7   1   8  22  -8
 Villarreal             15   6   3   6  21   4
+Athletic Club          14   5   5   4  20   4
 Alavés                 15   5   5   5  20   1
 Racing Santander       15   6   2   7  20 -11
-Athletic Club          13   5   4   4  19   4
+Osasuna                15   5   4   6  19  -8
 Deportivo              15   4   6   5  18  -4
 Rayo Vallecano         14   5   3   6  18  -5
 Espanyol               15   4   5   6  17   0
-Osasuna                14   4   4   6  16 -10
+Valencia               15   4   4   7  16  -8
 Celta Vigo             15   2   7   6  13  -5
-Valencia               14   3   4   7  13 -11
-Getafe                 14   3   4   7  13 -13
+Getafe                 15   3   4   8  13 -16
 Levante                15   2   6   7  12  -8
-Elche                  14   2   5   7  11  -7
+Elche                  15   2   5   8  11  -9
 Málaga                 14   0   5   9   5 -16
 
 La Liga Fixtures
@@ -265,10 +263,10 @@ Saturday, December 05
   Villarreal             3–1   Real Sociedad
   Barcelona              4–1   Celta Vigo
 Sunday, December 06
-  Osasuna                0–0   Elche
-  Athletic Club          vs    Real Madrid
-  Getafe                 vs    Valencia
-  Atlético Madrid        vs    Real Betis
+  Osasuna                2–0   Elche
+  Athletic Club          1–1   Real Madrid
+  Getafe                 0–3   Valencia
+  Atlético Madrid        5–6   Real Betis
 Monday, December 07
   Sevilla                vs    Málaga
 Wednesday, December 09
@@ -327,12 +325,10 @@ FC Juárez              17   3   3  11  12 -21
 
 Liga MX Fixtures
 ----------------
-Friday, December 04
-  Monterrey              0–0   Guadalajara
 Sunday, December 06
   Cruz Azul              2–0   Toluca
 Monday, December 07
-  Guadalajara            vs    Monterrey
+  Guadalajara            1–1   Monterrey
 
 
 Champions League
@@ -439,5 +435,27 @@ POL Lech Poznan             5   0   2   3   2 -10
 ISR Hapoel Be'er            5   0   1   4   1  -8
 ARM Ararat-Armenia          5   0   0   5   0 -12
 
+Europa League Fixtures
+----------------------
+Thursday, December 10
+  Anderlecht             vs    TSG Hoffenheim
+  Ararat-Armenia         vs    NEC Nijmegen
+  AZ Alkmaar             vs    SK Sturm Graz
+  Hapoel Be'er           vs    Juventus
+  Jagiellonia Bialystok  vs    Crystal Palace
+  Marseille              vs    Celta Vigo
+  NK Celje               vs    Olympiacos
+  Omonia Nicosia         vs    Celtic
+  Stade Rennais          vs    Dinamo Zagreb
+  AC Milan               vs    Sunderland
+  AFC Bournemouth        vs    Viktoria Plzen
+  Bayer Leverkusen       vs    Besiktas
+  Benfica                vs    OFI Crete
+  Lech Poznan            vs    Ferencvaros
+  Levski Sofia           vs    Lillestrom
+  Lyon                   vs    Union St.-Gilloise
+  RB Salzburg            vs    Sparta Prague
+  Real Sociedad          vs    Torreense
 
-Standings from ESPN.com 12.06.26
+
+Standings from ESPN.com 12.07.26
