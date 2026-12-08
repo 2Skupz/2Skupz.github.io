@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-07 06:28",
-  "games_counted": 192,
+  "generated": "2026-12-08 06:28",
+  "games_counted": 193,
   "AFC": {
     "has_ties": false,
     "divisions": {
@@ -619,10 +619,10 @@
           "abbr": "SEA",
           "name": "Seattle Seahawks",
           "division": "West",
-          "tb_w": 5,
+          "tb_w": 7,
           "tb_t": 0,
-          "tb_l": 10,
-          "tb_pct": ".333",
+          "tb_l": 8,
+          "tb_pct": ".467",
           "rank": 3,
           "in_wc": false
         },
@@ -748,10 +748,10 @@
           "abbr": "ATL",
           "name": "Atlanta Falcons",
           "division": "South",
-          "tb_w": 7,
+          "tb_w": 6,
           "tb_t": 0,
-          "tb_l": 8,
-          "tb_pct": ".467",
+          "tb_l": 9,
+          "tb_pct": ".400",
           "rank": 2,
           "in_wc": false
         },
@@ -759,10 +759,10 @@
           "abbr": "TB",
           "name": "Tampa Bay Buccaneers",
           "division": "South",
-          "tb_w": 6,
+          "tb_w": 5,
           "tb_t": 0,
-          "tb_l": 9,
-          "tb_pct": ".400",
+          "tb_l": 10,
+          "tb_pct": ".333",
           "rank": 3,
           "in_wc": false
         },
@@ -869,9 +869,9 @@
         "in_wc": false
       },
       {
-        "abbr": "ATL",
-        "name": "Atlanta Falcons",
-        "division": "South",
+        "abbr": "SEA",
+        "name": "Seattle Seahawks",
+        "division": "West",
         "tb_w": 7,
         "tb_t": 0,
         "tb_l": 8,
@@ -892,8 +892,8 @@
         "tie_number": 3
       },
       {
-        "abbr": "TB",
-        "name": "Tampa Bay Buccaneers",
+        "abbr": "ATL",
+        "name": "Atlanta Falcons",
         "division": "South",
         "tb_w": 6,
         "tb_t": 0,
@@ -904,9 +904,9 @@
         "tie_number": 3
       },
       {
-        "abbr": "SEA",
-        "name": "Seattle Seahawks",
-        "division": "West",
+        "abbr": "TB",
+        "name": "Tampa Bay Buccaneers",
+        "division": "South",
         "tb_w": 5,
         "tb_t": 0,
         "tb_l": 10,
@@ -991,11 +991,11 @@
       {
         "teams": [
           "NYG",
-          "TB"
+          "ATL"
         ],
         "record": "6-9",
         "steps": [
-          "NYG over TB on conference record (3-4-1 vs. 3-5)"
+          "NYG over ATL on conference record (3-4-1 vs. 3-5)"
         ],
         "number": 3,
         "label": "NFC Wild Card"

@@ -95,8 +95,6 @@ M'gladbach             12   1   2   9   5 -16
 
 Bundesliga Fixtures
 -------------------
-Friday, December 04
-  Bayern Munich          1–0   SC Paderborn 07
 Saturday, December 05
   1. FC Union Berlin     1–2   Hamburg SV
   Bayer Leverkusen       3–1   M'gladbach
@@ -107,6 +105,8 @@ Saturday, December 05
 Sunday, December 06
   Schalke 04             0–1   Borussia Dortmund
   SV Elversberg          5–2   VfB Stuttgart
+Friday, December 11
+  Hamburg SV             vs    Schalke 04
 
 
 Premier League
@@ -173,8 +173,6 @@ Le Havre AC            13   1   2  10   5 -16
 
 Ligue 1 Fixtures
 ----------------
-Friday, December 04
-  Toulouse               0–2   Paris S-G
 Saturday, December 05
   Lille                  1–1   AJ Auxerre
   AS Monaco              2–1   Angers
@@ -185,6 +183,8 @@ Sunday, December 06
   Troyes                 1–2   Lyon
   Stade Rennais          4–3   Brest
   Marseille              1–0   Nice
+Friday, December 11
+  AJ Auxerre             vs    Toulouse
 
 
 Serie A
@@ -201,20 +201,18 @@ Bologna                14   6   4   4  22   3
 Napoli                 14   5   4   5  19   4
 Atalanta               14   5   4   5  19  -2
 Genoa                  14   5   2   7  17  -7
-Cagliari               13   5   1   7  16  -8
+Cagliari               14   5   1   8  16 -10
 Torino                 14   4   3   7  15  -4
 Monza                  14   4   1   9  13  -7
 Lecce                  14   4   1   9  13 -13
-Fiorentina             13   2   3   8   9 -12
-Sassuolo               13   2   3   8   9 -15
+Fiorentina             14   3   3   8  12 -10
+Venezia                14   3   1  10  10 -16
+Sassuolo               14   2   3   9   9 -16
 Udinese                14   2   3   9   9 -16
 Parma                  14   2   2  10   8 -16
-Venezia                13   2   1  10   7 -17
 
 Serie A Fixtures
 ----------------
-Friday, December 04
-  Bologna                1–0   AS Roma
 Saturday, December 05
   Monza                  2–0   Como
   Frosinone              4–4   Internazionale
@@ -225,8 +223,10 @@ Sunday, December 06
   Juventus               4–0   Udinese
   AC Milan               1–0   Parma
 Monday, December 07
-  Venezia                vs    Sassuolo
-  Fiorentina             vs    Cagliari
+  Venezia                2–1   Sassuolo
+  Fiorentina             3–1   Cagliari
+Friday, December 11
+  Udinese                vs    Frosinone
 
 
 La Liga
@@ -236,7 +236,7 @@ Barcelona              16  15   0   1  45  44
 Real Madrid            16  12   1   3  37  25
 Atlético Madrid        16  11   1   4  34  15
 Real Betis             15   9   3   3  30   5
-Sevilla                14   6   4   4  22   0
+Sevilla                15   7   4   4  25   5
 Real Sociedad          16   7   1   8  22  -8
 Villarreal             15   6   3   6  21   4
 Athletic Club          14   5   5   4  20   4
@@ -251,12 +251,10 @@ Celta Vigo             15   2   7   6  13  -5
 Getafe                 15   3   4   8  13 -16
 Levante                15   2   6   7  12  -8
 Elche                  15   2   5   8  11  -9
-Málaga                 14   0   5   9   5 -16
+Málaga                 15   0   5  10   5 -21
 
 La Liga Fixtures
 ----------------
-Friday, December 04
-  Alavés                 2–2   Espanyol
 Saturday, December 05
   Racing Santander       1–2   Deportivo
   Rayo Vallecano         2–1   Levante
@@ -268,16 +266,18 @@ Sunday, December 06
   Getafe                 0–3   Valencia
   Atlético Madrid        5–6   Real Betis
 Monday, December 07
-  Sevilla                vs    Málaga
+  Sevilla                6–1   Málaga
 Wednesday, December 09
   Rayo Vallecano         vs    Athletic Club
+Friday, December 11
+  Elche                  vs    Sevilla
 
 
 Scottish Premiership
 --------------------
 Squad                  MP   W   D   L  Pt  GD
+Rangers                17  13   3   1  42  19
 Celtic                 17  13   1   3  40  25
-Rangers                16  12   3   1  39  18
 Heart of Midlothian    16  10   2   4  32  22
 Falkirk                17   7   4   6  25   5
 Dundee United          16   6   5   5  23  -3
@@ -285,7 +285,7 @@ St Johnstone           17   5   5   7  20  -6
 Dundee                 17   6   2   9  20  -9
 Motherwell             17   4   5   8  17  -5
 Aberdeen               17   5   2  10  17  -7
-Hibernian              16   5   2   9  17  -7
+Hibernian              17   5   2  10  17  -8
 St Mirren              17   5   2  10  17 -18
 Kilmarnock             17   4   3  10  15 -15
 
@@ -298,7 +298,7 @@ Saturday, December 05
   Motherwell             0–1   Kilmarnock
   St Mirren              0–5   Heart of Midlothian
 Monday, December 07
-  Hibernian              vs    Rangers
+  Hibernian              1–2   Rangers
 
 
 Liga MX
@@ -329,6 +329,8 @@ Sunday, December 06
   Cruz Azul              2–0   Toluca
 Monday, December 07
   Guadalajara            1–1   Monterrey
+Friday, December 11
+  Cruz Azul              vs    Guadalajara
 
 
 Champions League
@@ -458,4 +460,4 @@ Thursday, December 10
   Real Sociedad          vs    Torreense
 
 
-Standings from ESPN.com 12.07.26
+Standings from ESPN.com 12.08.26

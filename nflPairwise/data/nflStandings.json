@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-07 06:28",
-  "games_counted": 192,
+  "generated": "2026-12-08 06:28",
+  "games_counted": 193,
   "AFC": {
     "has_ties": false,
     "divisions": {
@@ -776,6 +776,27 @@
           "gb": "-"
         },
         {
+          "abbr": "SEA",
+          "name": "Seattle Seahawks",
+          "division": "West",
+          "tb_w": 7,
+          "tb_t": 0,
+          "tb_l": 5,
+          "tb_pct": ".583",
+          "w": 7,
+          "l": 5,
+          "t": 0,
+          "pct": ".583",
+          "div": "2-2",
+          "conf": "3-4",
+          "streak": "W1",
+          "diff": "+71",
+          "rank": 2,
+          "in_wc": false,
+          "tie_number": 1,
+          "gb": "4"
+        },
+        {
           "abbr": "LAR",
           "name": "Los Angeles Rams",
           "division": "West",
@@ -791,29 +812,10 @@
           "conf": "5-2",
           "streak": "L1",
           "diff": "+67",
-          "rank": 2,
-          "in_wc": true,
-          "gb": "4"
-        },
-        {
-          "abbr": "SEA",
-          "name": "Seattle Seahawks",
-          "division": "West",
-          "tb_w": 6,
-          "tb_t": 0,
-          "tb_l": 5,
-          "tb_pct": ".545",
-          "w": 6,
-          "l": 5,
-          "t": 0,
-          "pct": ".545",
-          "div": "2-2",
-          "conf": "2-4",
-          "streak": "L1",
-          "diff": "+45",
           "rank": 3,
           "in_wc": false,
-          "gb": "4.5"
+          "tie_number": 1,
+          "gb": "4"
         },
         {
           "abbr": "ARI",
@@ -875,7 +877,7 @@
           "diff": "+72",
           "rank": 2,
           "in_wc": true,
-          "tie_number": 1,
+          "tie_number": 2,
           "gb": "1"
         },
         {
@@ -896,7 +898,7 @@
           "diff": "+52",
           "rank": 3,
           "in_wc": true,
-          "tie_number": 1,
+          "tie_number": 2,
           "gb": "1"
         },
         {
@@ -916,7 +918,7 @@
           "streak": "W1",
           "diff": "+5",
           "rank": 4,
-          "in_wc": false,
+          "in_wc": true,
           "gb": "3"
         }
       ],
@@ -967,19 +969,19 @@
           "division": "East",
           "tb_w": 5,
           "tb_t": 0,
-          "tb_l": 7,
-          "tb_pct": ".417",
+          "tb_l": 8,
+          "tb_pct": ".385",
           "w": 5,
-          "l": 7,
+          "l": 8,
           "t": 0,
-          "pct": ".417",
+          "pct": ".385",
           "div": "2-2",
-          "conf": "2-6",
-          "streak": "L1",
-          "diff": "+24",
+          "conf": "2-7",
+          "streak": "L2",
+          "diff": "-2",
           "rank": 3,
           "in_wc": false,
-          "gb": "2.5"
+          "gb": "3"
         },
         {
           "abbr": "PHI",
@@ -1061,7 +1063,7 @@
           "diff": "-79",
           "rank": 3,
           "in_wc": false,
-          "tie_number": 2,
+          "tie_number": 3,
           "gb": "3"
         },
         {
@@ -1082,7 +1084,7 @@
           "diff": "-65",
           "rank": 4,
           "in_wc": false,
-          "tie_number": 2,
+          "tie_number": 3,
           "gb": "3"
         }
       ]
@@ -1180,7 +1182,7 @@
         "diff": "+72",
         "wc_rank": 1,
         "in_wc": true,
-        "tie_number": 3,
+        "tie_number": 4,
         "wcgb": "-"
       },
       {
@@ -1201,29 +1203,8 @@
         "diff": "+52",
         "wc_rank": 2,
         "in_wc": true,
-        "tie_number": 3,
-        "wcgb": "-"
-      },
-      {
-        "abbr": "LAR",
-        "name": "Los Angeles Rams",
-        "division": "West",
-        "tb_w": 7,
-        "tb_t": 0,
-        "tb_l": 5,
-        "tb_pct": ".583",
-        "w": 7,
-        "l": 5,
-        "t": 0,
-        "pct": ".583",
-        "div": "1-2",
-        "conf": "5-2",
-        "streak": "L1",
-        "diff": "+67",
-        "wc_rank": 3,
-        "in_wc": true,
         "tie_number": 4,
-        "wcgb": "2"
+        "wcgb": "-"
       },
       {
         "abbr": "GB",
@@ -1241,30 +1222,52 @@
         "conf": "5-5",
         "streak": "W1",
         "diff": "+5",
-        "wc_rank": 4,
-        "in_wc": false,
-        "tie_number": 4,
+        "wc_rank": 3,
+        "in_wc": true,
+        "tie_number": 5,
         "wcgb": "2"
       },
       {
         "abbr": "SEA",
         "name": "Seattle Seahawks",
         "division": "West",
-        "tb_w": 6,
+        "tb_w": 7,
         "tb_t": 0,
         "tb_l": 5,
-        "tb_pct": ".545",
-        "w": 6,
+        "tb_pct": ".583",
+        "w": 7,
         "l": 5,
         "t": 0,
-        "pct": ".545",
+        "pct": ".583",
         "div": "2-2",
-        "conf": "2-4",
+        "conf": "3-4",
+        "streak": "W1",
+        "diff": "+71",
+        "wc_rank": 4,
+        "in_wc": false,
+        "tie_number": 5,
+        "wcgb": "2"
+      },
+      {
+        "abbr": "LAR",
+        "name": "Los Angeles Rams",
+        "division": "West",
+        "tb_w": 7,
+        "tb_t": 0,
+        "tb_l": 5,
+        "tb_pct": ".583",
+        "w": 7,
+        "l": 5,
+        "t": 0,
+        "pct": ".583",
+        "div": "1-2",
+        "conf": "5-2",
         "streak": "L1",
-        "diff": "+45",
+        "diff": "+67",
         "wc_rank": 5,
         "in_wc": false,
-        "wcgb": "2.5"
+        "tie_number": 5,
+        "wcgb": "2"
       },
       {
         "abbr": "WAS",
@@ -1292,19 +1295,19 @@
         "division": "East",
         "tb_w": 5,
         "tb_t": 0,
-        "tb_l": 7,
-        "tb_pct": ".417",
+        "tb_l": 8,
+        "tb_pct": ".385",
         "w": 5,
-        "l": 7,
+        "l": 8,
         "t": 0,
-        "pct": ".417",
+        "pct": ".385",
         "div": "2-2",
-        "conf": "2-6",
-        "streak": "L1",
-        "diff": "+24",
+        "conf": "2-7",
+        "streak": "L2",
+        "diff": "-2",
         "wc_rank": 7,
         "in_wc": false,
-        "wcgb": "4"
+        "wcgb": "4.5"
       },
       {
         "abbr": "TB",
@@ -1324,7 +1327,7 @@
         "diff": "+4",
         "wc_rank": 8,
         "in_wc": false,
-        "tie_number": 5,
+        "tie_number": 6,
         "wcgb": "5"
       },
       {
@@ -1345,7 +1348,7 @@
         "diff": "-70",
         "wc_rank": 9,
         "in_wc": false,
-        "tie_number": 5,
+        "tie_number": 6,
         "wcgb": "5"
       },
       {
@@ -1386,7 +1389,7 @@
         "diff": "-79",
         "wc_rank": 11,
         "in_wc": false,
-        "tie_number": 6,
+        "tie_number": 7,
         "wcgb": "6"
       },
       {
@@ -1407,11 +1410,23 @@
         "diff": "-65",
         "wc_rank": 12,
         "in_wc": false,
-        "tie_number": 6,
+        "tie_number": 7,
         "wcgb": "6"
       }
     ],
     "ties": [
+      {
+        "teams": [
+          "SEA",
+          "LAR"
+        ],
+        "record": "7-5",
+        "steps": [
+          "SEA over LAR on division record (2-2 vs. 1-2)"
+        ],
+        "number": 1,
+        "label": "NFC West"
+      },
       {
         "teams": [
           "DET",
@@ -1421,7 +1436,7 @@
         "steps": [
           "DET over MIN on head-to-head (1-0)"
         ],
-        "number": 1,
+        "number": 2,
         "label": "NFC North"
       },
       {
@@ -1433,7 +1448,7 @@
         "steps": [
           "ATL over NO on head-to-head (1-0)"
         ],
-        "number": 2,
+        "number": 3,
         "label": "NFC South"
       },
       {
@@ -1445,19 +1460,21 @@
         "steps": [
           "Division rule: MIN ranked behind their division mate"
         ],
-        "number": 3,
+        "number": 4,
         "label": "NFC Wild Card"
       },
       {
         "teams": [
-          "LAR",
-          "GB"
+          "GB",
+          "SEA",
+          "LAR"
         ],
         "record": "7-5",
         "steps": [
-          "LAR over GB on head-to-head (1-0)"
+          "Division rule: LAR ranked behind their division mate",
+          "GB over SEA on conference record (5-5 vs. 3-4)"
         ],
-        "number": 4,
+        "number": 5,
         "label": "NFC Wild Card"
       },
       {
@@ -1469,7 +1486,7 @@
         "steps": [
           "TB over PHI on conference record (3-5 vs. 2-7)"
         ],
-        "number": 5,
+        "number": 6,
         "label": "NFC Wild Card"
       },
       {
@@ -1481,7 +1498,7 @@
         "steps": [
           "Division rule: NO ranked behind their division mate"
         ],
-        "number": 6,
+        "number": 7,
         "label": "NFC Wild Card"
       }
     ]
