@@ -1,8 +1,9 @@
 {
   "year": 2026,
-  "updated": "2026-12-08 14:59",
-  "movies": {
-    "A Dickens of a Holiday!": {
+  "updated": "2026-12-08 15:24",
+  "movies": [
+    {
+      "title": "A Dickens of a Holiday!",
       "total": 0.871,
       "movie": {
         "rank": 1,
@@ -34,7 +35,8 @@
         "SRS": 2.64
       }
     },
-    "No Sleep Till Christmas": {
+    {
+      "title": "No Sleep Till Christmas",
       "total": 0.769,
       "movie": {
         "rank": 2,
@@ -66,7 +68,8 @@
         "SRS": 2.35
       }
     },
-    "Mingle All the Way": {
+    {
+      "title": "Mingle All the Way",
       "total": 0.682,
       "movie": {
         "rank": 3,
@@ -98,7 +101,8 @@
         "SRS": -0.02
       }
     },
-    "Christmas Getaway": {
+    {
+      "title": "Christmas Getaway",
       "total": 0.592,
       "movie": {
         "rank": 4,
@@ -130,7 +134,8 @@
         "SRS": 0.16
       }
     },
-    "Bramblehouse Christmas": {
+    {
+      "title": "Bramblehouse Christmas",
       "total": 0.574,
       "movie": {
         "rank": 5,
@@ -162,7 +167,8 @@
         "SRS": 0.41
       }
     },
-    "Single on the 25th": {
+    {
+      "title": "Single on the 25th",
       "total": 0.509,
       "movie": {
         "rank": 6,
@@ -194,7 +200,8 @@
         "SRS": 1.07
       }
     },
-    "ExMas": {
+    {
+      "title": "ExMas",
       "total": 0.461,
       "movie": {
         "rank": 7,
@@ -226,7 +233,8 @@
         "SRS": 0.69
       }
     },
-    "A Heidelburg Holiday": {
+    {
+      "title": "A Heidelburg Holiday",
       "total": 0.343,
       "movie": {
         "rank": 8,
@@ -258,7 +266,8 @@
         "SRS": -0.85
       }
     },
-    "Dashing Through the Snow": {
+    {
+      "title": "Dashing Through the Snow",
       "total": 0.25,
       "movie": {
         "rank": 9,
@@ -290,7 +299,8 @@
         "SRS": -1.79
       }
     },
-    "A Christmas List": {
+    {
+      "title": "A Christmas List",
       "total": 0.228,
       "movie": {
         "rank": 10,
@@ -322,7 +332,8 @@
         "SRS": -2.44
       }
     },
-    "Winter Wonderlanes": {
+    {
+      "title": "Winter Wonderlanes",
       "total": 0.219,
       "movie": {
         "rank": 11,
@@ -354,5 +365,5 @@
         "SRS": -2.21
       }
     }
-  }
+  ]
 }
