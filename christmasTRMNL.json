@@ -1,76 +1,86 @@
 {
   "year": 2026,
-  "updated": "2026-12-08 15:29",
+  "updated": "2026-12-08 15:32",
   "babes": [
     {
       "rank": 1,
       "name": "Cassie",
+      "movie": "Dickens of a Holiday",
       "W": 10,
       "L": 1,
-      "WRS": 0.84
+      "WRS": "0.840"
     },
     {
       "rank": 2,
       "name": "Lizzie",
+      "movie": "No Sleep Till Christmas",
       "W": 10,
       "L": 1,
-      "WRS": 0.835
+      "WRS": "0.835"
     },
     {
       "rank": 3,
       "name": "Nell",
+      "movie": "Single on the 25th",
       "W": 7,
       "L": 4,
-      "WRS": 0.706
+      "WRS": "0.706"
     },
     {
       "rank": 4,
       "name": "Ali",
+      "movie": "ExMas",
       "W": 8,
       "L": 3,
-      "WRS": 0.669
+      "WRS": "0.669"
     },
     {
       "rank": 5,
       "name": "Willa",
+      "movie": "Bramblehouse Christmas",
       "W": 5,
       "L": 4,
-      "WRS": 0.521
+      "WRS": "0.521"
     },
     {
       "rank": 6,
       "name": "Emory",
+      "movie": "Christmas Getaway",
       "W": 5,
       "L": 5,
-      "WRS": 0.519
+      "WRS": "0.519"
     },
     {
       "rank": 7,
       "name": "Molly",
+      "movie": "Mingle All the Way",
       "W": 4,
       "L": 4,
-      "WRS": 0.467
+      "WRS": "0.467"
     },
     {
       "rank": 8,
       "name": "Heidi",
+      "movie": "Heidelburg Holiday",
       "W": 2,
       "L": 8,
-      "WRS": 0.359
+      "WRS": "0.359"
     },
     {
       "rank": 9,
       "name": "Ashley",
+      "movie": "Dashing through the Snow",
       "W": 1,
       "L": 8,
-      "WRS": 0.272
+      "WRS": "0.272"
     },
     {
       "rank": 10,
       "name": "Audrey",
+      "movie": "Winter Wonderlanes",
       "W": 1,
       "L": 7,
-      "WRS": 0.206
+      "WRS": "0.206"
     }
   ],
   "movies": [
