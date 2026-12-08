@@ -1,6 +1,78 @@
 {
   "year": 2026,
-  "updated": "2026-12-08 15:24",
+  "updated": "2026-12-08 15:29",
+  "babes": [
+    {
+      "rank": 1,
+      "name": "Cassie",
+      "W": 10,
+      "L": 1,
+      "WRS": 0.84
+    },
+    {
+      "rank": 2,
+      "name": "Lizzie",
+      "W": 10,
+      "L": 1,
+      "WRS": 0.835
+    },
+    {
+      "rank": 3,
+      "name": "Nell",
+      "W": 7,
+      "L": 4,
+      "WRS": 0.706
+    },
+    {
+      "rank": 4,
+      "name": "Ali",
+      "W": 8,
+      "L": 3,
+      "WRS": 0.669
+    },
+    {
+      "rank": 5,
+      "name": "Willa",
+      "W": 5,
+      "L": 4,
+      "WRS": 0.521
+    },
+    {
+      "rank": 6,
+      "name": "Emory",
+      "W": 5,
+      "L": 5,
+      "WRS": 0.519
+    },
+    {
+      "rank": 7,
+      "name": "Molly",
+      "W": 4,
+      "L": 4,
+      "WRS": 0.467
+    },
+    {
+      "rank": 8,
+      "name": "Heidi",
+      "W": 2,
+      "L": 8,
+      "WRS": 0.359
+    },
+    {
+      "rank": 9,
+      "name": "Ashley",
+      "W": 1,
+      "L": 8,
+      "WRS": 0.272
+    },
+    {
+      "rank": 10,
+      "name": "Audrey",
+      "W": 1,
+      "L": 7,
+      "WRS": 0.206
+    }
+  ],
   "movies": [
     {
       "title": "A Dickens of a Holiday!",
