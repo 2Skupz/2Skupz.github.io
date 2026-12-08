@@ -1,0 +1,100 @@
+{
+  "year": 2026,
+  "updated": "2026-12-08 13:32",
+  "movies": [
+    {
+      "title": "A Dickens of a Holiday!",
+      "score": 0.871
+    },
+    {
+      "title": "No Sleep Till Christmas",
+      "score": 0.769
+    },
+    {
+      "title": "Mingle All the Way",
+      "score": 0.682
+    },
+    {
+      "title": "Christmas Getaway",
+      "score": 0.592
+    },
+    {
+      "title": "Bramblehouse Christmas",
+      "score": 0.574
+    },
+    {
+      "title": "Single on the 25th",
+      "score": 0.509
+    },
+    {
+      "title": "ExMas",
+      "score": 0.461
+    },
+    {
+      "title": "A Heidelburg Holiday",
+      "score": 0.343
+    },
+    {
+      "title": "Dashing Through the Snow",
+      "score": 0.25
+    },
+    {
+      "title": "A Christmas List",
+      "score": 0.228
+    }
+  ],
+  "babes": [
+    {
+      "name": "Cassie",
+      "movie": "Dickens of a Holiday",
+      "score": 0.84
+    },
+    {
+      "name": "Lizzie",
+      "movie": "No Sleep Till Christmas",
+      "score": 0.835
+    },
+    {
+      "name": "Nell",
+      "movie": "Single on the 25th",
+      "score": 0.706
+    },
+    {
+      "name": "Ali",
+      "movie": "ExMas",
+      "score": 0.669
+    },
+    {
+      "name": "Willa",
+      "movie": "Bramblehouse Christmas",
+      "score": 0.521
+    }
+  ],
+  "hunks": [
+    {
+      "name": "Jeff",
+      "movie": "Mingle All the Way",
+      "score": 0.877
+    },
+    {
+      "name": "Jake",
+      "movie": "Dickens of a Holiday",
+      "score": 0.841
+    },
+    {
+      "name": "Billy",
+      "movie": "No Sleep Till Christmas",
+      "score": 0.674
+    },
+    {
+      "name": "Scott",
+      "movie": "Christmas Getaway",
+      "score": 0.622
+    },
+    {
+      "name": "Finn",
+      "movie": "Bramblehouse Christmas",
+      "score": 0.603
+    }
+  ]
+}
