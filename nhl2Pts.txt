@@ -9,8 +9,8 @@ Vegas                  32   16    7    9    20    41
 Anaheim                32   13   16    3    -4    29
 SEATTLE                29   11   12    6    -7    28
 Calgary                32   12   17    3   -33    27
-San Jose               34    6   17   11   -39    23
-Los Angeles            27    8   13    6    -6    22
+Los Angeles            28    9   13    6    -3    24
+San Jose               35    6   18   11   -42    23
 Vancouver              33    3   25    5   -58    11
 
 --------------------------------------------------------------------------------
@@ -18,9 +18,9 @@ Central                GP    W    L    T    GD   Pts
 --------------------------------------------------------------------------------
 Minnesota              33   19    6    8    34    46
 Colorado               31   17    8    6    38    40
+Dallas                 30   13    9    8    15    34
 St. Louis              31   14   11    6     9    34
 Nashville              31   12    9   10     6    34
-Dallas                 29   12    9    8    12    32
 Winnipeg               33   12   13    8    -5    32
 Utah                   32   11   13    8   -10    30
 Chicago                32    9   18    5   -40    23
@@ -29,7 +29,7 @@ Chicago                32    9   18    5   -40    23
 Metropolitan           GP    W    L    T    GD   Pts
 --------------------------------------------------------------------------------
 Carolina               30   21    4    5    59    47
-New Jersey             31   17    8    6    37    40
+New Jersey             32   18    8    6    43    42
 NY Rangers             31   15   14    2   -10    32
 NY Islanders           30   11   10    9     2    31
 Washington             28   13   13    2     5    28
@@ -46,6 +46,6 @@ Tampa Bay              29   15    9    5     7    35
 Boston                 29   13   11    5    15    31
 Montreal               32   10   12   10    -8    30
 Buffalo                30   11   12    7    -6    29
-Toronto                31   10   15    6   -10    26
-Detroit                29    8   16    5   -15    21
+Toronto                32   10   16    6   -13    26
+Detroit                30    8   17    5   -21    21
 

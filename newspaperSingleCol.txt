@@ -19,9 +19,8 @@ Sporting KC            34   7   5  22  26 -41
 
 MLS West Fixtures
 -----------------
-Sunday, December 06
-  Dallas                 0–2   St. Louis
-  Vancouver Whitecaps    4–2   San Jose
+Sunday, December 13
+  Vancouver Whitecaps    vs    St. Louis
 
 
 MLS East
@@ -45,8 +44,6 @@ Montreal               34   6   8  20  26 -32
 
 MLS East Fixtures
 -----------------
-Sunday, December 06
-  Charlotte              3–1   Cincinnati
 Saturday, December 12
   New England            vs    Charlotte
 
@@ -96,9 +93,6 @@ M'gladbach             12   1   2   9   5 -16
 
 Bundesliga Fixtures
 -------------------
-Sunday, December 06
-  Schalke 04             0–1   Borussia Dortmund
-  SV Elversberg          5–2   VfB Stuttgart
 Friday, December 11
   Hamburg SV             vs    Schalke 04
 Saturday, December 12
@@ -107,6 +101,10 @@ Saturday, December 12
   SC Paderborn 07        vs    SV Elversberg
   VfB Stuttgart          vs    1. FC Union Berlin
   M'gladbach             vs    E. Frankfurt
+Sunday, December 13
+  Mainz                  vs    SC Freiburg
+  TSG Hoffenheim         vs    Bayern Munich
+  Werder Bremen          vs    Bayer Leverkusen
 
 
 Premier League
@@ -135,15 +133,17 @@ Crystal Palace         14   2   2  10   8 -17
 
 Premier League Fixtures
 -----------------------
-Sunday, December 06
-  Everton                2–2   Fulham
-  Newcastle United       0–1   Sunderland
-  Tottenham Hotspur      1–1   Arsenal
 Saturday, December 12
   Fulham                 vs    Brentford
   Ipswich Town           vs    Newcastle United
   Liverpool              vs    Leeds United
   Manchester City        vs    Chelsea
+Sunday, December 13
+  Arsenal                vs    AFC Bournemouth
+  Brighton & Hove Albion vs    Everton
+  Sunderland             vs    Nottingham Forest
+  Coventry City          vs    Aston Villa
+  Crystal Palace         vs    Manchester United
 
 
 Ligue 1
@@ -170,10 +170,6 @@ Le Havre AC            13   1   2  10   5 -16
 
 Ligue 1 Fixtures
 ----------------
-Sunday, December 06
-  Troyes                 1–2   Lyon
-  Stade Rennais          4–3   Brest
-  Marseille              1–0   Nice
 Friday, December 11
   AJ Auxerre             vs    Toulouse
 Saturday, December 12
@@ -182,6 +178,10 @@ Saturday, December 12
   Brest                  vs    Troyes
   Le Havre AC            vs    Le Mans
   Nice                   vs    Lens
+Sunday, December 13
+  Lorient                vs    Lille
+  Stade Rennais          vs    AS Monaco
+  Lyon                   vs    Marseille
 
 
 Serie A
@@ -210,11 +210,6 @@ Parma                  14   2   2  10   8 -16
 
 Serie A Fixtures
 ----------------
-Sunday, December 06
-  Genoa                  2–2   Torino
-  Lazio                  2–2   Atalanta
-  Juventus               4–0   Udinese
-  AC Milan               1–0   Parma
 Monday, December 07
   Venezia                2–1   Sassuolo
   Fiorentina             3–1   Cagliari
@@ -224,6 +219,11 @@ Saturday, December 12
   Cagliari               vs    Venezia
   Lecce                  vs    Sassuolo
   Como                   vs    Bologna
+Sunday, December 13
+  Lazio                  vs    AS Roma
+  Internazionale         vs    Torino
+  Parma                  vs    Fiorentina
+  Napoli                 vs    AC Milan
 
 
 La Liga
@@ -234,14 +234,14 @@ Real Madrid            16  12   1   3  37  25
 Atlético Madrid        16  11   1   4  34  15
 Real Betis             15   9   3   3  30   5
 Sevilla                15   7   4   4  25   5
+Athletic Club          15   6   5   4  23   9
 Real Sociedad          16   7   1   8  22  -8
 Villarreal             15   6   3   6  21   4
-Athletic Club          14   5   5   4  20   4
 Alavés                 15   5   5   5  20   1
 Racing Santander       15   6   2   7  20 -11
 Osasuna                15   5   4   6  19  -8
 Deportivo              15   4   6   5  18  -4
-Rayo Vallecano         14   5   3   6  18  -5
+Rayo Vallecano         15   5   3   7  18 -10
 Espanyol               15   4   5   6  17   0
 Valencia               15   4   4   7  16  -8
 Celta Vigo             15   2   7   6  13  -5
@@ -252,15 +252,10 @@ Málaga                 15   0   5  10   5 -21
 
 La Liga Fixtures
 ----------------
-Sunday, December 06
-  Osasuna                2–0   Elche
-  Athletic Club          1–1   Real Madrid
-  Getafe                 0–3   Valencia
-  Atlético Madrid        5–6   Real Betis
 Monday, December 07
   Sevilla                6–1   Málaga
 Wednesday, December 09
-  Rayo Vallecano         vs    Athletic Club
+  Rayo Vallecano         0–5   Athletic Club
 Friday, December 11
   Elche                  vs    Sevilla
 Saturday, December 12
@@ -268,6 +263,11 @@ Saturday, December 12
   Villarreal             vs    Rayo Vallecano
   Málaga                 vs    Barcelona
   Real Betis             vs    Racing Santander
+Sunday, December 13
+  Atlético Madrid        vs    Valencia
+  Deportivo              vs    Athletic Club
+  Real Sociedad          vs    Getafe
+  Real Madrid            vs    Osasuna
 
 
 Scottish Premiership
@@ -294,6 +294,8 @@ Saturday, December 12
   Dundee United          vs    St Mirren
   Falkirk                vs    Aberdeen
   Kilmarnock             vs    Dundee
+Sunday, December 13
+  Heart of Midlothian    vs    Motherwell
 
 
 Liga MX
@@ -320,8 +322,6 @@ FC Juárez              17   3   3  11  12 -21
 
 Liga MX Fixtures
 ----------------
-Monday, December 07
-  Guadalajara            1–1   Monterrey
 Friday, December 11
   Cruz Azul              vs    Guadalajara
 
@@ -329,42 +329,42 @@ Friday, December 11
 Champions League
 ----------------
 Cty Squad                  MP   W   D   L  Pt  GD
+ESP Real Madrid             6   6   0   0  18  12
 ESP Barcelona               6   5   0   1  15  12
-ESP Real Madrid             5   5   0   0  15  10
 FRA Paris S-G               6   4   2   0  14  15
-ITA Como                    5   4   0   1  12  14
-ENG Liverpool               5   4   0   1  12   7
-ESP Real Betis              5   4   0   1  12   4
-ENG Arsenal                 5   3   2   0  11   5
+ITA Como                    6   4   1   1  13  14
+ESP Real Betis              6   4   1   1  13   4
+GER Borussia Dortmund       6   4   1   1  13   3
+ENG Liverpool               6   4   0   2  12   6
 POR Sporting CP             6   3   2   1  11   4
+ENG Arsenal                 6   3   2   1  11   3
 ENG Aston Villa             6   3   1   2  10   5
 ENG Manchester City         6   3   1   2  10   4
-GER Borussia Dortmund       5   3   1   1  10   2
 TUR Galatasaray             6   3   1   2  10   0
-ITA Internazionale          5   3   0   2   9   4
+ITA Internazionale          6   3   0   3   9   3
+POR FC Porto                6   3   0   3   9   1
 BEL Club Brugge             6   3   0   3   9   0
 ESP Villarreal              6   3   0   3   9  -3
+TUR Fenerbahce              6   2   3   1   9  -4
 GER Bayern Munich           6   2   2   2   8   4
+ESP Atlético Madrid         6   2   2   2   8   1
 ENG Manchester United       6   2   2   2   8   0
-TUR Fenerbahce              5   2   2   1   8  -4
-GER VfB Stuttgart           5   2   1   2   7   1
-ESP Atlético Madrid         5   2   1   2   7   1
+UKR Shakhtar Donetsk        6   2   1   3   7   2
+AUT LASK Linz               6   2   1   3   7   0
+GER VfB Stuttgart           6   2   1   3   7   0
 NOR Viking FK               6   2   1   3   7  -2
 ITA Napoli                  6   2   1   3   7  -4
 GER RB Leipzig              6   2   1   3   7  -4
-NOR Bodo/Glimt              5   2   1   2   7  -4
+FRA Lille                   6   2   1   3   7  -4
+NOR Bodo/Glimt              6   2   1   3   7  -8
 ITA AS Roma                 6   1   3   2   6   2
-AUT LASK Linz               5   2   0   3   6   0
-POR FC Porto                5   2   0   3   6   0
-UKR Shakhtar Donetsk        5   1   1   3   4  -1
+FRA Lens                    6   2   0   4   6 -10
+NED PSV Eindhoven           6   1   2   3   5  -5
 CZE Slavia Prague           6   1   1   4   4  -3
-FRA Lille                   5   1   1   3   4  -5
-NED PSV Eindhoven           5   1   1   3   4  -5
 GRE AEK Athens              6   1   1   4   4  -7
 NED Feyenoord Rotterdam     6   1   0   5   3  -9
 AZE Sabah FK                6   1   0   5   3 -11
-FRA Lens                    5   1   0   4   3 -14
-SVK Slovan Bratislava       5   0   0   5   0 -18
+SVK Slovan Bratislava       6   0   0   6   0 -21
 
 Champions League Fixtures
 -------------------------
@@ -379,15 +379,15 @@ Tuesday, December 08
   Manchester United      1–1   RB Leipzig
   Napoli                 2–1   Club Brugge
 Wednesday, December 09
-  Real Betis             vs    Como
-  Slovan Bratislava      vs    Shakhtar Donetsk
-  Arsenal                vs    Real Madrid
-  Borussia Dortmund      vs    Internazionale
-  LASK Linz              vs    Fenerbahce
-  Lens                   vs    Bodo/Glimt
-  Liverpool              vs    FC Porto
-  PSV Eindhoven          vs    Atlético Madrid
-  VfB Stuttgart          vs    Lille
+  Real Betis             0–0   Como
+  Slovan Bratislava      0–3   Shakhtar Donetsk
+  Arsenal                2–4   Real Madrid
+  Borussia Dortmund      2–1   Internazionale
+  LASK Linz              2–2   Fenerbahce
+  Lens                   4–0   Bodo/Glimt
+  Liverpool              1–2   FC Porto
+  PSV Eindhoven          1–1   Atlético Madrid
+  VfB Stuttgart          0–1   Lille
 
 
 Europa League
@@ -453,4 +453,4 @@ Thursday, December 10
   Real Sociedad          vs    Torreense
 
 
-Standings from ESPN.com 12.09.26
+Standings from ESPN.com 12.10.26
