@@ -4,26 +4,26 @@ NHL Standings - 3 Points
 --------------------------------------------------------------------------------
 Pacific                GP    W   OW   OL    L    GD   Pts
 --------------------------------------------------------------------------------
-Edmonton               33   17    5    4    7    30    65
-Vegas                  32   16    3    6    7    20    60
-Anaheim                32   13    1    2   16    -4    43
-SEATTLE                29   11    3    3   12    -7    42
-Calgary                32   12    1    2   17   -33    40
+Edmonton               34   18    5    4    7    32    68
+Vegas                  33   16    3    6    8    17    60
+Anaheim                33   13    2    2   16    -3    45
+Calgary                33   13    1    2   17   -32    43
+SEATTLE                30   11    3    3   13   -10    42
 Los Angeles            28    9    4    2   13    -3    37
 San Jose               35    6    8    3   18   -42    37
-Vancouver              33    3    3    2   25   -58    17
+Vancouver              34    3    3    2   26   -62    17
 
 --------------------------------------------------------------------------------
 Central                GP    W   OW   OL    L    GD   Pts
 --------------------------------------------------------------------------------
-Minnesota              33   19    2    6    6    34    67
+Minnesota              34   19    2    6    7    31    67
 Colorado               31   17    3    3    8    38    60
 Dallas                 30   13    6    2    9    15    53
-St. Louis              31   14    3    3   11     9    51
-Nashville              31   12    3    7    9     6    49
-Winnipeg               33   12    3    5   13    -5    47
-Utah                   32   11    5    3   13   -10    46
-Chicago                32    9    3    2   18   -40    35
+Nashville              32   13    3    7    9    10    52
+St. Louis              32   14    3    3   12     7    51
+Winnipeg               34   13    3    5   13    -2    50
+Utah                   33   12    5    3   13    -8    49
+Chicago                33    9    3    2   19   -43    35
 
 --------------------------------------------------------------------------------
 Metropolitan           GP    W   OW   OL    L    GD   Pts
@@ -31,21 +31,21 @@ Metropolitan           GP    W   OW   OL    L    GD   Pts
 Carolina               30   21    2    3    4    59    70
 New Jersey             32   18    6    0    8    43    66
 NY Rangers             31   15    0    2   14   -10    47
-NY Islanders           30   11    3    6   10     2    45
-Washington             28   13    2    0   13     5    43
+Washington             29   14    2    0   13     8    46
+NY Islanders           31   11    3    6   11     1    45
+Columbus               29    8    6    1   14   -10    37
 Philadelphia           33    9    1    6   17   -27    35
-Columbus               28    7    6    1   14   -13    34
-Pittsburgh             31    6    6    2   17   -14    32
+Pittsburgh             32    6    6    2   18   -16    32
 
 --------------------------------------------------------------------------------
 Atlantic               GP    W   OW   OL    L    GD   Pts
 --------------------------------------------------------------------------------
-Ottawa                 33   18    3    3    9    18    63
-Florida                31   16    2    3   10    13    55
-Tampa Bay              29   15    2    3    9     7    52
-Boston                 29   13    4    1   11    15    48
-Montreal               32   10    5    5   12    -8    45
-Buffalo                30   11    2    5   12    -6    42
+Ottawa                 34   19    3    3    9    21    66
+Florida                32   17    2    3   10    15    58
+Tampa Bay              30   15    2    3   10     3    52
+Boston                 30   14    4    1   11    19    51
+Montreal               33   10    5    6   12    -9    46
+Buffalo                31   11    2    5   13    -8    42
 Toronto                32   10    1    5   16   -13    37
 Detroit                30    8    2    3   17   -21    31
 

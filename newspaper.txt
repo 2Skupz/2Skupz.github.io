@@ -46,17 +46,19 @@ Crystal Palace         14   2   2  10  18  35 -17   8
 
 Premier League Fixtures                                             Scottish Premiership Fixtures
 -----------------------                                             -----------------------------
-Saturday, December 12                                               Monday, December 07
-  Fulham                 vs    Brentford                              Hibernian              1–2   Rangers
-  Ipswich Town           vs    Newcastle United                     Saturday, December 12
-  Liverpool              vs    Leeds United                           Dundee United          vs    St Mirren
-  Manchester City        vs    Chelsea                                Falkirk                vs    Aberdeen
-Sunday, December 13                                                   Kilmarnock             vs    Dundee
-  Arsenal                vs    AFC Bournemouth                      Sunday, December 13
-  Brighton & Hove Albion vs    Everton                                Heart of Midlothian    vs    Motherwell
+Saturday, December 12                                               Saturday, December 12
+  Fulham                 vs    Brentford                              Dundee United          vs    St Mirren
+  Ipswich Town           vs    Newcastle United                       Falkirk                vs    Aberdeen
+  Liverpool              vs    Leeds United                           Kilmarnock             vs    Dundee
+  Manchester City        vs    Chelsea                              Sunday, December 13
+Sunday, December 13                                                   Heart of Midlothian    vs    Motherwell
+  Arsenal                vs    AFC Bournemouth                      
+  Brighton & Hove Albion vs    Everton                              
   Sunderland             vs    Nottingham Forest                    
   Coventry City          vs    Aston Villa                          
   Crystal Palace         vs    Manchester United                    
+Monday, December 14                                                 
+  Hull City              vs    Tottenham Hotspur                    
 
 La Liga                                                             Serie A
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
@@ -83,22 +85,22 @@ Málaga                 15   0   5  10  13  34 -21   5               Parma      
 
 La Liga Fixtures                                                    Serie A Fixtures
 ----------------                                                    ----------------
-Monday, December 07                                                 Monday, December 07
-  Sevilla                6–1   Málaga                                 Venezia                2–1   Sassuolo
-Wednesday, December 09                                                Fiorentina             3–1   Cagliari
-  Rayo Vallecano         0–5   Athletic Club                        Friday, December 11
-Friday, December 11                                                   Udinese                vs    Frosinone
-  Elche                  vs    Sevilla                              Saturday, December 12
-Saturday, December 12                                                 Cagliari               vs    Venezia
-  Levante                vs    Alavés                                 Lecce                  vs    Sassuolo
-  Villarreal             vs    Rayo Vallecano                         Como                   vs    Bologna
-  Málaga                 vs    Barcelona                            Sunday, December 13
-  Real Betis             vs    Racing Santander                       Lazio                  vs    AS Roma
-Sunday, December 13                                                   Internazionale         vs    Torino
-  Atlético Madrid        vs    Valencia                               Parma                  vs    Fiorentina
-  Deportivo              vs    Athletic Club                          Napoli                 vs    AC Milan
-  Real Sociedad          vs    Getafe                               
-  Real Madrid            vs    Osasuna                              
+Wednesday, December 09                                              Friday, December 11
+  Rayo Vallecano         0–5   Athletic Club                          Udinese                vs    Frosinone
+Friday, December 11                                                 Saturday, December 12
+  Elche                  vs    Sevilla                                Cagliari               vs    Venezia
+Saturday, December 12                                                 Lecce                  vs    Sassuolo
+  Levante                vs    Alavés                                 Como                   vs    Bologna
+  Villarreal             vs    Rayo Vallecano                       Sunday, December 13
+  Málaga                 vs    Barcelona                              Lazio                  vs    AS Roma
+  Real Betis             vs    Racing Santander                       Internazionale         vs    Torino
+Sunday, December 13                                                   Parma                  vs    Fiorentina
+  Atlético Madrid        vs    Valencia                               Napoli                 vs    AC Milan
+  Deportivo              vs    Athletic Club                        Monday, December 14
+  Real Sociedad          vs    Getafe                                 Atalanta               vs    Genoa
+  Real Madrid            vs    Osasuna                                Juventus               vs    Monza
+Monday, December 14                                                 
+  Espanyol               vs    Celta Vigo                           
 
 Bundesliga                                                          Ligue 1
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
@@ -160,70 +162,72 @@ Degerfors IF           30   5   6  19  23  50 -27  21               Necaxa      
                                                                     Liga MX Fixtures
                                                                     ----------------
                                                                     Friday, December 11
-                                                                      Cruz Azul              vs    Guadalajara
+                                                                      Cruz Azul              2–1   Guadalajara
+                                                                    Monday, December 14
+                                                                      Guadalajara            vs    Cruz Azul
 
 
 
 Champions League                                                    Europa League
 Cty Squad                  MP   W   D   L  GF  GA  GD Pts           Cty Squad                  MP   W   D   L  GF  GA  GD Pts
-ESP Real Madrid             6   6   0   0  22  10  12  18           ENG AFC Bournemouth         5   5   0   0  13   3  10  15
-ESP Barcelona               6   5   0   1  20   8  12  15           ITA Juventus                5   4   1   0  15   5  10  13
-FRA Paris S-G               6   4   2   0  23   8  15  14           HUN Ferencvaros             5   4   1   0  11   3   8  13
-ITA Como                    6   4   1   1  20   6  14  13           GER Bayer Leverkusen        5   4   0   1  10   1   9  12
-ESP Real Betis              6   4   1   1  10   6   4  13           POR Benfica                 5   4   0   1  13   7   6  12
-GER Borussia Dortmund       6   4   1   1  10   7   3  13           BEL Union St.-Gilloise      5   3   2   0  12   4   8  11
-ENG Liverpool               6   4   0   2  18  12   6  12           TUR Besiktas                5   3   1   1  13   9   4  10
-POR Sporting CP             6   3   2   1  10   6   4  11           NED NEC Nijmegen            5   3   1   1  11  10   1  10
-ENG Arsenal                 6   3   2   1  11   8   3  11           GRE Olympiacos              5   3   1   1   6   5   1  10
-ENG Aston Villa             6   3   1   2  13   8   5  10           NED AZ Alkmaar              5   3   0   2  11   6   5   9
-ENG Manchester City         6   3   1   2  15  11   4  10           BEL Anderlecht              5   3   0   2   9   4   5   9
-TUR Galatasaray             6   3   1   2  12  12   0  10           ENG Crystal Palace          5   2   2   1  11   7   4   8
-ITA Internazionale          6   3   0   3  11   8   3   9           ENG Sunderland              5   2   2   1   5   5   0   8
-POR FC Porto                6   3   0   3   9   8   1   9           FRA Lyon                    5   2   2   1   6   7  -1   8
-BEL Club Brugge             6   3   0   3  12  12   0   9           GER TSG Hoffenheim          5   2   1   2   9   7   2   7
-ESP Villarreal              6   3   0   3  13  16  -3   9           BUL Levski Sofia            5   2   1   2   4   4   0   7
-TUR Fenerbahce              6   2   3   1   9  13  -4   9           CRO Dinamo Zagreb           5   2   1   2   5   6  -1   7
-GER Bayern Munich           6   2   2   2  16  12   4   8           AUT RB Salzburg             5   2   1   2   5   8  -3   7
-ESP Atlético Madrid         6   2   2   2   7   6   1   8           CZE Viktoria Plzen          5   2   0   3   7   7   0   6
-ENG Manchester United       6   2   2   2  11  11   0   8           ITA AC Milan                5   2   0   3   8   9  -1   6
-UKR Shakhtar Donetsk        6   2   1   3   7   5   2   7           GRE OFI Crete               5   2   0   3   6   7  -1   6
-AUT LASK Linz               6   2   1   3  12  12   0   7           FRA Stade Rennais           5   1   3   1   5   6  -1   6
-GER VfB Stuttgart           6   2   1   3   7   7   0   7           POR Torreense               5   2   0   3   8  11  -3   6
-NOR Viking FK               6   2   1   3  12  14  -2   7           FRA Marseille               5   2   0   3   3   6  -3   6
-ITA Napoli                  6   2   1   3  10  14  -4   7           SCO Celtic                  5   2   0   3   8  12  -4   6
-GER RB Leipzig              6   2   1   3   9  13  -4   7           CYP Omonia Nicosia          5   2   0   3   7  11  -4   6
-FRA Lille                   6   2   1   3   7  11  -4   7           ESP Real Sociedad           5   1   2   2  10   6   4   5
-NOR Bodo/Glimt              6   2   1   3   5  13  -8   7           SVN NK Celje                5   1   2   2   5   9  -4   5
-ITA AS Roma                 6   1   3   2  12  10   2   6           CZE Sparta Prague           5   1   1   3   8  10  -2   4
-FRA Lens                    6   2   0   4   9  19 -10   6           POL Jagiellonia Bialystok   5   1   1   3   5   8  -3   4
-NED PSV Eindhoven           6   1   2   3   5  10  -5   5           AUT SK Sturm Graz           5   1   1   3   4   9  -5   4
-CZE Slavia Prague           6   1   1   4  10  13  -3   4           ESP Celta Vigo              5   1   0   4   5   8  -3   3
-GRE AEK Athens              6   1   1   4   8  15  -7   4           NOR Lillestrom              5   0   2   3   2  10  -8   2
-NED Feyenoord Rotterdam     6   1   0   5   6  15  -9   3           POL Lech Poznan             5   0   2   3   4  14 -10   2
-AZE Sabah FK                6   1   0   5   7  18 -11   3           ISR Hapoel Be'er            5   0   1   4   2  10  -8   1
-SVK Slovan Bratislava       6   0   0   6   1  22 -21   0           ARM Ararat-Armenia          5   0   0   5   4  16 -12   0
+ESP Real Madrid             6   6   0   0  22  10  12  18           ITA Juventus                6   5   1   0  20   6  14  16
+ESP Barcelona               6   5   0   1  20   8  12  15           GER Bayer Leverkusen        6   5   0   1  14   1  13  15
+FRA Paris S-G               6   4   2   0  23   8  15  14           POR Benfica                 6   5   0   1  19   8  11  15
+ITA Como                    6   4   1   1  20   6  14  13           ENG AFC Bournemouth         6   5   0   1  15   6   9  15
+ESP Real Betis              6   4   1   1  10   6   4  13           HUN Ferencvaros             6   4   1   1  12   5   7  13
+GER Borussia Dortmund       6   4   1   1  10   7   3  13           NED NEC Nijmegen            6   4   1   1  14  12   2  13
+ENG Liverpool               6   4   0   2  18  12   6  12           BEL Union St.-Gilloise      6   3   3   0  14   6   8  12
+POR Sporting CP             6   3   2   1  10   6   4  11           NED AZ Alkmaar              6   4   0   2  12   6   6  12
+ENG Arsenal                 6   3   2   1  11   8   3  11           GRE Olympiacos              6   3   2   1   7   6   1  11
+ENG Aston Villa             6   3   1   2  13   8   5  10           GER TSG Hoffenheim          6   3   1   2  13   8   5  10
+ENG Manchester City         6   3   1   2  15  11   4  10           TUR Besiktas                6   3   1   2  13  13   0  10
+TUR Galatasaray             6   3   1   2  12  12   0  10           AUT RB Salzburg             6   3   1   2   6   8  -2  10
+ITA Internazionale          6   3   0   3  11   8   3   9           ENG Crystal Palace          6   2   3   1  13   9   4   9
+POR FC Porto                6   3   0   3   9   8   1   9           ITA AC Milan                6   3   0   3  11   9   2   9
+BEL Club Brugge             6   3   0   3  12  12   0   9           BEL Anderlecht              6   3   0   3  10   8   2   9
+ESP Villarreal              6   3   0   3  13  16  -3   9           CZE Viktoria Plzen          6   3   0   3  10   9   1   9
+TUR Fenerbahce              6   2   3   1   9  13  -4   9           FRA Stade Rennais           6   2   3   1   7   7   0   9
+GER Bayern Munich           6   2   2   2  16  12   4   8           FRA Lyon                    6   2   3   1   8   9  -1   9
+ESP Atlético Madrid         6   2   2   2   7   6   1   8           SCO Celtic                  6   3   0   3  11  14  -3   9
+ENG Manchester United       6   2   2   2  11  11   0   8           ESP Real Sociedad           6   2   2   2  13   8   5   8
+UKR Shakhtar Donetsk        6   2   1   3   7   5   2   7           BUL Levski Sofia            6   2   2   2   7   7   0   8
+AUT LASK Linz               6   2   1   3  12  12   0   7           ENG Sunderland              6   2   2   2   5   8  -3   8
+GER VfB Stuttgart           6   2   1   3   7   7   0   7           CRO Dinamo Zagreb           6   2   1   3   6   8  -2   7
+NOR Viking FK               6   2   1   3  12  14  -2   7           FRA Marseille               6   2   1   3   4   7  -3   7
+ITA Napoli                  6   2   1   3  10  14  -4   7           POR Torreense               6   2   0   4  10  14  -4   6
+GER RB Leipzig              6   2   1   3   9  13  -4   7           SVN NK Celje                6   1   3   2   6  10  -4   6
+FRA Lille                   6   2   1   3   7  11  -4   7           CYP Omonia Nicosia          6   2   0   4   9  14  -5   6
+NOR Bodo/Glimt              6   2   1   3   5  13  -8   7           GRE OFI Crete               6   2   0   4   7  13  -6   6
+ITA AS Roma                 6   1   3   2  12  10   2   6           POL Jagiellonia Bialystok   6   1   2   3   7  10  -3   5
+FRA Lens                    6   2   0   4   9  19 -10   6           POL Lech Poznan             6   1   2   3   6  15  -9   5
+NED PSV Eindhoven           6   1   2   3   5  10  -5   5           CZE Sparta Prague           6   1   1   4   8  11  -3   4
+CZE Slavia Prague           6   1   1   4  10  13  -3   4           ESP Celta Vigo              6   1   1   4   6   9  -3   4
+GRE AEK Athens              6   1   1   4   8  15  -7   4           AUT SK Sturm Graz           6   1   1   4   4  10  -6   4
+NED Feyenoord Rotterdam     6   1   0   5   6  15  -9   3           NOR Lillestrom              6   0   3   3   5  13  -8   3
+AZE Sabah FK                6   1   0   5   7  18 -11   3           ISR Hapoel Be'er            6   0   1   5   3  15 -12   1
+SVK Slovan Bratislava       6   0   0   6   1  22 -21   0           ARM Ararat-Armenia          6   0   0   6   6  19 -13   0
 
 Champions League Fixtures                                           Europa League Fixtures
 -------------------------                                           ----------------------
 Tuesday, December 08                                                Thursday, December 10
-  Viking FK              3–2   Feyenoord Rotterdam                    Anderlecht             vs    TSG Hoffenheim
-  Villarreal             4–2   Sabah FK                               Ararat-Armenia         vs    NEC Nijmegen
-  AEK Athens             3–3   Galatasaray                            AZ Alkmaar             vs    SK Sturm Graz
-  AS Roma                0–0   Sporting CP                            Hapoel Be'er           vs    Juventus
-  Aston Villa            1–1   Paris S-G                              Jagiellonia Bialystok  vs    Crystal Palace
-  Barcelona              2–1   Manchester City                        Marseille              vs    Celta Vigo
-  Bayern Munich          3–5   Slavia Prague                          NK Celje               vs    Olympiacos
-  Manchester United      1–1   RB Leipzig                             Omonia Nicosia         vs    Celtic
-  Napoli                 2–1   Club Brugge                            Stade Rennais          vs    Dinamo Zagreb
-Wednesday, December 09                                                AC Milan               vs    Sunderland
-  Real Betis             0–0   Como                                   AFC Bournemouth        vs    Viktoria Plzen
-  Slovan Bratislava      0–3   Shakhtar Donetsk                       Bayer Leverkusen       vs    Besiktas
-  Arsenal                2–4   Real Madrid                            Benfica                vs    OFI Crete
-  Borussia Dortmund      2–1   Internazionale                         Lech Poznan            vs    Ferencvaros
-  LASK Linz              2–2   Fenerbahce                             Levski Sofia           vs    Lillestrom
-  Lens                   4–0   Bodo/Glimt                             Lyon                   vs    Union St.-Gilloise
-  Liverpool              1–2   FC Porto                               RB Salzburg            vs    Sparta Prague
-  PSV Eindhoven          1–1   Atlético Madrid                        Real Sociedad          vs    Torreense
+  Viking FK              3–2   Feyenoord Rotterdam                    Anderlecht             1–4   TSG Hoffenheim
+  Villarreal             4–2   Sabah FK                               Ararat-Armenia         2–3   NEC Nijmegen
+  AEK Athens             3–3   Galatasaray                            AZ Alkmaar             1–0   SK Sturm Graz
+  AS Roma                0–0   Sporting CP                            Hapoel Be'er           1–5   Juventus
+  Aston Villa            1–1   Paris S-G                              Jagiellonia Bialystok  2–2   Crystal Palace
+  Barcelona              2–1   Manchester City                        Marseille              1–1   Celta Vigo
+  Bayern Munich          3–5   Slavia Prague                          NK Celje               1–1   Olympiacos
+  Manchester United      1–1   RB Leipzig                             Omonia Nicosia         2–3   Celtic
+  Napoli                 2–1   Club Brugge                            Stade Rennais          2–1   Dinamo Zagreb
+Wednesday, December 09                                                AC Milan               3–0   Sunderland
+  Real Betis             0–0   Como                                   AFC Bournemouth        2–3   Viktoria Plzen
+  Slovan Bratislava      0–3   Shakhtar Donetsk                       Bayer Leverkusen       4–0   Besiktas
+  Arsenal                2–4   Real Madrid                            Benfica                6–1   OFI Crete
+  Borussia Dortmund      2–1   Internazionale                         Lech Poznan            2–1   Ferencvaros
+  LASK Linz              2–2   Fenerbahce                             Levski Sofia           3–3   Lillestrom
+  Lens                   4–0   Bodo/Glimt                             Lyon                   2–2   Union St.-Gilloise
+  Liverpool              1–2   FC Porto                               RB Salzburg            1–0   Sparta Prague
+  PSV Eindhoven          1–1   Atlético Madrid                        Real Sociedad          3–2   Torreense
   VfB Stuttgart          0–1   Lille                                
 
-Standings from ESPN.com 12.10.26
+Standings from ESPN.com 12.11.26

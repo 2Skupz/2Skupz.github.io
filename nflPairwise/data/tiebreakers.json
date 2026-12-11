@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-10 06:28",
-  "games_counted": 193,
+  "generated": "2026-12-11 06:28",
+  "games_counted": 194,
   "conferences": {
     "AFC": {
       "teams": [
@@ -105,9 +105,9 @@
           "abbr": "NE",
           "name": "New England Patriots",
           "division": "East",
-          "record": "7-5",
-          "pf": 282,
-          "pa": 276
+          "record": "7-6",
+          "pf": 291,
+          "pa": 286
         },
         {
           "abbr": "NYJ",
@@ -737,8 +737,8 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "54-66",
-              "team2": "37-59",
+              "team1": "55-66",
+              "team2": "37-60",
               "applied": true,
               "winner": "BUF",
               "available": true,
@@ -3289,9 +3289,9 @@
           "abbr": "MIN",
           "name": "Minnesota Vikings",
           "division": "North",
-          "record": "9-3",
-          "pf": 244,
-          "pa": 192
+          "record": "10-3",
+          "pf": 254,
+          "pa": 201
         },
         {
           "abbr": "NO",
@@ -5453,7 +5453,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "39-46",
+              "team1": "39-47",
               "team2": "30-30-1",
               "applied": true,
               "winner": "WAS",
