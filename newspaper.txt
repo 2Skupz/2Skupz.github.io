@@ -66,8 +66,8 @@ Barcelona              16  15   0   1  62  18  44  45               Lazio       
 Real Madrid            16  12   1   3  39  14  25  37               AS Roma                14  10   3   1  40  12  28  33
 Atlético Madrid        16  11   1   4  35  20  15  34               Internazionale         14  10   3   1  40  21  19  33
 Real Betis             15   9   3   3  27  22   5  30               AC Milan               14  10   3   1  30  14  16  33
-Sevilla                15   7   4   4  28  23   5  25               Como                   14   9   2   3  23  12  11  29
-Athletic Club          15   6   5   4  25  16   9  23               Frosinone              14   7   3   4  32  24   8  24
+Sevilla                16   7   5   4  28  23   5  26               Como                   14   9   2   3  23  12  11  29
+Athletic Club          15   6   5   4  25  16   9  23               Frosinone              15   8   3   4  35  26   9  27
 Real Sociedad          16   7   1   8  26  34  -8  22               Juventus               14   7   3   4  23  15   8  24
 Villarreal             15   6   3   6  24  20   4  21               Bologna                14   6   4   4  18  15   3  22
 Alavés                 15   5   5   5  22  21   1  20               Napoli                 14   5   4   5  19  15   4  19
@@ -80,17 +80,17 @@ Valencia               15   4   4   7  13  21  -8  16               Lecce       
 Celta Vigo             15   2   7   6  13  18  -5  13               Fiorentina             14   3   3   8  20  30 -10  12
 Getafe                 15   3   4   8   8  24 -16  13               Venezia                14   3   1  10  10  26 -16  10
 Levante                15   2   6   7  19  27  -8  12               Sassuolo               14   2   3   9  17  33 -16   9
-Elche                  15   2   5   8  17  26  -9  11               Udinese                14   2   3   9  14  30 -16   9
+Elche                  16   2   6   8  17  26  -9  12               Udinese                15   2   3  10  16  33 -17   9
 Málaga                 15   0   5  10  13  34 -21   5               Parma                  14   2   2  10  10  26 -16   8
 
 La Liga Fixtures                                                    Serie A Fixtures
 ----------------                                                    ----------------
 Wednesday, December 09                                              Friday, December 11
-  Rayo Vallecano         0–5   Athletic Club                          Udinese                vs    Frosinone
+  Rayo Vallecano         0–5   Athletic Club                          Udinese                2–3   Frosinone
 Friday, December 11                                                 Saturday, December 12
-  Elche                  vs    Sevilla                                Cagliari               vs    Venezia
+  Elche                  0–0   Sevilla                                Cagliari               vs    Venezia
 Saturday, December 12                                                 Lecce                  vs    Sassuolo
-  Levante                vs    Alavés                                 Como                   vs    Bologna
+  Levante                0–0   Alavés                                 Como                   vs    Bologna
   Villarreal             vs    Rayo Vallecano                       Sunday, December 13
   Málaga                 vs    Barcelona                              Lazio                  vs    AS Roma
   Real Betis             vs    Racing Santander                       Internazionale         vs    Torino
@@ -114,19 +114,19 @@ E. Frankfurt           12   5   4   3  20  23  -3  19               Brest       
 FC Augsburg            12   5   3   4  29  21   8  18               Nice                   13   6   2   5  21  17   4  20
 Mainz                  12   5   1   6  24  24   0  16               Stade Rennais          13   6   2   5  28  28   0  20
 SV Elversberg          12   5   1   6  22  26  -4  16               Lorient                13   5   4   4  12  11   1  19
-Hamburg SV             12   5   1   6  12  25 -13  16               Lens                   13   5   2   6  23  19   4  17
-VfB Stuttgart          12   4   2   6  19  22  -3  14               Toulouse               13   4   5   4  19  19   0  17
+Hamburg SV             13   5   1   7  13  28 -15  16               Toulouse               14   4   6   4  20  20   0  18
+VfB Stuttgart          12   4   2   6  19  22  -3  14               Lens                   13   5   2   6  23  19   4  17
 FC Cologne             12   3   4   5  16  17  -1  13               Le Mans                13   3   6   4  17  22  -5  15
 SC Paderborn 07        12   3   4   5  16  17  -1  13               Strasbourg             13   4   1   8  21  26  -5  13
-TSG Hoffenheim         12   4   1   7  17  23  -6  13               AJ Auxerre             13   3   3   7  15  28 -13  12
-Schalke 04             12   1   4   7   6  20 -14   7               Troyes                 13   3   2   8  12  24 -12  11
+TSG Hoffenheim         12   4   1   7  17  23  -6  13               AJ Auxerre             14   3   4   7  16  29 -13  13
+Schalke 04             13   2   4   7   9  21 -12  10               Troyes                 13   3   2   8  12  24 -12  11
 1. FC Union Berlin     12   1   4   7  10  30 -20   7               Angers                 13   2   2   9  12  30 -18   8
 M'gladbach             12   1   2   9  16  32 -16   5               Le Havre AC            13   1   2  10  12  28 -16   5
 
 Bundesliga Fixtures                                                 Ligue 1 Fixtures
 -------------------                                                 ----------------
 Friday, December 11                                                 Friday, December 11
-  Hamburg SV             vs    Schalke 04                             AJ Auxerre             vs    Toulouse
+  Hamburg SV             1–3   Schalke 04                             AJ Auxerre             1–1   Toulouse
 Saturday, December 12                                               Saturday, December 12
   Borussia Dortmund      vs    FC Augsburg                            Paris S-G              vs    Paris FC
   FC Cologne             vs    RB Leipzig                             Angers                 vs    Strasbourg
@@ -209,25 +209,24 @@ SVK Slovan Bratislava       6   0   0   6   1  22 -21   0           ARM Ararat-A
 
 Champions League Fixtures                                           Europa League Fixtures
 -------------------------                                           ----------------------
-Tuesday, December 08                                                Thursday, December 10
-  Viking FK              3–2   Feyenoord Rotterdam                    Anderlecht             1–4   TSG Hoffenheim
-  Villarreal             4–2   Sabah FK                               Ararat-Armenia         2–3   NEC Nijmegen
-  AEK Athens             3–3   Galatasaray                            AZ Alkmaar             1–0   SK Sturm Graz
-  AS Roma                0–0   Sporting CP                            Hapoel Be'er           1–5   Juventus
-  Aston Villa            1–1   Paris S-G                              Jagiellonia Bialystok  2–2   Crystal Palace
-  Barcelona              2–1   Manchester City                        Marseille              1–1   Celta Vigo
-  Bayern Munich          3–5   Slavia Prague                          NK Celje               1–1   Olympiacos
-  Manchester United      1–1   RB Leipzig                             Omonia Nicosia         2–3   Celtic
-  Napoli                 2–1   Club Brugge                            Stade Rennais          2–1   Dinamo Zagreb
-Wednesday, December 09                                                AC Milan               3–0   Sunderland
-  Real Betis             0–0   Como                                   AFC Bournemouth        2–3   Viktoria Plzen
-  Slovan Bratislava      0–3   Shakhtar Donetsk                       Bayer Leverkusen       4–0   Besiktas
-  Arsenal                2–4   Real Madrid                            Benfica                6–1   OFI Crete
-  Borussia Dortmund      2–1   Internazionale                         Lech Poznan            2–1   Ferencvaros
-  LASK Linz              2–2   Fenerbahce                             Levski Sofia           3–3   Lillestrom
-  Lens                   4–0   Bodo/Glimt                             Lyon                   2–2   Union St.-Gilloise
-  Liverpool              1–2   FC Porto                               RB Salzburg            1–0   Sparta Prague
-  PSV Eindhoven          1–1   Atlético Madrid                        Real Sociedad          3–2   Torreense
-  VfB Stuttgart          0–1   Lille                                
+Wednesday, December 09                                              Thursday, December 10
+  Real Betis             0–0   Como                                   Anderlecht             1–4   TSG Hoffenheim
+  Slovan Bratislava      0–3   Shakhtar Donetsk                       Ararat-Armenia         2–3   NEC Nijmegen
+  Arsenal                2–4   Real Madrid                            AZ Alkmaar             1–0   SK Sturm Graz
+  Borussia Dortmund      2–1   Internazionale                         Hapoel Be'er           1–5   Juventus
+  LASK Linz              2–2   Fenerbahce                             Jagiellonia Bialystok  2–2   Crystal Palace
+  Lens                   4–0   Bodo/Glimt                             Marseille              1–1   Celta Vigo
+  Liverpool              1–2   FC Porto                               NK Celje               1–1   Olympiacos
+  PSV Eindhoven          1–1   Atlético Madrid                        Omonia Nicosia         2–3   Celtic
+  VfB Stuttgart          0–1   Lille                                  Stade Rennais          2–1   Dinamo Zagreb
+                                                                      AC Milan               3–0   Sunderland
+                                                                      AFC Bournemouth        2–3   Viktoria Plzen
+                                                                      Bayer Leverkusen       4–0   Besiktas
+                                                                      Benfica                6–1   OFI Crete
+                                                                      Lech Poznan            2–1   Ferencvaros
+                                                                      Levski Sofia           3–3   Lillestrom
+                                                                      Lyon                   2–2   Union St.-Gilloise
+                                                                      RB Salzburg            1–0   Sparta Prague
+                                                                      Real Sociedad          3–2   Torreense
 
-Standings from ESPN.com 12.11.26
+Standings from ESPN.com 12.12.26

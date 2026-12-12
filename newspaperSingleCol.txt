@@ -82,19 +82,19 @@ E. Frankfurt           12   5   4   3  19  -3
 FC Augsburg            12   5   3   4  18   8
 Mainz                  12   5   1   6  16   0
 SV Elversberg          12   5   1   6  16  -4
-Hamburg SV             12   5   1   6  16 -13
+Hamburg SV             13   5   1   7  16 -15
 VfB Stuttgart          12   4   2   6  14  -3
 FC Cologne             12   3   4   5  13  -1
 SC Paderborn 07        12   3   4   5  13  -1
 TSG Hoffenheim         12   4   1   7  13  -6
-Schalke 04             12   1   4   7   7 -14
+Schalke 04             13   2   4   7  10 -12
 1. FC Union Berlin     12   1   4   7   7 -20
 M'gladbach             12   1   2   9   5 -16
 
 Bundesliga Fixtures
 -------------------
 Friday, December 11
-  Hamburg SV             vs    Schalke 04
+  Hamburg SV             1–3   Schalke 04
 Saturday, December 12
   Borussia Dortmund      vs    FC Augsburg
   FC Cologne             vs    RB Leipzig
@@ -161,11 +161,11 @@ Brest                  13   6   3   4  21   7
 Nice                   13   6   2   5  20   4
 Stade Rennais          13   6   2   5  20   0
 Lorient                13   5   4   4  19   1
+Toulouse               14   4   6   4  18   0
 Lens                   13   5   2   6  17   4
-Toulouse               13   4   5   4  17   0
 Le Mans                13   3   6   4  15  -5
 Strasbourg             13   4   1   8  13  -5
-AJ Auxerre             13   3   3   7  12 -13
+AJ Auxerre             14   3   4   7  13 -13
 Troyes                 13   3   2   8  11 -12
 Angers                 13   2   2   9   8 -18
 Le Havre AC            13   1   2  10   5 -16
@@ -173,7 +173,7 @@ Le Havre AC            13   1   2  10   5 -16
 Ligue 1 Fixtures
 ----------------
 Friday, December 11
-  AJ Auxerre             vs    Toulouse
+  AJ Auxerre             1–1   Toulouse
 Saturday, December 12
   Paris S-G              vs    Paris FC
   Angers                 vs    Strasbourg
@@ -194,7 +194,7 @@ AS Roma                14  10   3   1  33  28
 Internazionale         14  10   3   1  33  19
 AC Milan               14  10   3   1  33  16
 Como                   14   9   2   3  29  11
-Frosinone              14   7   3   4  24   8
+Frosinone              15   8   3   4  27   9
 Juventus               14   7   3   4  24   8
 Bologna                14   6   4   4  22   3
 Napoli                 14   5   4   5  19   4
@@ -207,13 +207,13 @@ Lecce                  14   4   1   9  13 -13
 Fiorentina             14   3   3   8  12 -10
 Venezia                14   3   1  10  10 -16
 Sassuolo               14   2   3   9   9 -16
-Udinese                14   2   3   9   9 -16
+Udinese                15   2   3  10   9 -17
 Parma                  14   2   2  10   8 -16
 
 Serie A Fixtures
 ----------------
 Friday, December 11
-  Udinese                vs    Frosinone
+  Udinese                2–3   Frosinone
 Saturday, December 12
   Cagliari               vs    Venezia
   Lecce                  vs    Sassuolo
@@ -235,7 +235,7 @@ Barcelona              16  15   0   1  45  44
 Real Madrid            16  12   1   3  37  25
 Atlético Madrid        16  11   1   4  34  15
 Real Betis             15   9   3   3  30   5
-Sevilla                15   7   4   4  25   5
+Sevilla                16   7   5   4  26   5
 Athletic Club          15   6   5   4  23   9
 Real Sociedad          16   7   1   8  22  -8
 Villarreal             15   6   3   6  21   4
@@ -249,7 +249,7 @@ Valencia               15   4   4   7  16  -8
 Celta Vigo             15   2   7   6  13  -5
 Getafe                 15   3   4   8  13 -16
 Levante                15   2   6   7  12  -8
-Elche                  15   2   5   8  11  -9
+Elche                  16   2   6   8  12  -9
 Málaga                 15   0   5  10   5 -21
 
 La Liga Fixtures
@@ -257,9 +257,9 @@ La Liga Fixtures
 Wednesday, December 09
   Rayo Vallecano         0–5   Athletic Club
 Friday, December 11
-  Elche                  vs    Sevilla
+  Elche                  0–0   Sevilla
 Saturday, December 12
-  Levante                vs    Alavés
+  Levante                0–0   Alavés
   Villarreal             vs    Rayo Vallecano
   Málaga                 vs    Barcelona
   Real Betis             vs    Racing Santander
@@ -370,16 +370,6 @@ SVK Slovan Bratislava       6   0   0   6   0 -21
 
 Champions League Fixtures
 -------------------------
-Tuesday, December 08
-  Viking FK              3–2   Feyenoord Rotterdam
-  Villarreal             4–2   Sabah FK
-  AEK Athens             3–3   Galatasaray
-  AS Roma                0–0   Sporting CP
-  Aston Villa            1–1   Paris S-G
-  Barcelona              2–1   Manchester City
-  Bayern Munich          3–5   Slavia Prague
-  Manchester United      1–1   RB Leipzig
-  Napoli                 2–1   Club Brugge
 Wednesday, December 09
   Real Betis             0–0   Como
   Slovan Bratislava      0–3   Shakhtar Donetsk
@@ -455,4 +445,4 @@ Thursday, December 10
   Real Sociedad          3–2   Torreense
 
 
-Standings from ESPN.com 12.11.26
+Standings from ESPN.com 12.12.26
