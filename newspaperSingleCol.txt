@@ -93,8 +93,6 @@ M'gladbach             13   1   3   9   6 -16
 
 Bundesliga Fixtures
 -------------------
-Friday, December 11
-  Hamburg SV             1–3   Schalke 04
 Saturday, December 12
   Borussia Dortmund      4–2   FC Augsburg
   FC Cologne             4–1   RB Leipzig
@@ -105,6 +103,8 @@ Sunday, December 13
   Mainz                  1–4   SC Freiburg
   TSG Hoffenheim         3–1   Bayern Munich
   Werder Bremen          0–3   Bayer Leverkusen
+Friday, December 18
+  Bayern Munich          vs    Werder Bremen
 
 
 Premier League
@@ -115,13 +115,13 @@ Manchester City        15   8   4   3  28  10
 Brighton & Hove Albion 15   8   3   4  27  17
 Liverpool              15   7   5   3  26   6
 Brentford              15   6   7   2  25  15
+Hull City              15   6   6   3  24   7
 Leeds United           15   6   6   3  24   7
 Chelsea                15   7   2   6  23   3
 Aston Villa            15   5   7   3  22   4
 Newcastle United       15   6   4   5  22   1
 AFC Bournemouth        15   6   4   5  22   0
-Hull City              14   5   6   3  21   5
-Tottenham Hotspur      14   5   5   4  20   3
+Tottenham Hotspur      15   5   5   5  20   1
 Everton                15   4   6   5  18  -4
 Nottingham Forest      15   3   6   6  15  -5
 Coventry City          15   5   0  10  15 -17
@@ -145,7 +145,7 @@ Sunday, December 13
   Coventry City          0–6   Aston Villa
   Crystal Palace         2–1   Manchester United
 Monday, December 14
-  Hull City              vs    Tottenham Hotspur
+  Hull City              2–0   Tottenham Hotspur
 
 
 Ligue 1
@@ -172,8 +172,6 @@ Le Havre AC            14   2   2  10   8 -14
 
 Ligue 1 Fixtures
 ----------------
-Friday, December 11
-  AJ Auxerre             1–1   Toulouse
 Saturday, December 12
   Paris S-G              2–0   Paris FC
   Angers                 1–0   Strasbourg
@@ -195,14 +193,14 @@ AC Milan               15  10   4   1  34  16
 AS Roma                15  10   3   2  33  27
 Como                   15  10   2   3  32  12
 Frosinone              15   8   3   4  27   9
-Juventus               14   7   3   4  24   8
+Juventus               15   7   3   5  24   7
 Bologna                15   6   4   5  22   2
+Atalanta               15   6   4   5  22   1
 Napoli                 15   5   5   5  20   4
-Atalanta               14   5   4   5  19  -2
-Genoa                  14   5   2   7  17  -7
+Genoa                  15   5   2   8  17 -10
 Cagliari               15   5   2   8  17 -10
 Torino                 15   4   4   7  16  -4
-Monza                  14   4   1   9  13  -7
+Monza                  15   5   1   9  16  -6
 Lecce                  15   4   1  10  13 -14
 Fiorentina             15   3   3   9  12 -11
 Sassuolo               15   3   3   9  12 -15
@@ -212,8 +210,6 @@ Udinese                15   2   3  10   9 -17
 
 Serie A Fixtures
 ----------------
-Friday, December 11
-  Udinese                2–3   Frosinone
 Saturday, December 12
   Cagliari               0–0   Venezia
   Lecce                  0–1   Sassuolo
@@ -224,8 +220,11 @@ Sunday, December 13
   Parma                  1–0   Fiorentina
   Napoli                 1–1   AC Milan
 Monday, December 14
-  Atalanta               vs    Genoa
-  Juventus               vs    Monza
+  Atalanta               3–0   Genoa
+  Juventus               1–2   Monza
+Friday, December 18
+  Frosinone              vs    Lazio
+  Lecce                  vs    Internazionale
 
 
 La Liga
@@ -243,10 +242,10 @@ Alavés                 16   5   6   5  21   1
 Racing Santander       16   6   3   7  21 -11
 Deportivo              16   4   7   5  19  -4
 Osasuna                16   5   4   7  19 -13
+Espanyol               16   4   6   6  18   0
 Rayo Vallecano         16   5   3   8  18 -12
-Espanyol               15   4   5   6  17   0
 Valencia               16   4   5   7  17  -8
-Celta Vigo             15   2   7   6  13  -5
+Celta Vigo             16   2   8   6  14  -5
 Levante                16   2   7   7  13  -8
 Getafe                 16   3   4   9  13 -18
 Elche                  16   2   6   8  12  -9
@@ -254,8 +253,6 @@ Málaga                 16   0   5  11   5 -27
 
 La Liga Fixtures
 ----------------
-Friday, December 11
-  Elche                  0–0   Sevilla
 Saturday, December 12
   Levante                3–3   Alavés
   Villarreal             2–0   Rayo Vallecano
@@ -267,7 +264,7 @@ Sunday, December 13
   Real Sociedad          2–0   Getafe
   Real Madrid            5–0   Osasuna
 Monday, December 14
-  Espanyol               vs    Celta Vigo
+  Espanyol               1–1   Celta Vigo
 
 
 Scottish Premiership
@@ -406,4 +403,4 @@ ISR Hapoel Be'er            6   0   1   5   1 -12
 ARM Ararat-Armenia          6   0   0   6   0 -13
 
 
-Standings from ESPN.com 12.14.26
+Standings from ESPN.com 12.15.26

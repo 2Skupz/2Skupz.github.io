@@ -28,13 +28,13 @@ Manchester City        15   8   4   3  30  20  10  28               Celtic      
 Brighton & Hove Albion 15   8   3   4  28  11  17  27               Heart of Midlothian    17  11   2   4  49  24  25  35
 Liverpool              15   7   5   3  21  15   6  26               Falkirk                18   7   5   6  24  19   5  26
 Brentford              15   6   7   2  28  13  15  25               Dundee United          17   6   5   6  25  30  -5  23
-Leeds United           15   6   6   3  19  12   7  24               St Johnstone           17   5   5   7  27  33  -6  20
-Chelsea                15   7   2   6  30  27   3  23               Dundee                 18   6   2  10  22  33 -11  20
-Aston Villa            15   5   7   3  27  23   4  22               St Mirren              18   6   2  10  20  36 -16  20
-Newcastle United       15   6   4   5  21  20   1  22               Aberdeen               18   5   3  10  22  29  -7  18
-AFC Bournemouth        15   6   4   5  21  21   0  22               Kilmarnock             18   5   3  10  24  37 -13  18
-Hull City              14   5   6   3  19  14   5  21               Motherwell             18   4   5   9  20  28  -8  17
-Tottenham Hotspur      14   5   5   4  16  13   3  20               Hibernian              17   5   2  10  20  28  -8  17
+Hull City              15   6   6   3  21  14   7  24               St Johnstone           17   5   5   7  27  33  -6  20
+Leeds United           15   6   6   3  19  12   7  24               Dundee                 18   6   2  10  22  33 -11  20
+Chelsea                15   7   2   6  30  27   3  23               St Mirren              18   6   2  10  20  36 -16  20
+Aston Villa            15   5   7   3  27  23   4  22               Aberdeen               18   5   3  10  22  29  -7  18
+Newcastle United       15   6   4   5  21  20   1  22               Kilmarnock             18   5   3  10  24  37 -13  18
+AFC Bournemouth        15   6   4   5  21  21   0  22               Motherwell             18   4   5   9  20  28  -8  17
+Tottenham Hotspur      15   5   5   5  16  15   1  20               Hibernian              17   5   2  10  20  28  -8  17
 Everton                15   4   6   5  17  21  -4  18               
 Nottingham Forest      15   3   6   6  15  20  -5  15               
 Coventry City          15   5   0  10  16  33 -17  15               
@@ -58,7 +58,7 @@ Sunday, December 13                                                   Heart of M
   Coventry City          0–6   Aston Villa                          
   Crystal Palace         2–1   Manchester United                    
 Monday, December 14                                                 
-  Hull City              vs    Tottenham Hotspur                    
+  Hull City              2–0   Tottenham Hotspur                    
 
 La Liga                                                             Serie A
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
@@ -68,16 +68,16 @@ Atlético Madrid        17  11   2   4  37  22  15  35               AC Milan   
 Real Betis             16   9   4   3  28  23   5  31               AS Roma                15  10   3   2  41  14  27  33
 Sevilla                16   7   5   4  28  23   5  26               Como                   15  10   2   3  25  13  12  32
 Real Sociedad          17   8   1   8  28  34  -6  25               Frosinone              15   8   3   4  35  26   9  27
-Athletic Club          16   6   6   4  26  17   9  24               Juventus               14   7   3   4  23  15   8  24
+Athletic Club          16   6   6   4  26  17   9  24               Juventus               15   7   3   5  24  17   7  24
 Villarreal             16   7   3   6  26  20   6  24               Bologna                15   6   4   5  19  17   2  22
-Alavés                 16   5   6   5  25  24   1  21               Napoli                 15   5   5   5  20  16   4  20
-Racing Santander       16   6   3   7  25  36 -11  21               Atalanta               14   5   4   5  25  27  -2  19
-Deportivo              16   4   7   5  20  24  -4  19               Genoa                  14   5   2   7  15  22  -7  17
+Alavés                 16   5   6   5  25  24   1  21               Atalanta               15   6   4   5  28  27   1  22
+Racing Santander       16   6   3   7  25  36 -11  21               Napoli                 15   5   5   5  20  16   4  20
+Deportivo              16   4   7   5  20  24  -4  19               Genoa                  15   5   2   8  15  25 -10  17
 Osasuna                16   5   4   7  16  29 -13  19               Cagliari               15   5   2   8  11  21 -10  17
-Rayo Vallecano         16   5   3   8  18  30 -12  18               Torino                 15   4   4   7  21  25  -4  16
-Espanyol               15   4   5   6  16  16   0  17               Monza                  14   4   1   9  22  29  -7  13
+Espanyol               16   4   6   6  17  17   0  18               Torino                 15   4   4   7  21  25  -4  16
+Rayo Vallecano         16   5   3   8  18  30 -12  18               Monza                  15   5   1   9  24  30  -6  16
 Valencia               16   4   5   7  15  23  -8  17               Lecce                  15   4   1  10  14  28 -14  13
-Celta Vigo             15   2   7   6  13  18  -5  13               Fiorentina             15   3   3   9  20  31 -11  12
+Celta Vigo             16   2   8   6  14  19  -5  14               Fiorentina             15   3   3   9  20  31 -11  12
 Levante                16   2   7   7  22  30  -8  13               Sassuolo               15   3   3   9  18  33 -15  12
 Getafe                 16   3   4   9   8  26 -18  13               Parma                  15   3   2  10  11  26 -15  11
 Elche                  16   2   6   8  17  26  -9  12               Venezia                15   3   2  10  10  26 -16  11
@@ -85,8 +85,6 @@ Málaga                 16   0   5  11  13  40 -27   5               Udinese    
 
 La Liga Fixtures                                                    Serie A Fixtures
 ----------------                                                    ----------------
-Friday, December 11                                                 Friday, December 11
-  Elche                  0–0   Sevilla                                Udinese                2–3   Frosinone
 Saturday, December 12                                               Saturday, December 12
   Levante                3–3   Alavés                                 Cagliari               0–0   Venezia
   Villarreal             2–0   Rayo Vallecano                         Lecce                  0–1   Sassuolo
@@ -97,8 +95,11 @@ Sunday, December 13                                                   Lazio     
   Deportivo              1–1   Athletic Club                          Parma                  1–0   Fiorentina
   Real Sociedad          2–0   Getafe                                 Napoli                 1–1   AC Milan
   Real Madrid            5–0   Osasuna                              Monday, December 14
-Monday, December 14                                                   Atalanta               vs    Genoa
-  Espanyol               vs    Celta Vigo                             Juventus               vs    Monza
+Monday, December 14                                                   Atalanta               3–0   Genoa
+  Espanyol               1–1   Celta Vigo                             Juventus               1–2   Monza
+                                                                    Friday, December 18
+                                                                      Frosinone              vs    Lazio
+                                                                      Lecce                  vs    Internazionale
 
 Bundesliga                                                          Ligue 1
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
@@ -123,8 +124,6 @@ M'gladbach             13   1   3   9  18  34 -16   6               Le Havre AC 
 
 Bundesliga Fixtures                                                 Ligue 1 Fixtures
 -------------------                                                 ----------------
-Friday, December 11                                                 Friday, December 11
-  Hamburg SV             1–3   Schalke 04                             AJ Auxerre             1–1   Toulouse
 Saturday, December 12                                               Saturday, December 12
   Borussia Dortmund      4–2   FC Augsburg                            Paris S-G              2–0   Paris FC
   FC Cologne             4–1   RB Leipzig                             Angers                 1–0   Strasbourg
@@ -135,6 +134,8 @@ Sunday, December 13                                                 Sunday, Dece
   Mainz                  1–4   SC Freiburg                            Lorient                2–0   Lille
   TSG Hoffenheim         3–1   Bayern Munich                          Stade Rennais          4–2   AS Monaco
   Werder Bremen          0–3   Bayer Leverkusen                       Lyon                   1–2   Marseille
+Friday, December 18                                                 
+  Bayern Munich          vs    Werder Bremen                        
 
 Allsvenskan                                                         Liga MX
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
@@ -204,4 +205,4 @@ AZE Sabah FK                6   1   0   5   7  18 -11   3           ISR Hapoel B
 SVK Slovan Bratislava       6   0   0   6   1  22 -21   0           ARM Ararat-Armenia          6   0   0   6   6  19 -13   0
 
 
-Standings from ESPN.com 12.14.26
+Standings from ESPN.com 12.15.26

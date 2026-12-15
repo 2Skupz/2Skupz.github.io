@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-14 06:28",
-  "games_counted": 207,
+  "generated": "2026-12-15 06:28",
+  "games_counted": 208,
   "AFC": {
     "has_ties": false,
     "divisions": {
@@ -109,26 +109,6 @@
           "gb": "-"
         },
         {
-          "abbr": "PIT",
-          "name": "Pittsburgh Steelers",
-          "division": "North",
-          "tb_w": 8,
-          "tb_t": 0,
-          "tb_l": 4,
-          "tb_pct": ".667",
-          "w": 8,
-          "l": 4,
-          "t": 0,
-          "pct": ".667",
-          "div": "2-2",
-          "conf": "5-3",
-          "streak": "W2",
-          "diff": "+38",
-          "rank": 2,
-          "in_wc": true,
-          "gb": "0.5"
-        },
-        {
           "abbr": "CLE",
           "name": "Cleveland Browns",
           "division": "North",
@@ -144,8 +124,30 @@
           "conf": "5-4",
           "streak": "W2",
           "diff": "-4",
+          "rank": 2,
+          "in_wc": true,
+          "tie_number": 1,
+          "gb": "1"
+        },
+        {
+          "abbr": "PIT",
+          "name": "Pittsburgh Steelers",
+          "division": "North",
+          "tb_w": 8,
+          "tb_t": 0,
+          "tb_l": 5,
+          "tb_pct": ".615",
+          "w": 8,
+          "l": 5,
+          "t": 0,
+          "pct": ".615",
+          "div": "2-2",
+          "conf": "5-4",
+          "streak": "L1",
+          "diff": "+20",
           "rank": 3,
           "in_wc": true,
+          "tie_number": 1,
           "gb": "1"
         },
         {
@@ -256,18 +258,18 @@
           "abbr": "JAX",
           "name": "Jacksonville Jaguars",
           "division": "South",
-          "tb_w": 8,
+          "tb_w": 9,
           "tb_t": 0,
           "tb_l": 4,
-          "tb_pct": ".667",
-          "w": 8,
+          "tb_pct": ".692",
+          "w": 9,
           "l": 4,
           "t": 0,
-          "pct": ".667",
+          "pct": ".692",
           "div": "3-1",
-          "conf": "7-2",
-          "streak": "L1",
-          "diff": "+119",
+          "conf": "8-2",
+          "streak": "W1",
+          "diff": "+137",
           "rank": 1,
           "in_wc": false,
           "gb": "-"
@@ -290,7 +292,7 @@
           "diff": "+34",
           "rank": 2,
           "in_wc": false,
-          "gb": "3.5"
+          "gb": "4"
         },
         {
           "abbr": "IND",
@@ -310,7 +312,7 @@
           "diff": "-63",
           "rank": 3,
           "in_wc": false,
-          "gb": "4.5"
+          "gb": "5"
         },
         {
           "abbr": "TEN",
@@ -330,7 +332,7 @@
           "diff": "-110",
           "rank": 4,
           "in_wc": false,
-          "gb": "6.5"
+          "gb": "7"
         }
       ]
     },
@@ -372,6 +374,25 @@
         "rank": 2
       },
       {
+        "abbr": "JAX",
+        "name": "Jacksonville Jaguars",
+        "division": "South",
+        "tb_w": 9,
+        "tb_t": 0,
+        "tb_l": 4,
+        "tb_pct": ".692",
+        "w": 9,
+        "l": 4,
+        "t": 0,
+        "pct": ".692",
+        "div": "3-1",
+        "conf": "8-2",
+        "streak": "W1",
+        "diff": "+137",
+        "rank": 3,
+        "tie_number": 2
+      },
+      {
         "abbr": "CIN",
         "name": "Cincinnati Bengals",
         "division": "North",
@@ -387,25 +408,8 @@
         "conf": "6-3",
         "streak": "W1",
         "diff": "+86",
-        "rank": 3
-      },
-      {
-        "abbr": "JAX",
-        "name": "Jacksonville Jaguars",
-        "division": "South",
-        "tb_w": 8,
-        "tb_t": 0,
-        "tb_l": 4,
-        "tb_pct": ".667",
-        "w": 8,
-        "l": 4,
-        "t": 0,
-        "pct": ".667",
-        "div": "3-1",
-        "conf": "7-2",
-        "streak": "L1",
-        "diff": "+119",
-        "rank": 4
+        "rank": 4,
+        "tie_number": 2
       }
     ],
     "wildcard": [
@@ -430,26 +434,6 @@
         "wcgb": "-"
       },
       {
-        "abbr": "PIT",
-        "name": "Pittsburgh Steelers",
-        "division": "North",
-        "tb_w": 8,
-        "tb_t": 0,
-        "tb_l": 4,
-        "tb_pct": ".667",
-        "w": 8,
-        "l": 4,
-        "t": 0,
-        "pct": ".667",
-        "div": "2-2",
-        "conf": "5-3",
-        "streak": "W2",
-        "diff": "+38",
-        "wc_rank": 2,
-        "in_wc": true,
-        "wcgb": "0.5"
-      },
-      {
         "abbr": "CLE",
         "name": "Cleveland Browns",
         "division": "North",
@@ -465,8 +449,30 @@
         "conf": "5-4",
         "streak": "W2",
         "diff": "-4",
+        "wc_rank": 2,
+        "in_wc": true,
+        "tie_number": 3,
+        "wcgb": "1"
+      },
+      {
+        "abbr": "PIT",
+        "name": "Pittsburgh Steelers",
+        "division": "North",
+        "tb_w": 8,
+        "tb_t": 0,
+        "tb_l": 5,
+        "tb_pct": ".615",
+        "w": 8,
+        "l": 5,
+        "t": 0,
+        "pct": ".615",
+        "div": "2-2",
+        "conf": "5-4",
+        "streak": "L1",
+        "diff": "+20",
         "wc_rank": 3,
         "in_wc": true,
+        "tie_number": 3,
         "wcgb": "1"
       },
       {
@@ -507,7 +513,7 @@
         "diff": "+34",
         "wc_rank": 5,
         "in_wc": false,
-        "tie_number": 1,
+        "tie_number": 4,
         "wcgb": "4"
       },
       {
@@ -528,7 +534,7 @@
         "diff": "-72",
         "wc_rank": 6,
         "in_wc": false,
-        "tie_number": 1,
+        "tie_number": 4,
         "wcgb": "4"
       },
       {
@@ -549,7 +555,7 @@
         "diff": "-48",
         "wc_rank": 7,
         "in_wc": false,
-        "tie_number": 2,
+        "tie_number": 5,
         "wcgb": "5"
       },
       {
@@ -570,7 +576,7 @@
         "diff": "-56",
         "wc_rank": 8,
         "in_wc": false,
-        "tie_number": 2,
+        "tie_number": 5,
         "wcgb": "5"
       },
       {
@@ -591,7 +597,7 @@
         "diff": "-63",
         "wc_rank": 9,
         "in_wc": false,
-        "tie_number": 2,
+        "tie_number": 5,
         "wcgb": "5"
       },
       {
@@ -612,7 +618,7 @@
         "diff": "-108",
         "wc_rank": 10,
         "in_wc": false,
-        "tie_number": 3,
+        "tie_number": 6,
         "wcgb": "7"
       },
       {
@@ -633,7 +639,7 @@
         "diff": "-110",
         "wc_rank": 11,
         "in_wc": false,
-        "tie_number": 3,
+        "tie_number": 6,
         "wcgb": "7"
       },
       {
@@ -660,6 +666,42 @@
     "ties": [
       {
         "teams": [
+          "CLE",
+          "PIT"
+        ],
+        "record": "8-5",
+        "steps": [
+          "CLE over PIT on division record (3-1 vs. 2-2)"
+        ],
+        "number": 1,
+        "label": "AFC North"
+      },
+      {
+        "teams": [
+          "JAX",
+          "CIN"
+        ],
+        "record": "9-4",
+        "steps": [
+          "JAX over CIN on head-to-head (1-0)"
+        ],
+        "number": 2,
+        "label": "AFC Division Leaders"
+      },
+      {
+        "teams": [
+          "CLE",
+          "PIT"
+        ],
+        "record": "8-5",
+        "steps": [
+          "Division rule: PIT ranked behind their division mate"
+        ],
+        "number": 3,
+        "label": "AFC Wild Card"
+      },
+      {
+        "teams": [
           "HOU",
           "LV"
         ],
@@ -667,7 +709,7 @@
         "steps": [
           "HOU over LV on conference record (5-5 vs. 4-5)"
         ],
-        "number": 1,
+        "number": 4,
         "label": "AFC Wild Card"
       },
       {
@@ -680,7 +722,7 @@
         "steps": [
           "Record against each other: BAL 1-1, NYJ 2-0, IND 0-2"
         ],
-        "number": 2,
+        "number": 5,
         "label": "AFC Wild Card"
       },
       {
@@ -692,7 +734,7 @@
         "steps": [
           "LAC over TEN on conference record (2-7 vs. 1-7)"
         ],
-        "number": 3,
+        "number": 6,
         "label": "AFC Wild Card"
       }
     ]

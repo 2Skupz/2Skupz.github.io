@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-14 06:28",
-  "games_counted": 207,
+  "generated": "2026-12-15 06:28",
+  "games_counted": 208,
   "conferences": {
     "AFC": {
       "teams": [
@@ -65,9 +65,9 @@
           "abbr": "JAX",
           "name": "Jacksonville Jaguars",
           "division": "South",
-          "record": "8-4",
-          "pf": 333,
-          "pa": 214
+          "record": "9-4",
+          "pf": 360,
+          "pa": 223
         },
         {
           "abbr": "KC",
@@ -121,9 +121,9 @@
           "abbr": "PIT",
           "name": "Pittsburgh Steelers",
           "division": "North",
-          "record": "8-4",
-          "pf": 254,
-          "pa": 216
+          "record": "8-5",
+          "pf": 263,
+          "pa": 243
         },
         {
           "abbr": "TEN",
@@ -141,8 +141,8 @@
           "ties": 0
         },
         "BUF": {
-          "wins": 14,
-          "losses": 1,
+          "wins": 13,
+          "losses": 2,
           "ties": 0
         },
         "CIN": {
@@ -171,8 +171,8 @@
           "ties": 0
         },
         "JAX": {
-          "wins": 12,
-          "losses": 3,
+          "wins": 13,
+          "losses": 2,
           "ties": 0
         },
         "KC": {
@@ -722,32 +722,16 @@
             {
               "step": "Conference record",
               "team1": "7-2",
-              "team2": "7-2",
+              "team2": "8-2",
               "applied": true,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Common games (min 4)",
-              "team1": "2-2",
-              "team2": "2-1",
-              "applied": false,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Strength of victory",
-              "team1": "64-79",
-              "team2": "40-64",
-              "applied": true,
-              "winner": "BUF",
+              "winner": "JAX",
               "available": true,
               "decisive": true
             }
           ],
-          "winner": "BUF",
+          "winner": "JAX",
           "tie": false,
-          "decided_by": "Strength of victory"
+          "decided_by": "Conference record"
         },
         {
           "team1": "BUF",
@@ -886,7 +870,7 @@
             {
               "step": "Conference record",
               "team1": "7-2",
-              "team2": "5-3",
+              "team2": "5-4",
               "applied": true,
               "winner": "BUF",
               "available": true,
@@ -1217,8 +1201,8 @@
             },
             {
               "step": "Common games",
-              "team1": "4-1",
-              "team2": "5-1",
+              "team1": "4-2",
+              "team2": "5-2",
               "applied": true,
               "winner": "PIT",
               "available": true,
@@ -2289,7 +2273,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-2",
+              "team1": "8-2",
               "team2": "6-3",
               "applied": true,
               "winner": "JAX",
@@ -2317,7 +2301,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-2",
+              "team1": "8-2",
               "team2": "2-7",
               "applied": true,
               "winner": "JAX",
@@ -2345,7 +2329,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-2",
+              "team1": "8-2",
               "team2": "4-5",
               "applied": true,
               "winner": "JAX",
@@ -2373,7 +2357,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-2",
+              "team1": "8-2",
               "team2": "1-8",
               "applied": true,
               "winner": "JAX",
@@ -2421,7 +2405,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-2",
+              "team1": "8-2",
               "team2": "4-6",
               "applied": true,
               "winner": "JAX",
@@ -2441,16 +2425,8 @@
           "steps": [
             {
               "step": "Head-to-head",
-              "team1": "\u2014",
-              "team2": "\u2014",
-              "applied": false,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Conference record",
-              "team1": "7-2",
-              "team2": "5-3",
+              "team1": "1-0",
+              "team2": "0-1",
               "applied": true,
               "winner": "JAX",
               "available": true,
@@ -2459,7 +2435,7 @@
           ],
           "winner": "JAX",
           "tie": false,
-          "decided_by": "Conference record"
+          "decided_by": "Head-to-head"
         },
         {
           "team1": "JAX",
@@ -2606,7 +2582,7 @@
             {
               "step": "Conference record",
               "team1": "6-3",
-              "team2": "5-3",
+              "team2": "5-4",
               "applied": true,
               "winner": "KC",
               "available": true,
@@ -2766,7 +2742,7 @@
             {
               "step": "Conference record",
               "team1": "2-7",
-              "team2": "5-3",
+              "team2": "5-4",
               "applied": true,
               "winner": "PIT",
               "available": true,
@@ -2882,7 +2858,7 @@
             {
               "step": "Conference record",
               "team1": "4-5",
-              "team2": "5-3",
+              "team2": "5-4",
               "applied": true,
               "winner": "PIT",
               "available": true,
@@ -3002,7 +2978,7 @@
             {
               "step": "Conference record",
               "team1": "1-8",
-              "team2": "5-3",
+              "team2": "5-4",
               "applied": true,
               "winner": "PIT",
               "available": true,
@@ -3126,7 +3102,7 @@
             {
               "step": "Conference record",
               "team1": "4-6",
-              "team2": "5-3",
+              "team2": "5-4",
               "applied": true,
               "winner": "PIT",
               "available": true,
@@ -3173,7 +3149,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "5-3",
+              "team1": "5-4",
               "team2": "1-7",
               "applied": true,
               "winner": "PIT",

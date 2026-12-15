@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-14 06:28",
-  "games_counted": 207,
+  "generated": "2026-12-15 06:28",
+  "games_counted": 208,
   "AFC": {
     "has_ties": false,
     "divisions": {
@@ -107,20 +107,18 @@
           "tb_l": 1,
           "tb_pct": ".933",
           "rank": 1,
-          "in_wc": false,
-          "tie_number": 1
+          "in_wc": false
         },
         {
           "abbr": "BUF",
           "name": "Buffalo Bills",
           "division": "East",
-          "tb_w": 14,
+          "tb_w": 13,
           "tb_t": 0,
-          "tb_l": 1,
-          "tb_pct": ".933",
+          "tb_l": 2,
+          "tb_pct": ".867",
           "rank": 2,
-          "in_wc": true,
-          "tie_number": 1
+          "in_wc": true
         },
         {
           "abbr": "NYJ",
@@ -150,10 +148,10 @@
           "abbr": "JAX",
           "name": "Jacksonville Jaguars",
           "division": "South",
-          "tb_w": 12,
+          "tb_w": 13,
           "tb_t": 0,
-          "tb_l": 3,
-          "tb_pct": ".800",
+          "tb_l": 2,
+          "tb_pct": ".867",
           "rank": 1,
           "in_wc": false
         },
@@ -178,7 +176,7 @@
           "tb_pct": ".133",
           "rank": 3,
           "in_wc": false,
-          "tie_number": 2
+          "tie_number": 1
         },
         {
           "abbr": "IND",
@@ -190,7 +188,7 @@
           "tb_pct": ".133",
           "rank": 4,
           "in_wc": false,
-          "tie_number": 2
+          "tie_number": 1
         }
       ]
     },
@@ -206,6 +204,16 @@
         "rank": 1
       },
       {
+        "abbr": "JAX",
+        "name": "Jacksonville Jaguars",
+        "division": "South",
+        "tb_w": 13,
+        "tb_t": 0,
+        "tb_l": 2,
+        "tb_pct": ".867",
+        "rank": 2
+      },
+      {
         "abbr": "DEN",
         "name": "Denver Broncos",
         "division": "West",
@@ -213,19 +221,7 @@
         "tb_t": 0,
         "tb_l": 3,
         "tb_pct": ".800",
-        "rank": 2,
-        "tie_number": 3
-      },
-      {
-        "abbr": "JAX",
-        "name": "Jacksonville Jaguars",
-        "division": "South",
-        "tb_w": 12,
-        "tb_t": 0,
-        "tb_l": 3,
-        "tb_pct": ".800",
-        "rank": 3,
-        "tie_number": 3
+        "rank": 3
       },
       {
         "abbr": "PIT",
@@ -243,10 +239,10 @@
         "abbr": "BUF",
         "name": "Buffalo Bills",
         "division": "East",
-        "tb_w": 14,
+        "tb_w": 13,
         "tb_t": 0,
-        "tb_l": 1,
-        "tb_pct": ".933",
+        "tb_l": 2,
+        "tb_pct": ".867",
         "wc_rank": 1,
         "in_wc": true
       },
@@ -282,7 +278,7 @@
         "tb_pct": ".533",
         "wc_rank": 4,
         "in_wc": false,
-        "tie_number": 4
+        "tie_number": 2
       },
       {
         "abbr": "HOU",
@@ -294,7 +290,7 @@
         "tb_pct": ".533",
         "wc_rank": 5,
         "in_wc": false,
-        "tie_number": 4
+        "tie_number": 2
       },
       {
         "abbr": "LV",
@@ -328,7 +324,7 @@
         "tb_pct": ".200",
         "wc_rank": 8,
         "in_wc": false,
-        "tie_number": 5
+        "tie_number": 3
       },
       {
         "abbr": "BAL",
@@ -340,7 +336,7 @@
         "tb_pct": ".200",
         "wc_rank": 9,
         "in_wc": false,
-        "tie_number": 5
+        "tie_number": 3
       },
       {
         "abbr": "TEN",
@@ -352,7 +348,7 @@
         "tb_pct": ".133",
         "wc_rank": 10,
         "in_wc": false,
-        "tie_number": 6
+        "tie_number": 4
       },
       {
         "abbr": "IND",
@@ -364,7 +360,7 @@
         "tb_pct": ".133",
         "wc_rank": 11,
         "in_wc": false,
-        "tie_number": 6
+        "tie_number": 4
       },
       {
         "abbr": "MIA",
@@ -381,18 +377,6 @@
     "ties": [
       {
         "teams": [
-          "NE",
-          "BUF"
-        ],
-        "record": "14-1",
-        "steps": [
-          "NE over BUF on head-to-head (2-0)"
-        ],
-        "number": 1,
-        "label": "AFC East"
-      },
-      {
-        "teams": [
           "TEN",
           "IND"
         ],
@@ -400,20 +384,8 @@
         "steps": [
           "TEN over IND on head-to-head (1-0)"
         ],
-        "number": 2,
+        "number": 1,
         "label": "AFC South"
-      },
-      {
-        "teams": [
-          "DEN",
-          "JAX"
-        ],
-        "record": "12-3",
-        "steps": [
-          "DEN over JAX on head-to-head (1-0)"
-        ],
-        "number": 3,
-        "label": "AFC Division Leaders"
       },
       {
         "teams": [
@@ -424,7 +396,7 @@
         "steps": [
           "CLE over HOU on head-to-head (1-0)"
         ],
-        "number": 4,
+        "number": 2,
         "label": "AFC Wild Card"
       },
       {
@@ -436,7 +408,7 @@
         "steps": [
           "LAC over BAL on head-to-head (1-0)"
         ],
-        "number": 5,
+        "number": 3,
         "label": "AFC Wild Card"
       },
       {
@@ -448,7 +420,7 @@
         "steps": [
           "Division rule: IND ranked behind their division mate"
         ],
-        "number": 6,
+        "number": 4,
         "label": "AFC Wild Card"
       }
     ],
@@ -457,8 +429,8 @@
         {
           "teams": [
             {
-              "abbr": "DEN",
-              "name": "Denver Broncos",
+              "abbr": "JAX",
+              "name": "Jacksonville Jaguars",
               "seed": 2
             },
             {
@@ -468,17 +440,17 @@
             }
           ],
           "winner": {
-            "abbr": "DEN",
-            "name": "Denver Broncos",
+            "abbr": "JAX",
+            "name": "Jacksonville Jaguars",
             "seed": 2
           },
-          "note": "DEN over CIN on conference record (6-2 vs. 6-3)"
+          "note": "JAX over CIN on head-to-head (1-0)"
         },
         {
           "teams": [
             {
-              "abbr": "JAX",
-              "name": "Jacksonville Jaguars",
+              "abbr": "DEN",
+              "name": "Denver Broncos",
               "seed": 3
             },
             {
@@ -488,11 +460,11 @@
             }
           ],
           "winner": {
-            "abbr": "JAX",
-            "name": "Jacksonville Jaguars",
+            "abbr": "DEN",
+            "name": "Denver Broncos",
             "seed": 3
           },
-          "note": "JAX over KC on conference record (7-2 vs. 6-3)"
+          "note": "DEN over KC on common games (7-0 vs. 6-1)"
         },
         {
           "teams": [
@@ -512,7 +484,7 @@
             "name": "Buffalo Bills",
             "seed": 5
           },
-          "note": "BUF over PIT on conference record (7-2 vs. 5-3)"
+          "note": "BUF over PIT on conference record (7-2 vs. 5-4)"
         }
       ],
       "divisional": [
@@ -539,20 +511,20 @@
         {
           "teams": [
             {
-              "abbr": "DEN",
-              "name": "Denver Broncos",
+              "abbr": "JAX",
+              "name": "Jacksonville Jaguars",
               "seed": 2
             },
             {
-              "abbr": "JAX",
-              "name": "Jacksonville Jaguars",
+              "abbr": "DEN",
+              "name": "Denver Broncos",
               "seed": 3
             }
           ],
           "winner": {
             "abbr": "DEN",
             "name": "Denver Broncos",
-            "seed": 2
+            "seed": 3
           },
           "note": "DEN over JAX on head-to-head (1-0)"
         }
@@ -568,7 +540,7 @@
             {
               "abbr": "DEN",
               "name": "Denver Broncos",
-              "seed": 2
+              "seed": 3
             }
           ],
           "winner": {
