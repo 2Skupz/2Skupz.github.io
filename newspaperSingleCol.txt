@@ -93,10 +93,6 @@ M'gladbach             13   1   3   9   6 -16
 
 Bundesliga Fixtures
 -------------------
-Sunday, December 13
-  Mainz                  1–4   SC Freiburg
-  TSG Hoffenheim         3–1   Bayern Munich
-  Werder Bremen          0–3   Bayer Leverkusen
 Friday, December 18
   Bayern Munich          vs    Werder Bremen
 Saturday, December 19
@@ -105,6 +101,10 @@ Saturday, December 19
   Mainz                  vs    FC Cologne
   SV Elversberg          vs    Hamburg SV
   RB Leipzig             vs    Borussia Dortmund
+Sunday, December 20
+  SC Freiburg            vs    VfB Stuttgart
+  1. FC Union Berlin     vs    TSG Hoffenheim
+  Schalke 04             vs    M'gladbach
 
 
 Premier League
@@ -133,12 +133,6 @@ Crystal Palace         15   3   2  10  11 -16
 
 Premier League Fixtures
 -----------------------
-Sunday, December 13
-  Arsenal                4–1   AFC Bournemouth
-  Brighton & Hove Albion 2–1   Everton
-  Sunderland             2–2   Nottingham Forest
-  Coventry City          0–6   Aston Villa
-  Crystal Palace         2–1   Manchester United
 Monday, December 14
   Hull City              2–0   Tottenham Hotspur
 Saturday, December 19
@@ -147,6 +141,11 @@ Saturday, December 19
   Leeds United           vs    Fulham
   Manchester City        vs    Hull City
   Liverpool              vs    Tottenham Hotspur
+Sunday, December 20
+  Brighton & Hove Albion vs    Ipswich Town
+  Nottingham Forest      vs    Everton
+  Sunderland             vs    Crystal Palace
+  Arsenal                vs    Manchester United
 
 
 Ligue 1
@@ -170,13 +169,6 @@ Strasbourg             14   4   1   9  13  -6
 AJ Auxerre             14   3   4   7  13 -13
 Angers                 14   3   2   9  11 -17
 Le Havre AC            14   2   2  10   8 -14
-
-Ligue 1 Fixtures
-----------------
-Sunday, December 13
-  Lorient                2–0   Lille
-  Stade Rennais          4–2   AS Monaco
-  Lyon                   1–2   Marseille
 
 
 Serie A
@@ -205,11 +197,6 @@ Udinese                15   2   3  10   9 -17
 
 Serie A Fixtures
 ----------------
-Sunday, December 13
-  Lazio                  2–1   AS Roma
-  Internazionale         3–3   Torino
-  Parma                  1–0   Fiorentina
-  Napoli                 1–1   AC Milan
 Monday, December 14
   Atalanta               3–0   Genoa
   Juventus               1–2   Monza
@@ -220,6 +207,12 @@ Saturday, December 19
   Sassuolo               vs    Parma
   AC Milan               vs    Como
   AS Roma                vs    Juventus
+Sunday, December 20
+  Fiorentina             vs    Bologna
+  Torino                 vs    Cagliari
+  Venezia                vs    Monza
+  Genoa                  vs    Udinese
+  Atalanta               vs    Napoli
 
 
 La Liga
@@ -248,11 +241,6 @@ Málaga                 16   0   5  11   5 -27
 
 La Liga Fixtures
 ----------------
-Sunday, December 13
-  Atlético Madrid        2–2   Valencia
-  Deportivo              1–1   Athletic Club
-  Real Sociedad          2–0   Getafe
-  Real Madrid            5–0   Osasuna
 Monday, December 14
   Espanyol               1–1   Celta Vigo
 Saturday, December 19
@@ -260,6 +248,12 @@ Saturday, December 19
   Valencia               vs    Espanyol
   Osasuna                vs    Villarreal
   Barcelona              vs    Real Sociedad
+Sunday, December 20
+  Rayo Vallecano         vs    Málaga
+  Celta Vigo             vs    Atlético Madrid
+  Alavés                 vs    Elche
+  Getafe                 vs    Levante
+  Deportivo              vs    Real Madrid
 
 
 Scottish Premiership
@@ -280,13 +274,14 @@ Hibernian              17   5   2  10  17  -8
 
 Scottish Premiership Fixtures
 -----------------------------
-Sunday, December 13
-  Heart of Midlothian    3–0   Motherwell
 Saturday, December 19
   Dundee United          vs    Kilmarnock
   Hibernian              vs    St Johnstone
   Motherwell             vs    Dundee
   St Mirren              vs    Falkirk
+Sunday, December 20
+  Aberdeen               vs    Celtic
+  Rangers                vs    Heart of Midlothian
 
 
 Liga MX
@@ -310,11 +305,6 @@ Tigres UANL            17   4   6   7  18  -7
 Necaxa                 17   3   5   9  14 -11
 Atlante                17   3   5   9  14 -11
 FC Juárez              17   3   3  11  12 -21
-
-Liga MX Fixtures
-----------------
-Monday, December 14
-  Guadalajara            2–1   Cruz Azul
 
 
 Champions League
@@ -399,4 +389,4 @@ ISR Hapoel Be'er            6   0   1   5   1 -12
 ARM Ararat-Armenia          6   0   0   6   0 -13
 
 
-Standings from ESPN.com 12.16.26
+Standings from ESPN.com 12.17.26

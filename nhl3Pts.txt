@@ -5,19 +5,19 @@ NHL Standings - 3 Points
 Pacific                GP    W   OW   OL    L    GD   Pts
 --------------------------------------------------------------------------------
 Edmonton               36   18    6    4    8    30    70
-Vegas                  34   16    3    7    8    16    61
-Anaheim                35   14    2    3   16    -3    49
+Vegas                  35   16    3    8    8    15    62
+Anaheim                36   15    2    3   16    -1    52
 SEATTLE                32   12    3    4   13    -5    46
+San Jose               38    8    9    3   18   -35    45
 Calgary                35   13    1    3   18   -37    44
-San Jose               37    8    8    3   18   -36    43
 Los Angeles            31    9    4    2   16   -10    37
-Vancouver              36    4    3    2   27   -64    20
+Vancouver              37    4    3    2   28   -66    20
 
 --------------------------------------------------------------------------------
 Central                GP    W   OW   OL    L    GD   Pts
 --------------------------------------------------------------------------------
 Minnesota              36   20    3    6    7    34    72
-Colorado               33   17    3    4    9    35    61
+Colorado               34   18    3    4    9    37    64
 Dallas                 32   14    6    2   10    17    56
 Utah                   36   13    6    4   13    -2    55
 Nashville              34   13    4    7   10     5    54
@@ -30,10 +30,10 @@ Metropolitan           GP    W   OW   OL    L    GD   Pts
 --------------------------------------------------------------------------------
 Carolina               33   23    3    3    4    69    78
 New Jersey             34   19    6    0    9    44    69
-NY Rangers             34   17    1    2   14    -7    55
+NY Rangers             35   17    1    2   15    -9    55
 Washington             31   16    2    0   13    12    52
-NY Islanders           33   11    4    7   11     1    48
-Philadelphia           35   10    2    6   17   -22    40
+NY Islanders           34   11    4    7   12    -1    48
+Philadelphia           36   11    2    6   17   -20    43
 Columbus               32    8    6    1   17   -20    37
 Pittsburgh             34    7    7    2   18   -11    37
 

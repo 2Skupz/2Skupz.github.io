@@ -5,20 +5,20 @@ NHL Standings - Win Percentage
 Pacific                GP    W    L     WinP    GB
 --------------------------------------------------------------------------------
 Edmonton               36   24   12     .667    --
-Vegas                  34   19   15     .559   4.0
+Vegas                  35   19   16     .543   4.5
+Anaheim                36   17   19     .472   7.0
 SEATTLE                32   15   17     .469   7.0
-Anaheim                35   16   19     .457   7.5
-San Jose               37   16   21     .432   8.5
+San Jose               38   17   21     .447   8.0
 Los Angeles            31   13   18     .419   8.5
 Calgary                35   14   21     .400   9.5
-Vancouver              36    7   29     .194  17.0
+Vancouver              37    7   30     .189  17.5
 
 --------------------------------------------------------------------------------
 Central                GP    W    L     WinP    GB
 --------------------------------------------------------------------------------
 Minnesota              36   23   13     .639    --
 Dallas                 32   20   12     .625   1.0
-Colorado               33   20   13     .606   1.5
+Colorado               34   21   13     .618   1.0
 Utah                   36   19   17     .528   4.0
 Nashville              34   17   17     .500   5.0
 St. Louis              35   17   18     .486   5.5
@@ -31,11 +31,11 @@ Metropolitan           GP    W    L     WinP    GB
 Carolina               33   26    7     .788    --
 New Jersey             34   25    9     .735   1.5
 Washington             31   18   13     .581   7.0
-NY Rangers             34   18   16     .529   8.5
-NY Islanders           33   15   18     .455  11.0
+NY Rangers             35   18   17     .514   9.0
+NY Islanders           34   15   19     .441  11.5
 Columbus               32   14   18     .438  11.5
 Pittsburgh             34   14   20     .412  12.5
-Philadelphia           35   12   23     .343  15.0
+Philadelphia           36   13   23     .361  14.5
 
 --------------------------------------------------------------------------------
 Atlantic               GP    W    L     WinP    GB
