@@ -19,7 +19,7 @@ Sporting KC            34   7   5  22  40  81 -41  26               Montreal    
 MLS West Fixtures                                                   MLS East Fixtures
 -----------------                                                   -----------------
 Saturday, December 19                                               Saturday, December 19
-  Vancouver              vs    New England                            Vancouver              vs    New England
+  Vancouver              1–0   New England                            Vancouver              1–0   New England
 
 Premier League                                                      Scottish Premiership
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
@@ -47,7 +47,7 @@ Crystal Palace         15   3   2  10  20  36 -16  11
 Premier League Fixtures                                             Scottish Premiership Fixtures
 -----------------------                                             -----------------------------
 Saturday, December 19                                               Saturday, December 19
-  Brentford              vs    Newcastle United                       Dundee United          vs    Kilmarnock
+  Brentford              1–0   Newcastle United                       Dundee United          vs    Kilmarnock
   AFC Bournemouth        vs    Coventry City                          Hibernian              vs    St Johnstone
   Leeds United           vs    Fulham                                 Motherwell             vs    Dundee
   Manchester City        vs    Hull City                              St Mirren              vs    Falkirk
@@ -62,12 +62,12 @@ Monday, December 21
 
 La Liga                                                             Serie A
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
-Barcelona              17  16   0   1  68  18  50  48               Lazio                  15  12   3   0  34  13  21  39
-Real Madrid            17  13   1   3  44  14  30  40               Internazionale         15  10   4   1  43  24  19  34
+Barcelona              17  16   0   1  68  18  50  48               Lazio                  16  13   3   0  40  15  25  42
+Real Madrid            17  13   1   3  44  14  30  40               Internazionale         16  11   4   1  48  25  23  37
 Atlético Madrid        17  11   2   4  37  22  15  35               AC Milan               15  10   4   1  31  15  16  34
 Real Betis             16   9   4   3  28  23   5  31               AS Roma                15  10   3   2  41  14  27  33
 Sevilla                16   7   5   4  28  23   5  26               Como                   15  10   2   3  25  13  12  32
-Real Sociedad          17   8   1   8  28  34  -6  25               Frosinone              15   8   3   4  35  26   9  27
+Real Sociedad          17   8   1   8  28  34  -6  25               Frosinone              16   8   3   5  37  32   5  27
 Athletic Club          16   6   6   4  26  17   9  24               Juventus               15   7   3   5  24  17   7  24
 Villarreal             16   7   3   6  26  20   6  24               Bologna                15   6   4   5  19  17   2  22
 Alavés                 16   5   6   5  25  24   1  21               Atalanta               15   6   4   5  28  27   1  22
@@ -76,7 +76,7 @@ Deportivo              16   4   7   5  20  24  -4  19               Genoa       
 Osasuna                16   5   4   7  16  29 -13  19               Cagliari               15   5   2   8  11  21 -10  17
 Espanyol               16   4   6   6  17  17   0  18               Torino                 15   4   4   7  21  25  -4  16
 Rayo Vallecano         16   5   3   8  18  30 -12  18               Monza                  15   5   1   9  24  30  -6  16
-Valencia               16   4   5   7  15  23  -8  17               Lecce                  15   4   1  10  14  28 -14  13
+Valencia               16   4   5   7  15  23  -8  17               Lecce                  16   4   1  11  15  33 -18  13
 Celta Vigo             16   2   8   6  14  19  -5  14               Fiorentina             15   3   3   9  20  31 -11  12
 Levante                16   2   7   7  22  30  -8  13               Sassuolo               15   3   3   9  18  33 -15  12
 Getafe                 16   3   4   9   8  26 -18  13               Parma                  15   3   2  10  11  26 -15  11
@@ -86,8 +86,8 @@ Málaga                 16   0   5  11  13  40 -27   5               Udinese    
 La Liga Fixtures                                                    Serie A Fixtures
 ----------------                                                    ----------------
 Saturday, December 19                                               Friday, December 18
-  Sevilla                vs    Racing Santander                       Frosinone              vs    Lazio
-  Valencia               vs    Espanyol                               Lecce                  vs    Internazionale
+  Sevilla                0–0   Racing Santander                       Frosinone              2–6   Lazio
+  Valencia               vs    Espanyol                               Lecce                  1–5   Internazionale
   Osasuna                vs    Villarreal                           Saturday, December 19
   Barcelona              vs    Real Sociedad                          Sassuolo               vs    Parma
 Sunday, December 20                                                   AC Milan               vs    Como
@@ -102,12 +102,12 @@ Monday, December 21                                                   Genoa     
 Bundesliga                                                          Ligue 1
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
 Borussia Dortmund      13   9   3   1  23  11  12  30               Paris S-G              14  11   2   1  31  12  19  35
-Bayer Leverkusen       13   9   1   3  32  19  13  28               Marseille              14   9   0   5  29  18  11  27
-SC Freiburg            13   8   3   2  28  14  14  27               Paris FC               14   7   3   4  21  13   8  24
-Bayern Munich          13   7   5   1  32  13  19  26               Lyon                   14   7   2   5  20  15   5  23
+Bayern Munich          14   8   5   1  34  13  21  29               Marseille              14   9   0   5  29  18  11  27
+Bayer Leverkusen       13   9   1   3  32  19  13  28               Paris FC               14   7   3   4  21  13   8  24
+SC Freiburg            13   8   3   2  28  14  14  27               Lyon                   14   7   2   5  20  15   5  23
 RB Leipzig             13   7   1   5  36  23  13  22               AS Monaco              14   6   5   3  21  18   3  23
 E. Frankfurt           13   5   5   3  22  25  -3  20               Stade Rennais          14   7   2   5  32  30   2  23
-Werder Bremen          13   5   4   4  25  23   2  19               Lille                  14   6   4   4  16  13   3  22
+Werder Bremen          14   5   4   5  25  25   0  19               Lille                  14   6   4   4  16  13   3  22
 SV Elversberg          13   6   1   6  26  27  -1  19               Lorient                14   6   4   4  14  11   3  22
 FC Augsburg            13   5   3   5  31  25   6  18               Brest                  14   6   3   5  23  17   6  21
 VfB Stuttgart          13   5   2   6  21  23  -2  17               Lens                   14   6   2   6  25  20   5  20
@@ -123,7 +123,7 @@ M'gladbach             13   1   3   9  18  34 -16   6               Le Havre AC 
 Bundesliga Fixtures                                                 
 -------------------                                                 
 Friday, December 18                                                 
-  Bayern Munich          vs    Werder Bremen                        
+  Bayern Munich          2–0   Werder Bremen                        
 Saturday, December 19                                               
   Bayer Leverkusen       vs    E. Frankfurt                         
   FC Augsburg            vs    SC Paderborn 07                      
@@ -199,4 +199,4 @@ AZE Sabah FK                6   1   0   5   7  18 -11   3           ISR Hapoel B
 SVK Slovan Bratislava       6   0   0   6   1  22 -21   0           ARM Ararat-Armenia          6   0   0   6   6  19 -13   0
 
 
-Standings from ESPN.com 12.18.26
+Standings from ESPN.com 12.19.26
