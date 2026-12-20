@@ -24,21 +24,21 @@ Saturday, December 19                                               Saturday, De
 Premier League                                                      Scottish Premiership
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
 Arsenal                15  10   4   1  25  12  13  34               Rangers                17  13   3   1  33  14  19  42
-Manchester City        15   8   4   3  30  20  10  28               Celtic                 17  13   1   3  41  16  25  40
-Brighton & Hove Albion 15   8   3   4  28  11  17  27               Heart of Midlothian    17  11   2   4  49  24  25  35
-Liverpool              15   7   5   3  21  15   6  26               Falkirk                18   7   5   6  24  19   5  26
-Brentford              15   6   7   2  28  13  15  25               Dundee United          17   6   5   6  25  30  -5  23
-Hull City              15   6   6   3  21  14   7  24               St Johnstone           17   5   5   7  27  33  -6  20
-Leeds United           15   6   6   3  19  12   7  24               Dundee                 18   6   2  10  22  33 -11  20
-Chelsea                15   7   2   6  30  27   3  23               St Mirren              18   6   2  10  20  36 -16  20
-Aston Villa            15   5   7   3  27  23   4  22               Aberdeen               18   5   3  10  22  29  -7  18
-Newcastle United       15   6   4   5  21  20   1  22               Kilmarnock             18   5   3  10  24  37 -13  18
-AFC Bournemouth        15   6   4   5  21  21   0  22               Motherwell             18   4   5   9  20  28  -8  17
-Tottenham Hotspur      15   5   5   5  16  15   1  20               Hibernian              17   5   2  10  20  28  -8  17
+Manchester City        16   9   4   3  32  21  11  31               Celtic                 17  13   1   3  41  16  25  40
+Liverpool              16   8   5   3  23  16   7  29               Heart of Midlothian    17  11   2   4  49  24  25  35
+Brighton & Hove Albion 15   8   3   4  28  11  17  27               Falkirk                19   7   6   6  26  21   5  27
+Leeds United           16   7   6   3  22  12  10  27               Dundee United          18   7   5   6  26  30  -4  26
+Brentford              16   6   7   3  29  17  12  25               St Johnstone           18   5   6   7  29  35  -6  21
+Newcastle United       16   7   4   5  25  21   4  25               St Mirren              19   6   3  10  22  38 -16  21
+Hull City              16   6   6   4  22  16   6  24               Motherwell             19   5   5   9  22  28  -6  20
+Chelsea                15   7   2   6  30  27   3  23               Dundee                 19   6   2  11  22  35 -13  20
+AFC Bournemouth        16   6   5   5  22  22   0  23               Aberdeen               18   5   3  10  22  29  -7  18
+Aston Villa            15   5   7   3  27  23   4  22               Hibernian              18   5   3  10  22  30  -8  18
+Tottenham Hotspur      16   5   5   6  17  17   0  20               Kilmarnock             19   5   3  11  24  38 -14  18
 Everton                15   4   6   5  17  21  -4  18               
+Coventry City          16   5   1  10  17  34 -17  16               
 Nottingham Forest      15   3   6   6  15  20  -5  15               
-Coventry City          15   5   0  10  16  33 -17  15               
-Fulham                 15   2   7   6  15  20  -5  13               
+Fulham                 16   2   7   7  15  23  -8  13               
 Sunderland             15   3   4   8  12  23 -11  13               
 Ipswich Town           15   3   3   9  18  31 -13  12               
 Manchester United      15   2   5   8  19  32 -13  11               
@@ -47,12 +47,12 @@ Crystal Palace         15   3   2  10  20  36 -16  11
 Premier League Fixtures                                             Scottish Premiership Fixtures
 -----------------------                                             -----------------------------
 Saturday, December 19                                               Saturday, December 19
-  Brentford              1–0   Newcastle United                       Dundee United          vs    Kilmarnock
-  AFC Bournemouth        vs    Coventry City                          Hibernian              vs    St Johnstone
-  Leeds United           vs    Fulham                                 Motherwell             vs    Dundee
-  Manchester City        vs    Hull City                              St Mirren              vs    Falkirk
-  Liverpool              vs    Tottenham Hotspur                    Sunday, December 20
-Sunday, December 20                                                   Aberdeen               vs    Celtic
+  Brentford              1–4   Newcastle United                       Dundee United          1–0   Kilmarnock
+  AFC Bournemouth        1–1   Coventry City                          Hibernian              2–2   St Johnstone
+  Leeds United           3–0   Fulham                                 Motherwell             2–0   Dundee
+  Manchester City        2–1   Hull City                              St Mirren              2–2   Falkirk
+  Liverpool              2–1   Tottenham Hotspur                    Sunday, December 20
+Sunday, December 20                                                   Aberdeen               0–2   Celtic
   Brighton & Hove Albion vs    Ipswich Town                           Rangers                vs    Heart of Midlothian
   Nottingham Forest      vs    Everton                              
   Sunderland             vs    Crystal Palace                       
@@ -62,38 +62,38 @@ Monday, December 21
 
 La Liga                                                             Serie A
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
-Barcelona              17  16   0   1  68  18  50  48               Lazio                  16  13   3   0  40  15  25  42
+Barcelona              18  17   0   1  71  18  53  51               Lazio                  16  13   3   0  40  15  25  42
 Real Madrid            17  13   1   3  44  14  30  40               Internazionale         16  11   4   1  48  25  23  37
-Atlético Madrid        17  11   2   4  37  22  15  35               AC Milan               15  10   4   1  31  15  16  34
-Real Betis             16   9   4   3  28  23   5  31               AS Roma                15  10   3   2  41  14  27  33
-Sevilla                16   7   5   4  28  23   5  26               Como                   15  10   2   3  25  13  12  32
-Real Sociedad          17   8   1   8  28  34  -6  25               Frosinone              16   8   3   5  37  32   5  27
-Athletic Club          16   6   6   4  26  17   9  24               Juventus               15   7   3   5  24  17   7  24
-Villarreal             16   7   3   6  26  20   6  24               Bologna                15   6   4   5  19  17   2  22
-Alavés                 16   5   6   5  25  24   1  21               Atalanta               15   6   4   5  28  27   1  22
-Racing Santander       16   6   3   7  25  36 -11  21               Napoli                 15   5   5   5  20  16   4  20
-Deportivo              16   4   7   5  20  24  -4  19               Genoa                  15   5   2   8  15  25 -10  17
-Osasuna                16   5   4   7  16  29 -13  19               Cagliari               15   5   2   8  11  21 -10  17
-Espanyol               16   4   6   6  17  17   0  18               Torino                 15   4   4   7  21  25  -4  16
+Atlético Madrid        17  11   2   4  37  22  15  35               AC Milan               16  10   5   1  32  16  16  35
+Real Betis             16   9   4   3  28  23   5  31               AS Roma                16  10   3   3  41  17  24  33
+Sevilla                17   8   5   4  32  23   9  29               Como                   16  10   3   3  26  14  12  33
+Villarreal             17   8   3   6  29  21   8  27               Juventus               16   8   3   5  27  17  10  27
+Real Sociedad          18   8   1   9  28  37  -9  25               Frosinone              16   8   3   5  37  32   5  27
+Athletic Club          16   6   6   4  26  17   9  24               Bologna                15   6   4   5  19  17   2  22
+Espanyol               17   5   6   6  19  17   2  21               Atalanta               15   6   4   5  28  27   1  22
+Alavés                 16   5   6   5  25  24   1  21               Napoli                 15   5   5   5  20  16   4  20
+Racing Santander       17   6   3   8  25  40 -15  21               Genoa                  15   5   2   8  15  25 -10  17
+Deportivo              16   4   7   5  20  24  -4  19               Cagliari               15   5   2   8  11  21 -10  17
+Osasuna                17   5   4   8  17  32 -15  19               Torino                 15   4   4   7  21  25  -4  16
 Rayo Vallecano         16   5   3   8  18  30 -12  18               Monza                  15   5   1   9  24  30  -6  16
-Valencia               16   4   5   7  15  23  -8  17               Lecce                  16   4   1  11  15  33 -18  13
-Celta Vigo             16   2   8   6  14  19  -5  14               Fiorentina             15   3   3   9  20  31 -11  12
-Levante                16   2   7   7  22  30  -8  13               Sassuolo               15   3   3   9  18  33 -15  12
-Getafe                 16   3   4   9   8  26 -18  13               Parma                  15   3   2  10  11  26 -15  11
-Elche                  16   2   6   8  17  26  -9  12               Venezia                15   3   2  10  10  26 -16  11
+Valencia               17   4   5   8  15  25 -10  17               Sassuolo               16   4   3   9  22  34 -12  15
+Celta Vigo             16   2   8   6  14  19  -5  14               Lecce                  16   4   1  11  15  33 -18  13
+Levante                16   2   7   7  22  30  -8  13               Fiorentina             15   3   3   9  20  31 -11  12
+Getafe                 16   3   4   9   8  26 -18  13               Venezia                15   3   2  10  10  26 -16  11
+Elche                  16   2   6   8  17  26  -9  12               Parma                  16   3   2  11  12  30 -18  11
 Málaga                 16   0   5  11  13  40 -27   5               Udinese                15   2   3  10  16  33 -17   9
 
 La Liga Fixtures                                                    Serie A Fixtures
 ----------------                                                    ----------------
 Saturday, December 19                                               Friday, December 18
-  Sevilla                0–0   Racing Santander                       Frosinone              2–6   Lazio
-  Valencia               vs    Espanyol                               Lecce                  1–5   Internazionale
-  Osasuna                vs    Villarreal                           Saturday, December 19
-  Barcelona              vs    Real Sociedad                          Sassuolo               vs    Parma
-Sunday, December 20                                                   AC Milan               vs    Como
-  Rayo Vallecano         vs    Málaga                                 AS Roma                vs    Juventus
+  Sevilla                4–0   Racing Santander                       Frosinone              2–6   Lazio
+  Valencia               0–2   Espanyol                               Lecce                  1–5   Internazionale
+  Osasuna                1–3   Villarreal                           Saturday, December 19
+  Barcelona              3–0   Real Sociedad                          Sassuolo               4–1   Parma
+Sunday, December 20                                                   AC Milan               1–1   Como
+  Rayo Vallecano         0–0   Málaga                                 AS Roma                0–3   Juventus
   Celta Vigo             vs    Atlético Madrid                      Sunday, December 20
-  Alavés                 vs    Elche                                  Fiorentina             vs    Bologna
+  Alavés                 vs    Elche                                  Fiorentina             1–2   Bologna
   Getafe                 vs    Levante                                Torino                 vs    Cagliari
   Deportivo              vs    Real Madrid                            Venezia                vs    Monza
 Monday, December 21                                                   Genoa                  vs    Udinese
@@ -101,21 +101,21 @@ Monday, December 21                                                   Genoa     
 
 Bundesliga                                                          Ligue 1
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
-Borussia Dortmund      13   9   3   1  23  11  12  30               Paris S-G              14  11   2   1  31  12  19  35
-Bayern Munich          14   8   5   1  34  13  21  29               Marseille              14   9   0   5  29  18  11  27
-Bayer Leverkusen       13   9   1   3  32  19  13  28               Paris FC               14   7   3   4  21  13   8  24
+Bayer Leverkusen       14  10   1   3  36  20  16  31               Paris S-G              14  11   2   1  31  12  19  35
+Borussia Dortmund      14   9   3   2  23  13  10  30               Marseille              14   9   0   5  29  18  11  27
+Bayern Munich          14   8   5   1  34  13  21  29               Paris FC               14   7   3   4  21  13   8  24
 SC Freiburg            13   8   3   2  28  14  14  27               Lyon                   14   7   2   5  20  15   5  23
-RB Leipzig             13   7   1   5  36  23  13  22               AS Monaco              14   6   5   3  21  18   3  23
-E. Frankfurt           13   5   5   3  22  25  -3  20               Stade Rennais          14   7   2   5  32  30   2  23
-Werder Bremen          14   5   4   5  25  25   0  19               Lille                  14   6   4   4  16  13   3  22
-SV Elversberg          13   6   1   6  26  27  -1  19               Lorient                14   6   4   4  14  11   3  22
-FC Augsburg            13   5   3   5  31  25   6  18               Brest                  14   6   3   5  23  17   6  21
-VfB Stuttgart          13   5   2   6  21  23  -2  17               Lens                   14   6   2   6  25  20   5  20
-FC Cologne             13   4   4   5  20  18   2  16               Nice                   14   6   2   6  22  19   3  20
-Mainz                  13   5   1   7  25  28  -3  16               Toulouse               14   4   6   4  20  20   0  18
-TSG Hoffenheim         13   5   1   7  20  24  -4  16               Le Mans                14   3   6   5  17  24  -7  15
-Hamburg SV             13   5   1   7  13  28 -15  16               Troyes                 14   4   2   8  13  24 -11  14
-SC Paderborn 07        13   3   4   6  17  21  -4  13               Strasbourg             14   4   1   9  21  27  -6  13
+RB Leipzig             14   8   1   5  38  23  15  25               AS Monaco              14   6   5   3  21  18   3  23
+FC Augsburg            14   6   3   5  34  27   7  21               Stade Rennais          14   7   2   5  32  30   2  23
+SV Elversberg          14   6   2   6  27  28  -1  20               Lille                  14   6   4   4  16  13   3  22
+E. Frankfurt           14   5   5   4  23  29  -6  20               Lorient                14   6   4   4  14  11   3  22
+Werder Bremen          14   5   4   5  25  25   0  19               Brest                  14   6   3   5  23  17   6  21
+FC Cologne             14   4   5   5  22  20   2  17               Lens                   14   6   2   6  25  20   5  20
+VfB Stuttgart          13   5   2   6  21  23  -2  17               Nice                   14   6   2   6  22  19   3  20
+Mainz                  14   5   2   7  27  30  -3  17               Toulouse               14   4   6   4  20  20   0  18
+Hamburg SV             14   5   2   7  14  29 -15  17               Le Mans                14   3   6   5  17  24  -7  15
+TSG Hoffenheim         13   5   1   7  20  24  -4  16               Troyes                 14   4   2   8  13  24 -11  14
+SC Paderborn 07        14   3   4   7  19  24  -5  13               Strasbourg             14   4   1   9  21  27  -6  13
 Schalke 04             13   2   4   7   9  21 -12  10               AJ Auxerre             14   3   4   7  16  29 -13  13
 1. FC Union Berlin     13   1   4   8  11  32 -21   7               Angers                 14   3   2   9  13  30 -17  11
 M'gladbach             13   1   3   9  18  34 -16   6               Le Havre AC            14   2   2  10  14  28 -14   8
@@ -125,11 +125,11 @@ Bundesliga Fixtures
 Friday, December 18                                                 
   Bayern Munich          2–0   Werder Bremen                        
 Saturday, December 19                                               
-  Bayer Leverkusen       vs    E. Frankfurt                         
-  FC Augsburg            vs    SC Paderborn 07                      
-  Mainz                  vs    FC Cologne                           
-  SV Elversberg          vs    Hamburg SV                           
-  RB Leipzig             vs    Borussia Dortmund                    
+  Bayer Leverkusen       4–1   E. Frankfurt                         
+  FC Augsburg            3–2   SC Paderborn 07                      
+  Mainz                  2–2   FC Cologne                           
+  SV Elversberg          1–1   Hamburg SV                           
+  RB Leipzig             2–0   Borussia Dortmund                    
 Sunday, December 20                                                 
   SC Freiburg            vs    VfB Stuttgart                        
   1. FC Union Berlin     vs    TSG Hoffenheim                       
@@ -199,4 +199,4 @@ AZE Sabah FK                6   1   0   5   7  18 -11   3           ISR Hapoel B
 SVK Slovan Bratislava       6   0   0   6   1  22 -21   0           ARM Ararat-Armenia          6   0   0   6   6  19 -13   0
 
 
-Standings from ESPN.com 12.19.26
+Standings from ESPN.com 12.20.26
