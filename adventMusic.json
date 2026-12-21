@@ -10,18 +10,18 @@
     { "day": 4, "title": "White Christmas", "artist": "Bing Crosby", "snippet": "May all your Christmases be white" },
     { "day": 5, "title": "I Want a Hippopotamus for Christmas", "artist": "Gayla Peevey", "snippet": "No crocodiles, or rhinoceroseses\nI only like hippopoatmuseses" },
     { "day": 6, "title": "God Rest Ye Merry Gentlement", "artist": "Barenaked Ladies", "snippet": "Remember Christ our Saviour was born on Christmas Day"},
-    { "day": 7, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 8, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 9, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 7, "title": "Underneath the Tree", "artist": "Kelly Clarkson", "snippet": "Presents, what a beautiful sight\nDon't mean a thing if you ain't holding me tight." },
+    { "day": 8, "title": "Winter Wonderland", "artist": "Felix Bernard", "snippet": "We frolick and play, the eskimo way" },
+    { "day": 9, "title": "Blue Christmas", "artist": "Elvis Presley", "snippet": "You'll be doing alright\nWith your Christmas so white" },
     { "day": 10, "title": "Linus and Lucy", "artist": "Vince Guaraldi Trio", "snippet": "No lyrics, but the vibes are immaculate" },
     { "day": 11, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 12, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 13, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 14, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 15, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 15, "title": "Christmas In Killarney", "artist": "The Irish Rovers", "snippet": "The holly green, the ivy green\nThe prettiest picture you've ever seen" },
     { "day": 16, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 17, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 18, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 18, "title": "Feliz Navidad", "artist": "Jose Feliciano","snippet": "I wanna wish you a Merry Christmas"},
     { "day": 19, "title": "Placeholder song", "artist": "Blink 182", "snippet": "Even though the jail didn't have a tree\nChristmas came a night early\n'Cause a guy named Bubba unwrapped my package" },
     { "day": 20, "title": "Oh Holy Night", "artist": "Sleeping at Last", "snippet": "A thrill of hope\n the weary world rejoices"},
     { "day": 21, "title": "The Late Great Snowball Fight of 2006", "artist": "MxPx", "snippet": "It's open war outside my door and I got my bag of tricks. And it's full of snowballs..." },
@@ -30,5 +30,6 @@
     { "day": 24, "title": "You're  Mean One, Mr. Grinch", "artist": "Thurl Ravenscroft", "snippet": "stink. Stank. STUNK!" },
     { "day": 25, "title": "Joy to the World", "artist": "Time Immemmorial", "snippet": "Joy to the world, the Lord is come" },
     { "day": 26, "title": "Last Christmas", "artist": "Jimmy Eat World", "snippet": "Now I've found a real love, now I found\nYou'll never fool me again" }
+
   ]
 }
