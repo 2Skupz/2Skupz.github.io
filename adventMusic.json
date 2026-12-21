@@ -1,0 +1,33 @@
+{
+  "title": "Songs for the waiting",
+  "subtitle": "A song a day until Christmas",
+  "footer": "Advent Songs",
+  "author": "",
+  "songs": [
+    { "day": 1, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 2, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 3, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 4, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 5, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 6, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 7, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 8, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 9, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 10, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 11, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 12, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 13, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 14, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 15, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 16, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 17, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 18, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 19, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 20, "title": "Oh Holy Night", "artist": "Sleeping at Last", "snippet": "Fall on your knees/ And hear the angel voices" },
+    { "day": 21, "title": "The Late Great Snowball Fight of 2006", "artist": "MxPx", "snippet": "It's open war outside my door and I got my bag of tricks. And it's full of snowballs..." },
+    { "day": 22, "title": "Merry Christmas (I Don't Want to Fight Tonight)", "artist": "The Ramones", "snippet": "I loved you from the start/ 'Cause Christmas ain't the time for breaking each other's heart" },
+    { "day": 23, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 24, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 25, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." }
+  ]
+}
