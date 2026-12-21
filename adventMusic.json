@@ -4,8 +4,8 @@
   "footer": "Advent Songs",
   "author": "",
   "songs": [
-    { "day": 1, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 2, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 1, "title": "Oi to the World!", "artist": "The Vandals", "snippet": "Trevor liked the music, but not the unity" },
+    { "day": 2, "title": "Angels We Have Heard on High", "artist": "Bayside", "snippet": "Gloria. In excelsis deo" },
     { "day": 3, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 4, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 5, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
@@ -22,12 +22,13 @@
     { "day": 16, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 17, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 18, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 19, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 20, "title": "Oh Holy Night", "artist": "Sleeping at Last", "snippet": "Fall on your knees/ And hear the angel voices" },
+    { "day": 19, "title": "Placeholder song", "artist": "Blink 182", "snippet": "Even though the jail didn't have a tree\nChristmas came a night early\n'Cause a guy named Bubba unwrapped my package" },
+    { "day": 20, "title": "Oh Holy Night", "artist": "Sleeping at Last", "snippet": "Fall on your knees\nAnd hear the angel voices" },
     { "day": 21, "title": "The Late Great Snowball Fight of 2006", "artist": "MxPx", "snippet": "It's open war outside my door and I got my bag of tricks. And it's full of snowballs..." },
     { "day": 22, "title": "Merry Christmas (I Don't Want to Fight Tonight)", "artist": "The Ramones", "snippet": "I loved you from the start/ 'Cause Christmas ain't the time for breaking each other's heart" },
-    { "day": 23, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 24, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 25, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." }
+    { "day": 23, "title": "Ferry Tale of New York", "artist": "The Pogues", "snippet": "Merry Christmas your ass, I pray God it's our last" },
+    { "day": 24, "title": "You're  Mean One, Mr. Grinch", "artist": "Thurl Ravenscroft", "snippet": "stink. Stank. STUNK!" }
+    { "day": 25, "title": "Joy to the World", "artist": "Time Immemmorial", "snippet": "Joy to the world, the Lord is come" }
+    { "day": 26, "title": "Last Christmas", "artist": "Jimmy Eat World", "snippet": "Now I've found a real love, now I found\nYou'll never fool me again" },
   ]
 }
