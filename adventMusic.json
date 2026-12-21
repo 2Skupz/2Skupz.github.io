@@ -6,14 +6,14 @@
   "songs": [
     { "day": 1, "title": "Oi to the World!", "artist": "The Vandals", "snippet": "Trevor liked the music, but not the unity" },
     { "day": 2, "title": "Angels We Have Heard on High", "artist": "Bayside", "snippet": "Gloria. In excelsis deo" },
-    { "day": 3, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 4, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 5, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 6, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 3, "title": "All I Want for Christmas is You", "artist": "Mariah Carey", "snippet": "I just want you here tonight\nHolding on to me so tight" },
+    { "day": 4, "title": "White Christmas", "artist": "Bing Crosby", "snippet": "May all your Christmases be white" },
+    { "day": 5, "title": "I Want a Hippopotamus for Christmas", "artist": "Gayla Peevey", "snippet": "No crocodiles, or rhinoceroseses\nI only like hippopoatmuseses" },
+    { "day": 6, "title": "God Rest Ye Merry Gentlement", "artist": "Barenaked Ladies", "snippet": "Remember Christ our Saviour was born on Christmas Day"},
     { "day": 7, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 8, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 9, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
-    { "day": 10, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
+    { "day": 10, "title": "Linus and Lucy", "artist": "Vince Guaraldi Trio", "snippet": "No lyrics, but the vibes are immaculate" },
     { "day": 11, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 12, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 13, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
@@ -23,12 +23,12 @@
     { "day": 17, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 18, "title": "Placeholder song", "artist": "Artist", "snippet": "Short snippet goes here." },
     { "day": 19, "title": "Placeholder song", "artist": "Blink 182", "snippet": "Even though the jail didn't have a tree\nChristmas came a night early\n'Cause a guy named Bubba unwrapped my package" },
-    { "day": 20, "title": "Oh Holy Night", "artist": "Sleeping at Last", "snippet": "Fall on your knees\nAnd hear the angel voices" },
+    { "day": 20, "title": "Oh Holy Night", "artist": "Sleeping at Last", "snippet": "A thrill of hope\n the weary world rejoices"},
     { "day": 21, "title": "The Late Great Snowball Fight of 2006", "artist": "MxPx", "snippet": "It's open war outside my door and I got my bag of tricks. And it's full of snowballs..." },
     { "day": 22, "title": "Merry Christmas (I Don't Want to Fight Tonight)", "artist": "The Ramones", "snippet": "I loved you from the start/ 'Cause Christmas ain't the time for breaking each other's heart" },
     { "day": 23, "title": "Ferry Tale of New York", "artist": "The Pogues", "snippet": "Merry Christmas your ass, I pray God it's our last" },
-    { "day": 24, "title": "You're  Mean One, Mr. Grinch", "artist": "Thurl Ravenscroft", "snippet": "stink. Stank. STUNK!" }
-    { "day": 25, "title": "Joy to the World", "artist": "Time Immemmorial", "snippet": "Joy to the world, the Lord is come" }
-    { "day": 26, "title": "Last Christmas", "artist": "Jimmy Eat World", "snippet": "Now I've found a real love, now I found\nYou'll never fool me again" },
+    { "day": 24, "title": "You're  Mean One, Mr. Grinch", "artist": "Thurl Ravenscroft", "snippet": "stink. Stank. STUNK!" },
+    { "day": 25, "title": "Joy to the World", "artist": "Time Immemmorial", "snippet": "Joy to the world, the Lord is come" },
+    { "day": 26, "title": "Last Christmas", "artist": "Jimmy Eat World", "snippet": "Now I've found a real love, now I found\nYou'll never fool me again" }
   ]
 }
