@@ -42,19 +42,21 @@ Manchester United      16   2   5   9  21  35 -14  11
 
 Premier League Fixtures                                             Scottish Premiership Fixtures
 -----------------------                                             -----------------------------
-Saturday, December 19                                               Saturday, December 19
-  Brentford              1–4   Newcastle United                       Dundee United          1–0   Kilmarnock
-  AFC Bournemouth        1–1   Coventry City                          Hibernian              2–2   St Johnstone
-  Leeds United           3–0   Fulham                                 Motherwell             2–0   Dundee
-  Manchester City        2–1   Hull City                              St Mirren              2–2   Falkirk
-  Liverpool              2–1   Tottenham Hotspur                    Sunday, December 20
-Sunday, December 20                                                   Aberdeen               0–3   Celtic
-  Brighton & Hove Albion 4–0   Ipswich Town                           Rangers                4–1   Heart of Midlothian
-  Nottingham Forest      2–1   Everton                              
-  Sunderland             2–2   Crystal Palace                       
-  Arsenal                3–2   Manchester United                    
-Monday, December 21                                                 
-  Chelsea                0–2   Aston Villa                          
+Sunday, December 20                                                 Sunday, December 20
+  Brighton & Hove Albion 4–0   Ipswich Town                           Aberdeen               0–3   Celtic
+  Nottingham Forest      2–1   Everton                                Rangers                4–1   Heart of Midlothian
+  Sunderland             2–2   Crystal Palace                       Saturday, December 26
+  Arsenal                3–2   Manchester United                      Celtic                 vs    Motherwell
+Monday, December 21                                                   Dundee                 vs    St Mirren
+  Chelsea                0–2   Aston Villa                            Falkirk                vs    Dundee United
+Saturday, December 26                                                 St Johnstone           vs    Aberdeen
+  Aston Villa            vs    Leeds United                           Kilmarnock             vs    Rangers
+  Everton                vs    Sunderland                           
+  Fulham                 vs    Brighton & Hove Albion               
+  Ipswich Town           vs    Brentford                            
+  Tottenham Hotspur      vs    AFC Bournemouth                      
+  Hull City              vs    Liverpool                            
+  Newcastle United       vs    Manchester City                      
 
 La Liga                                                             Serie A
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
@@ -81,17 +83,12 @@ Málaga                 17   0   5  12  15  43 -28   5               Parma      
 
 La Liga Fixtures                                                    Serie A Fixtures
 ----------------                                                    ----------------
-Saturday, December 19                                               Saturday, December 19
-  Sevilla                4–0   Racing Santander                       Sassuolo               4–1   Parma
-  Valencia               0–2   Espanyol                               AC Milan               1–1   Como
-  Osasuna                1–3   Villarreal                             AS Roma                0–3   Juventus
-  Barcelona              3–0   Real Sociedad                        Sunday, December 20
-Sunday, December 20                                                   Fiorentina             1–3   Bologna
-  Rayo Vallecano         3–2   Málaga                                 Torino                 1–0   Cagliari
-  Celta Vigo             0–2   Atlético Madrid                        Venezia                1–2   Monza
-  Alavés                 2–0   Elche                                  Genoa                  0–2   Udinese
-  Getafe                 1–0   Levante                                Atalanta               2–2   Napoli
-  Deportivo              0–3   Real Madrid                          
+Sunday, December 20                                                 Sunday, December 20
+  Rayo Vallecano         3–2   Málaga                                 Fiorentina             1–3   Bologna
+  Celta Vigo             0–2   Atlético Madrid                        Torino                 1–0   Cagliari
+  Alavés                 2–0   Elche                                  Venezia                1–2   Monza
+  Getafe                 1–0   Levante                                Genoa                  0–2   Udinese
+  Deportivo              0–3   Real Madrid                            Atalanta               2–2   Napoli
 Monday, December 21                                                 
   Athletic Club          2–1   Real Betis                           
 
@@ -118,12 +115,6 @@ M'gladbach             14   1   3  10  19  36 -17   6               Le Havre AC 
 
 Bundesliga Fixtures                                                 
 -------------------                                                 
-Saturday, December 19                                               
-  Bayer Leverkusen       4–1   E. Frankfurt                         
-  FC Augsburg            3–2   SC Paderborn 07                      
-  Mainz                  2–2   FC Cologne                           
-  SV Elversberg          1–1   Hamburg SV                           
-  RB Leipzig             2–0   Borussia Dortmund                    
 Sunday, December 20                                                 
   SC Freiburg            2–1   VfB Stuttgart                        
   1. FC Union Berlin     1–5   TSG Hoffenheim                       
@@ -131,22 +122,22 @@ Sunday, December 20
 
 Allsvenskan                                                         Liga MX
 Squad                  MP   W   D   L  GF  GA  GD Pts               Squad                  MP   W   D   L  GF  GA  GD Pts
-IK Sirius              30  20   4   6  60  35  25  64               Guadalajara            17   9   6   2  27  15  12  33
-Hammarby IF            30  19   4   7  63  25  38  61               Cruz Azul              17  10   2   5  37  27  10  32
-Djurgården             30  17   4   9  57  28  29  55               América                17   8   6   3  38  24  14  30
-BK Häcken              30  14  10   6  52  35  17  52               Atlas                  17   8   4   5  30  33  -3  28
-Västerås SK            30  14   6  10  42  41   1  48               Toluca                 17   7   6   4  35  23  12  27
-IF Elfsborg            30  12  11   7  44  34  10  47               Monterrey              17   8   3   6  29  25   4  27
-GAIS                   30  12   8  10  40  30  10  44               León                   17   7   5   5  25  22   3  26
-Malmö FF               30  12   7  11  44  38   6  43               Pachuca                17   7   4   6  31  20  11  25
-AIK                    30  11   9  10  46  54  -8  42               Tijuana                17   6   7   4  26  22   4  25
-IFK Göteborg           30  10   9  11  37  50 -13  39               Santos                 17   8   1   8  24  22   2  25
-IF Brommapojkarna      30   9   9  12  40  48  -8  36               Pumas UNAM             17   5   6   6  24  28  -4  21
-Mjällby AIF            30   6  11  13  32  46 -14  29               Querétaro              17   6   3   8  20  26  -6  21
-Kalmar FF              30   8   5  17  31  45 -14  29               Puebla                 17   5   5   7  20  24  -4  20
-Örgryte IS             30   6   8  16  38  62 -24  26               Atlético San Luis      17   5   5   7  20  25  -5  20
-Halmstads BK           30   7   5  18  25  53 -28  26               Tigres UANL            17   4   6   7  18  25  -7  18
-Degerfors IF           30   5   6  19  23  50 -27  21               Necaxa                 17   3   5   9  19  30 -11  14
+AIK                     0   0   0   0   0   0   0   0               Guadalajara            17   9   6   2  27  15  12  33
+IF Brommapojkarna       0   0   0   0   0   0   0   0               Cruz Azul              17  10   2   5  37  27  10  32
+Djurgården              0   0   0   0   0   0   0   0               América                17   8   6   3  38  24  14  30
+IF Elfsborg             0   0   0   0   0   0   0   0               Atlas                  17   8   4   5  30  33  -3  28
+Falkenbergs FF          0   0   0   0   0   0   0   0               Toluca                 17   7   6   4  35  23  12  27
+GAIS                    0   0   0   0   0   0   0   0               Monterrey              17   8   3   6  29  25   4  27
+Hammarby IF             0   0   0   0   0   0   0   0               León                   17   7   5   5  25  22   3  26
+BK Häcken               0   0   0   0   0   0   0   0               Pachuca                17   7   4   6  31  20  11  25
+IFK Göteborg            0   0   0   0   0   0   0   0               Tijuana                17   6   7   4  26  22   4  25
+Kalmar FF               0   0   0   0   0   0   0   0               Santos                 17   8   1   8  24  22   2  25
+Malmö FF                0   0   0   0   0   0   0   0               Pumas UNAM             17   5   6   6  24  28  -4  21
+Mjällby AIF             0   0   0   0   0   0   0   0               Querétaro              17   6   3   8  20  26  -6  21
+IFK Norrköping          0   0   0   0   0   0   0   0               Puebla                 17   5   5   7  20  24  -4  20
+IK Sirius               0   0   0   0   0   0   0   0               Atlético San Luis      17   5   5   7  20  25  -5  20
+Västerås SK             0   0   0   0   0   0   0   0               Tigres UANL            17   4   6   7  18  25  -7  18
+Örgryte IS              0   0   0   0   0   0   0   0               Necaxa                 17   3   5   9  19  30 -11  14
                                                                     Atlante                17   3   5   9  16  27 -11  14
                                                                     FC Juárez              17   3   3  11  16  37 -21  12
 
@@ -193,4 +184,4 @@ AZE Sabah FK                6   1   0   5   7  18 -11   3           ISR Hapoel B
 SVK Slovan Bratislava       6   0   0   6   1  22 -21   0           ARM Ararat-Armenia          6   0   0   6   6  19 -13   0
 
 
-Standings from ESPN.com 12.22.26
+Standings from ESPN.com 12.23.26
