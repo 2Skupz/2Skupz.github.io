@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-24 06:28",
-  "games_counted": 224,
+  "generated": "2026-12-25 06:28",
+  "games_counted": 225,
   "conferences": {
     "AFC": {
       "teams": [
@@ -49,9 +49,9 @@
           "abbr": "HOU",
           "name": "Houston Texans",
           "division": "South",
-          "record": "5-9",
-          "pf": 324,
-          "pa": 296
+          "record": "6-9",
+          "pf": 341,
+          "pa": 309
         },
         {
           "abbr": "IND",
@@ -2125,7 +2125,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "16-39-1",
+              "team1": "17-40-1",
               "team2": "9-18-1",
               "applied": true,
               "winner": "LAC",
@@ -3281,9 +3281,9 @@
           "abbr": "PHI",
           "name": "Philadelphia Eagles",
           "division": "East",
-          "record": "4-10",
-          "pf": 261,
-          "pa": 366
+          "record": "4-11",
+          "pf": 274,
+          "pa": 383
         },
         {
           "abbr": "SEA",

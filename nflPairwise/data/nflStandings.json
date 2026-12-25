@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-24 06:28",
-  "games_counted": 224,
+  "generated": "2026-12-25 06:28",
+  "games_counted": 225,
   "AFC": {
     "has_ties": true,
     "divisions": {
@@ -276,21 +276,21 @@
           "abbr": "HOU",
           "name": "Houston Texans",
           "division": "South",
-          "tb_w": 5,
+          "tb_w": 6,
           "tb_t": 0,
           "tb_l": 9,
-          "tb_pct": ".357",
-          "w": 5,
+          "tb_pct": ".400",
+          "w": 6,
           "l": 9,
           "t": 0,
-          "pct": ".357",
+          "pct": ".400",
           "div": "3-2",
           "conf": "5-6",
-          "streak": "L3",
-          "diff": "+28",
+          "streak": "W1",
+          "diff": "+32",
           "rank": 2,
           "in_wc": false,
-          "gb": "5"
+          "gb": "4.5"
         },
         {
           "abbr": "IND",
@@ -495,22 +495,21 @@
         "abbr": "HOU",
         "name": "Houston Texans",
         "division": "South",
-        "tb_w": 5,
+        "tb_w": 6,
         "tb_t": 0,
         "tb_l": 9,
-        "tb_pct": ".357",
-        "w": 5,
+        "tb_pct": ".400",
+        "w": 6,
         "l": 9,
         "t": 0,
-        "pct": ".357",
+        "pct": ".400",
         "div": "3-2",
         "conf": "5-6",
-        "streak": "L3",
-        "diff": "+28",
+        "streak": "W1",
+        "diff": "+32",
         "wc_rank": 5,
         "in_wc": false,
-        "tie_number": 2,
-        "wcgb": "4"
+        "wcgb": "3.5"
       },
       {
         "abbr": "LV",
@@ -670,13 +669,12 @@
       },
       {
         "teams": [
-          "HOU",
           "LV",
           "NYJ"
         ],
         "record": "5-9",
         "steps": [
-          "Record against each other: LV 1-1, NYJ 0-2, HOU 2-0"
+          "LV over NYJ on head-to-head (1-0)"
         ],
         "number": 2,
         "label": "AFC Wild Card"
@@ -919,19 +917,19 @@
           "division": "East",
           "tb_w": 4,
           "tb_t": 0,
-          "tb_l": 10,
-          "tb_pct": ".286",
+          "tb_l": 11,
+          "tb_pct": ".267",
           "w": 4,
-          "l": 10,
+          "l": 11,
           "t": 0,
-          "pct": ".286",
+          "pct": ".267",
           "div": "2-3",
           "conf": "2-8",
-          "streak": "L3",
-          "diff": "-105",
+          "streak": "L4",
+          "diff": "-109",
           "rank": 4,
           "in_wc": false,
-          "gb": "4.5"
+          "gb": "5"
         }
       ],
       "South": [
@@ -1301,27 +1299,6 @@
         "wcgb": "7"
       },
       {
-        "abbr": "PHI",
-        "name": "Philadelphia Eagles",
-        "division": "East",
-        "tb_w": 4,
-        "tb_t": 0,
-        "tb_l": 10,
-        "tb_pct": ".286",
-        "w": 4,
-        "l": 10,
-        "t": 0,
-        "pct": ".286",
-        "div": "2-3",
-        "conf": "2-8",
-        "streak": "L3",
-        "diff": "-105",
-        "wc_rank": 11,
-        "in_wc": false,
-        "tie_number": 5,
-        "wcgb": "7"
-      },
-      {
         "abbr": "NO",
         "name": "New Orleans Saints",
         "division": "South",
@@ -1337,10 +1314,30 @@
         "conf": "2-7",
         "streak": "W1",
         "diff": "-70",
-        "wc_rank": 12,
+        "wc_rank": 11,
         "in_wc": false,
         "tie_number": 5,
         "wcgb": "7"
+      },
+      {
+        "abbr": "PHI",
+        "name": "Philadelphia Eagles",
+        "division": "East",
+        "tb_w": 4,
+        "tb_t": 0,
+        "tb_l": 11,
+        "tb_pct": ".267",
+        "w": 4,
+        "l": 11,
+        "t": 0,
+        "pct": ".267",
+        "div": "2-3",
+        "conf": "2-8",
+        "streak": "L4",
+        "diff": "-109",
+        "wc_rank": 12,
+        "in_wc": false,
+        "wcgb": "7.5"
       }
     ],
     "ties": [
@@ -1396,13 +1393,12 @@
         "teams": [
           "ATL",
           "ARI",
-          "PHI",
           "NO"
         ],
         "record": "4-10",
         "steps": [
           "Division rule: NO ranked behind their division mate",
-          "Record against each other: ARI 1-1, PHI 0-2, ATL 2-0"
+          "ATL over ARI on conference record (4-5 vs. 3-7)"
         ],
         "number": 5,
         "label": "NFC Wild Card"
