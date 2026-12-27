@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-26 06:28",
-  "games_counted": 228,
+  "generated": "2026-12-27 06:28",
+  "games_counted": 230,
   "AFC": {
     "has_ties": false,
     "divisions": {
@@ -470,7 +470,7 @@
             "name": "Buffalo Bills",
             "seed": 5
           },
-          "note": "BUF over CIN on conference record (8-2 vs. 6-3)"
+          "note": "BUF over CIN on conference record (8-2 vs. 7-3)"
         }
       ],
       "divisional": [
@@ -563,12 +563,13 @@
           "abbr": "SEA",
           "name": "Seattle Seahawks",
           "division": "West",
-          "tb_w": 10,
+          "tb_w": 9,
           "tb_t": 0,
-          "tb_l": 5,
-          "tb_pct": ".667",
+          "tb_l": 6,
+          "tb_pct": ".600",
           "rank": 2,
-          "in_wc": true
+          "in_wc": true,
+          "tie_number": 1
         },
         {
           "abbr": "LAR",
@@ -579,7 +580,8 @@
           "tb_l": 6,
           "tb_pct": ".600",
           "rank": 3,
-          "in_wc": false
+          "in_wc": false,
+          "tie_number": 1
         },
         {
           "abbr": "ARI",
@@ -595,18 +597,6 @@
       ],
       "North": [
         {
-          "abbr": "MIN",
-          "name": "Minnesota Vikings",
-          "division": "North",
-          "tb_w": 13,
-          "tb_t": 0,
-          "tb_l": 2,
-          "tb_pct": ".867",
-          "rank": 1,
-          "in_wc": false,
-          "tie_number": 1
-        },
-        {
           "abbr": "CHI",
           "name": "Chicago Bears",
           "division": "North",
@@ -614,9 +604,8 @@
           "tb_t": 0,
           "tb_l": 2,
           "tb_pct": ".867",
-          "rank": 2,
-          "in_wc": true,
-          "tie_number": 1
+          "rank": 1,
+          "in_wc": false
         },
         {
           "abbr": "DET",
@@ -626,17 +615,30 @@
           "tb_t": 0,
           "tb_l": 3,
           "tb_pct": ".800",
+          "rank": 2,
+          "in_wc": true,
+          "tie_number": 2
+        },
+        {
+          "abbr": "MIN",
+          "name": "Minnesota Vikings",
+          "division": "North",
+          "tb_w": 12,
+          "tb_t": 0,
+          "tb_l": 3,
+          "tb_pct": ".800",
           "rank": 3,
-          "in_wc": true
+          "in_wc": true,
+          "tie_number": 2
         },
         {
           "abbr": "GB",
           "name": "Green Bay Packers",
           "division": "North",
-          "tb_w": 8,
+          "tb_w": 7,
           "tb_t": 0,
-          "tb_l": 7,
-          "tb_pct": ".533",
+          "tb_l": 8,
+          "tb_pct": ".467",
           "rank": 4,
           "in_wc": false
         }
@@ -646,10 +648,10 @@
           "abbr": "WAS",
           "name": "Washington Commanders",
           "division": "East",
-          "tb_w": 6,
+          "tb_w": 8,
           "tb_t": 0,
-          "tb_l": 9,
-          "tb_pct": ".400",
+          "tb_l": 7,
+          "tb_pct": ".533",
           "rank": 1,
           "in_wc": false
         },
@@ -692,10 +694,10 @@
           "abbr": "CAR",
           "name": "Carolina Panthers",
           "division": "South",
-          "tb_w": 10,
+          "tb_w": 11,
           "tb_t": 0,
-          "tb_l": 5,
-          "tb_pct": ".667",
+          "tb_l": 4,
+          "tb_pct": ".733",
           "rank": 1,
           "in_wc": false
         },
@@ -720,7 +722,7 @@
           "tb_pct": ".267",
           "rank": 3,
           "in_wc": false,
-          "tie_number": 2
+          "tie_number": 3
         },
         {
           "abbr": "TB",
@@ -732,7 +734,7 @@
           "tb_pct": ".267",
           "rank": 4,
           "in_wc": false,
-          "tie_number": 2
+          "tie_number": 3
         }
       ]
     },
@@ -748,8 +750,8 @@
         "rank": 1
       },
       {
-        "abbr": "MIN",
-        "name": "Minnesota Vikings",
+        "abbr": "CHI",
+        "name": "Chicago Bears",
         "division": "North",
         "tb_w": 13,
         "tb_t": 0,
@@ -761,35 +763,24 @@
         "abbr": "CAR",
         "name": "Carolina Panthers",
         "division": "South",
-        "tb_w": 10,
+        "tb_w": 11,
         "tb_t": 0,
-        "tb_l": 5,
-        "tb_pct": ".667",
+        "tb_l": 4,
+        "tb_pct": ".733",
         "rank": 3
       },
       {
         "abbr": "WAS",
         "name": "Washington Commanders",
         "division": "East",
-        "tb_w": 6,
+        "tb_w": 8,
         "tb_t": 0,
-        "tb_l": 9,
-        "tb_pct": ".400",
+        "tb_l": 7,
+        "tb_pct": ".533",
         "rank": 4
       }
     ],
     "wildcard": [
-      {
-        "abbr": "CHI",
-        "name": "Chicago Bears",
-        "division": "North",
-        "tb_w": 13,
-        "tb_t": 0,
-        "tb_l": 2,
-        "tb_pct": ".867",
-        "wc_rank": 1,
-        "in_wc": true
-      },
       {
         "abbr": "DET",
         "name": "Detroit Lions",
@@ -798,19 +789,33 @@
         "tb_t": 0,
         "tb_l": 3,
         "tb_pct": ".800",
+        "wc_rank": 1,
+        "in_wc": true,
+        "tie_number": 4
+      },
+      {
+        "abbr": "MIN",
+        "name": "Minnesota Vikings",
+        "division": "North",
+        "tb_w": 12,
+        "tb_t": 0,
+        "tb_l": 3,
+        "tb_pct": ".800",
         "wc_rank": 2,
-        "in_wc": true
+        "in_wc": true,
+        "tie_number": 4
       },
       {
         "abbr": "SEA",
         "name": "Seattle Seahawks",
         "division": "West",
-        "tb_w": 10,
+        "tb_w": 9,
         "tb_t": 0,
-        "tb_l": 5,
-        "tb_pct": ".667",
+        "tb_l": 6,
+        "tb_pct": ".600",
         "wc_rank": 3,
-        "in_wc": true
+        "in_wc": true,
+        "tie_number": 5
       },
       {
         "abbr": "LAR",
@@ -821,7 +826,8 @@
         "tb_l": 6,
         "tb_pct": ".600",
         "wc_rank": 4,
-        "in_wc": false
+        "in_wc": false,
+        "tie_number": 5
       },
       {
         "abbr": "ATL",
@@ -832,20 +838,18 @@
         "tb_l": 7,
         "tb_pct": ".533",
         "wc_rank": 5,
-        "in_wc": false,
-        "tie_number": 3
+        "in_wc": false
       },
       {
         "abbr": "GB",
         "name": "Green Bay Packers",
         "division": "North",
-        "tb_w": 8,
+        "tb_w": 7,
         "tb_t": 0,
-        "tb_l": 7,
-        "tb_pct": ".533",
+        "tb_l": 8,
+        "tb_pct": ".467",
         "wc_rank": 6,
-        "in_wc": false,
-        "tie_number": 3
+        "in_wc": false
       },
       {
         "abbr": "NO",
@@ -857,7 +861,7 @@
         "tb_pct": ".267",
         "wc_rank": 7,
         "in_wc": false,
-        "tie_number": 4
+        "tie_number": 6
       },
       {
         "abbr": "NYG",
@@ -869,7 +873,7 @@
         "tb_pct": ".267",
         "wc_rank": 8,
         "in_wc": false,
-        "tie_number": 4
+        "tie_number": 6
       },
       {
         "abbr": "TB",
@@ -881,7 +885,7 @@
         "tb_pct": ".267",
         "wc_rank": 9,
         "in_wc": false,
-        "tie_number": 4
+        "tie_number": 6
       },
       {
         "abbr": "ARI",
@@ -920,14 +924,26 @@
     "ties": [
       {
         "teams": [
-          "MIN",
-          "CHI"
+          "SEA",
+          "LAR"
         ],
-        "record": "13-2",
+        "record": "9-6",
         "steps": [
-          "MIN over CHI on head-to-head (1-0)"
+          "SEA over LAR on head-to-head (1-0)"
         ],
         "number": 1,
+        "label": "NFC West"
+      },
+      {
+        "teams": [
+          "DET",
+          "MIN"
+        ],
+        "record": "12-3",
+        "steps": [
+          "DET over MIN on head-to-head (2-0)"
+        ],
+        "number": 2,
         "label": "NFC North"
       },
       {
@@ -939,19 +955,31 @@
         "steps": [
           "NO over TB on head-to-head (1-0)"
         ],
-        "number": 2,
+        "number": 3,
         "label": "NFC South"
       },
       {
         "teams": [
-          "ATL",
-          "GB"
+          "DET",
+          "MIN"
         ],
-        "record": "8-7",
+        "record": "12-3",
         "steps": [
-          "ATL over GB on head-to-head (1-0)"
+          "Division rule: MIN ranked behind their division mate"
         ],
-        "number": 3,
+        "number": 4,
+        "label": "NFC Wild Card"
+      },
+      {
+        "teams": [
+          "SEA",
+          "LAR"
+        ],
+        "record": "9-6",
+        "steps": [
+          "Division rule: LAR ranked behind their division mate"
+        ],
+        "number": 5,
         "label": "NFC Wild Card"
       },
       {
@@ -965,7 +993,7 @@
           "Division rule: TB ranked behind their division mate",
           "NO over NYG on head-to-head (1-0)"
         ],
-        "number": 4,
+        "number": 6,
         "label": "NFC Wild Card"
       }
     ],
@@ -974,8 +1002,8 @@
         {
           "teams": [
             {
-              "abbr": "MIN",
-              "name": "Minnesota Vikings",
+              "abbr": "CHI",
+              "name": "Chicago Bears",
               "seed": 2
             },
             {
@@ -985,11 +1013,11 @@
             }
           ],
           "winner": {
-            "abbr": "MIN",
-            "name": "Minnesota Vikings",
+            "abbr": "CHI",
+            "name": "Chicago Bears",
             "seed": 2
           },
-          "note": "MIN over SEA on conference record (7-3 vs. 6-4)"
+          "note": "CHI over SEA on head-to-head (1-0)"
         },
         {
           "teams": [
@@ -999,17 +1027,17 @@
               "seed": 3
             },
             {
-              "abbr": "DET",
-              "name": "Detroit Lions",
+              "abbr": "MIN",
+              "name": "Minnesota Vikings",
               "seed": 6
             }
           ],
           "winner": {
-            "abbr": "CAR",
-            "name": "Carolina Panthers",
-            "seed": 3
+            "abbr": "MIN",
+            "name": "Minnesota Vikings",
+            "seed": 6
           },
-          "note": "CAR over DET on head-to-head (1-0)"
+          "note": "MIN over CAR on head-to-head (1-0)"
         },
         {
           "teams": [
@@ -1019,17 +1047,17 @@
               "seed": 4
             },
             {
-              "abbr": "CHI",
-              "name": "Chicago Bears",
+              "abbr": "DET",
+              "name": "Detroit Lions",
               "seed": 5
             }
           ],
           "winner": {
-            "abbr": "CHI",
-            "name": "Chicago Bears",
+            "abbr": "DET",
+            "name": "Detroit Lions",
             "seed": 5
           },
-          "note": "CHI over WAS on conference record (8-2 vs. 4-5-1)"
+          "note": "DET over WAS on conference record (7-2 vs. 5-5-1)"
         }
       ],
       "divisional": [
@@ -1041,9 +1069,9 @@
               "seed": 1
             },
             {
-              "abbr": "CHI",
-              "name": "Chicago Bears",
-              "seed": 5
+              "abbr": "MIN",
+              "name": "Minnesota Vikings",
+              "seed": 6
             }
           ],
           "winner": {
@@ -1051,27 +1079,27 @@
             "name": "San Francisco 49ers",
             "seed": 1
           },
-          "note": "SF over CHI on conference record (9-1 vs. 8-2)"
+          "note": "SF over MIN on head-to-head (1-0)"
         },
         {
           "teams": [
             {
-              "abbr": "MIN",
-              "name": "Minnesota Vikings",
+              "abbr": "CHI",
+              "name": "Chicago Bears",
               "seed": 2
             },
             {
-              "abbr": "CAR",
-              "name": "Carolina Panthers",
-              "seed": 3
+              "abbr": "DET",
+              "name": "Detroit Lions",
+              "seed": 5
             }
           ],
           "winner": {
-            "abbr": "MIN",
-            "name": "Minnesota Vikings",
+            "abbr": "CHI",
+            "name": "Chicago Bears",
             "seed": 2
           },
-          "note": "MIN over CAR on head-to-head (1-0)"
+          "note": "CHI over DET on head-to-head (1-0)"
         }
       ],
       "championship": [
@@ -1083,8 +1111,8 @@
               "seed": 1
             },
             {
-              "abbr": "MIN",
-              "name": "Minnesota Vikings",
+              "abbr": "CHI",
+              "name": "Chicago Bears",
               "seed": 2
             }
           ],
@@ -1093,7 +1121,7 @@
             "name": "San Francisco 49ers",
             "seed": 1
           },
-          "note": "SF over MIN on head-to-head (1-0)"
+          "note": "SF over CHI on conference record (9-1 vs. 8-2)"
         }
       ],
       "champion": {

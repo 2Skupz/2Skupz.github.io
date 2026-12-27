@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-26 06:28",
-  "games_counted": 228,
+  "generated": "2026-12-27 06:28",
+  "games_counted": 230,
   "AFC": {
     "has_ties": true,
     "divisions": {
@@ -92,18 +92,18 @@
           "abbr": "CIN",
           "name": "Cincinnati Bengals",
           "division": "North",
-          "tb_w": 9,
+          "tb_w": 10,
           "tb_t": 0,
           "tb_l": 5,
-          "tb_pct": ".643",
-          "w": 9,
+          "tb_pct": ".667",
+          "w": 10,
           "l": 5,
           "t": 0,
-          "pct": ".643",
+          "pct": ".667",
           "div": "2-2",
-          "conf": "6-3",
-          "streak": "L1",
-          "diff": "+61",
+          "conf": "7-3",
+          "streak": "W1",
+          "diff": "+79",
           "rank": 1,
           "in_wc": false,
           "gb": "-"
@@ -126,7 +126,7 @@
           "diff": "+20",
           "rank": 2,
           "in_wc": true,
-          "gb": "0.5"
+          "gb": "1"
         },
         {
           "abbr": "CLE",
@@ -146,7 +146,7 @@
           "diff": "-12",
           "rank": 3,
           "in_wc": false,
-          "gb": "1"
+          "gb": "1.5"
         },
         {
           "abbr": "BAL",
@@ -166,7 +166,7 @@
           "diff": "-56",
           "rank": 4,
           "in_wc": false,
-          "gb": "4.5"
+          "gb": "5"
         }
       ],
       "East": [
@@ -298,19 +298,19 @@
           "division": "South",
           "tb_w": 4,
           "tb_t": 0,
-          "tb_l": 10,
-          "tb_pct": ".286",
+          "tb_l": 11,
+          "tb_pct": ".267",
           "w": 4,
-          "l": 10,
+          "l": 11,
           "t": 0,
-          "pct": ".286",
+          "pct": ".267",
           "div": "1-4",
-          "conf": "2-7",
-          "streak": "L1",
-          "diff": "-69",
+          "conf": "2-8",
+          "streak": "L2",
+          "diff": "-87",
           "rank": 3,
           "in_wc": false,
-          "gb": "6"
+          "gb": "6.5"
         },
         {
           "abbr": "TEN",
@@ -393,18 +393,18 @@
         "abbr": "CIN",
         "name": "Cincinnati Bengals",
         "division": "North",
-        "tb_w": 9,
+        "tb_w": 10,
         "tb_t": 0,
         "tb_l": 5,
-        "tb_pct": ".643",
-        "w": 9,
+        "tb_pct": ".667",
+        "w": 10,
         "l": 5,
         "t": 0,
-        "pct": ".643",
+        "pct": ".667",
         "div": "2-2",
-        "conf": "6-3",
-        "streak": "L1",
-        "diff": "+61",
+        "conf": "7-3",
+        "streak": "W1",
+        "diff": "+79",
         "rank": 4
       }
     ],
@@ -579,19 +579,19 @@
         "division": "South",
         "tb_w": 4,
         "tb_t": 0,
-        "tb_l": 10,
-        "tb_pct": ".286",
+        "tb_l": 11,
+        "tb_pct": ".267",
         "w": 4,
-        "l": 10,
+        "l": 11,
         "t": 0,
-        "pct": ".286",
+        "pct": ".267",
         "div": "1-4",
-        "conf": "2-7",
-        "streak": "L1",
-        "diff": "-69",
+        "conf": "2-8",
+        "streak": "L2",
+        "diff": "-87",
         "wc_rank": 9,
         "in_wc": false,
-        "wcgb": "5"
+        "wcgb": "5.5"
       },
       {
         "abbr": "TEN",
@@ -813,19 +813,19 @@
           "division": "North",
           "tb_w": 10,
           "tb_t": 0,
-          "tb_l": 4,
-          "tb_pct": ".714",
+          "tb_l": 5,
+          "tb_pct": ".667",
           "w": 10,
-          "l": 4,
+          "l": 5,
           "t": 0,
-          "pct": ".714",
+          "pct": ".667",
           "div": "3-2",
-          "conf": "7-3",
-          "streak": "L1",
-          "diff": "+50",
+          "conf": "7-4",
+          "streak": "L2",
+          "diff": "+43",
           "rank": 3,
           "in_wc": true,
-          "gb": "1.5"
+          "gb": "2"
         },
         {
           "abbr": "GB",
@@ -873,21 +873,21 @@
           "abbr": "WAS",
           "name": "Washington Commanders",
           "division": "East",
-          "tb_w": 6,
+          "tb_w": 7,
           "tb_t": 1,
           "tb_l": 7,
-          "tb_pct": ".464",
-          "w": 6,
+          "tb_pct": ".500",
+          "w": 7,
           "l": 7,
           "t": 1,
-          "pct": ".464",
+          "pct": ".500",
           "div": "2-2-1",
-          "conf": "4-5-1",
-          "streak": "L1",
-          "diff": "-20",
+          "conf": "5-5-1",
+          "streak": "W1",
+          "diff": "-13",
           "rank": 2,
           "in_wc": false,
-          "gb": "2"
+          "gb": "1.5"
         },
         {
           "abbr": "DAL",
@@ -1116,19 +1116,20 @@
         "division": "North",
         "tb_w": 10,
         "tb_t": 0,
-        "tb_l": 4,
-        "tb_pct": ".714",
+        "tb_l": 5,
+        "tb_pct": ".667",
         "w": 10,
-        "l": 4,
+        "l": 5,
         "t": 0,
-        "pct": ".714",
+        "pct": ".667",
         "div": "3-2",
-        "conf": "7-3",
-        "streak": "L1",
-        "diff": "+50",
+        "conf": "7-4",
+        "streak": "L2",
+        "diff": "+43",
         "wc_rank": 2,
         "in_wc": true,
-        "wcgb": "1"
+        "tie_number": 2,
+        "wcgb": "1.5"
       },
       {
         "abbr": "SEA",
@@ -1148,6 +1149,7 @@
         "diff": "+114",
         "wc_rank": 3,
         "in_wc": true,
+        "tie_number": 2,
         "wcgb": "1.5"
       },
       {
@@ -1168,7 +1170,7 @@
         "diff": "+52",
         "wc_rank": 4,
         "in_wc": false,
-        "tie_number": 2,
+        "tie_number": 3,
         "wcgb": "3.5"
       },
       {
@@ -1189,28 +1191,28 @@
         "diff": "+21",
         "wc_rank": 5,
         "in_wc": false,
-        "tie_number": 2,
+        "tie_number": 3,
         "wcgb": "3.5"
       },
       {
         "abbr": "WAS",
         "name": "Washington Commanders",
         "division": "East",
-        "tb_w": 6,
+        "tb_w": 7,
         "tb_t": 1,
         "tb_l": 7,
-        "tb_pct": ".464",
-        "w": 6,
+        "tb_pct": ".500",
+        "w": 7,
         "l": 7,
         "t": 1,
-        "pct": ".464",
+        "pct": ".500",
         "div": "2-2-1",
-        "conf": "4-5-1",
-        "streak": "L1",
-        "diff": "-20",
+        "conf": "5-5-1",
+        "streak": "W1",
+        "diff": "-13",
         "wc_rank": 6,
         "in_wc": false,
-        "wcgb": "4.5"
+        "wcgb": "4"
       },
       {
         "abbr": "TB",
@@ -1230,7 +1232,7 @@
         "diff": "-7",
         "wc_rank": 7,
         "in_wc": false,
-        "tie_number": 3,
+        "tie_number": 4,
         "wcgb": "6"
       },
       {
@@ -1251,7 +1253,7 @@
         "diff": "-9",
         "wc_rank": 8,
         "in_wc": false,
-        "tie_number": 3,
+        "tie_number": 4,
         "wcgb": "6"
       },
       {
@@ -1272,7 +1274,7 @@
         "diff": "-92",
         "wc_rank": 9,
         "in_wc": false,
-        "tie_number": 4,
+        "tie_number": 5,
         "wcgb": "7"
       },
       {
@@ -1293,7 +1295,7 @@
         "diff": "-162",
         "wc_rank": 10,
         "in_wc": false,
-        "tie_number": 4,
+        "tie_number": 5,
         "wcgb": "7"
       },
       {
@@ -1314,7 +1316,7 @@
         "diff": "-70",
         "wc_rank": 11,
         "in_wc": false,
-        "tie_number": 4,
+        "tie_number": 5,
         "wcgb": "7"
       },
       {
@@ -1353,6 +1355,18 @@
       },
       {
         "teams": [
+          "MIN",
+          "SEA"
+        ],
+        "record": "10-5",
+        "steps": [
+          "MIN over SEA on conference record (7-4 vs. 6-4)"
+        ],
+        "number": 2,
+        "label": "NFC Wild Card"
+      },
+      {
+        "teams": [
           "LAR",
           "GB"
         ],
@@ -1360,7 +1374,7 @@
         "steps": [
           "LAR over GB on head-to-head (1-0)"
         ],
-        "number": 2,
+        "number": 3,
         "label": "NFC Wild Card"
       },
       {
@@ -1372,7 +1386,7 @@
         "steps": [
           "TB over DAL on head-to-head (1-0)"
         ],
-        "number": 3,
+        "number": 4,
         "label": "NFC Wild Card"
       },
       {
@@ -1386,7 +1400,7 @@
           "Division rule: NO ranked behind their division mate",
           "ATL over ARI on conference record (4-5 vs. 3-7)"
         ],
-        "number": 4,
+        "number": 5,
         "label": "NFC Wild Card"
       }
     ]

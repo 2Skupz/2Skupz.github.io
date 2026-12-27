@@ -86,36 +86,36 @@ Premier League
 --------------
 Squad                  MP   W   D   L  Pt  GD
 Arsenal                16  11   4   1  37  14
-Manchester City        16   9   4   3  31  11
-Brighton & Hove Albion 16   9   3   4  30  21
-Liverpool              16   8   5   3  29   7
-Leeds United           16   7   6   3  27  10
-Brentford              16   6   7   3  25  12
-Aston Villa            16   6   7   3  25   6
-Newcastle United       16   7   4   5  25   4
-Hull City              16   6   6   4  24   6
+Manchester City        17  10   4   3  34  12
+Brighton & Hove Albion 17  10   3   4  33  25
+Liverpool              17   8   6   3  30   7
+Aston Villa            17   7   7   3  28   8
+Leeds United           17   7   6   4  27   8
+Brentford              17   6   8   3  26  12
+Hull City              17   6   7   4  25   6
+Newcastle United       17   7   4   6  25   3
 Chelsea                16   7   2   7  23   1
-AFC Bournemouth        16   6   5   5  23   0
-Tottenham Hotspur      16   5   5   6  20   0
+Tottenham Hotspur      17   6   5   6  23   1
+AFC Bournemouth        17   6   5   6  23  -1
 Nottingham Forest      16   4   6   6  18  -4
-Everton                16   4   6   6  18  -5
+Everton                17   4   6   7  18  -7
+Sunderland             17   4   5   8  17  -9
 Coventry City          16   5   1  10  16 -17
-Sunderland             16   3   5   8  14 -11
-Fulham                 16   2   7   7  13  -8
+Fulham                 17   2   7   8  13 -12
+Ipswich Town           17   3   4  10  13 -17
 Crystal Palace         16   3   3  10  12 -16
-Ipswich Town           16   3   3  10  12 -17
 Manchester United      16   2   5   9  11 -14
 
 Premier League Fixtures
 -----------------------
 Saturday, December 26
   Aston Villa            2–0   Leeds United
-  Everton                vs    Sunderland
-  Fulham                 vs    Brighton & Hove Albion
-  Ipswich Town           vs    Brentford
-  Tottenham Hotspur      vs    AFC Bournemouth
-  Hull City              vs    Liverpool
-  Newcastle United       vs    Manchester City
+  Everton                0–2   Sunderland
+  Fulham                 0–4   Brighton & Hove Albion
+  Ipswich Town           0–0   Brentford
+  Tottenham Hotspur      1–0   AFC Bournemouth
+  Hull City              1–1   Liverpool
+  Newcastle United       1–2   Manchester City
 Sunday, December 27
   Coventry City          vs    Chelsea
   Manchester United      vs    Nottingham Forest
@@ -124,6 +124,14 @@ Tuesday, December 29
   Hull City              vs    Leeds United
   Tottenham Hotspur      vs    Brighton & Hove Albion
   Everton                vs    Manchester City
+Wednesday, December 30
+  Coventry City          vs    Brentford
+  Crystal Palace         vs    AFC Bournemouth
+  Fulham                 vs    Arsenal
+  Manchester United      vs    Sunderland
+  Newcastle United       vs    Nottingham Forest
+  Aston Villa            vs    Liverpool
+  Ipswich Town           vs    Chelsea
 
 
 Ligue 1
@@ -202,29 +210,36 @@ Málaga                 17   0   5  12   5 -28
 Scottish Premiership
 --------------------
 Squad                  MP   W   D   L  Pt  GD
-Rangers                18  14   3   1  45  22
-Celtic                 18  14   1   3  43  28
+Rangers                19  15   3   1  48  25
+Celtic                 19  14   2   3  44  28
 Heart of Midlothian    18  11   2   5  35  22
-Falkirk                19   7   6   6  27   5
-Dundee United          18   7   5   6  26  -4
-St Johnstone           18   5   6   7  21  -6
-St Mirren              19   6   3  10  21 -16
-Motherwell             19   5   5   9  20  -6
-Dundee                 19   6   2  11  20 -13
+Dundee United          19   8   5   6  29  -3
+Falkirk                20   7   6   7  27   4
+Dundee                 20   7   2  11  23 -12
+Motherwell             20   5   6   9  21  -6
+St Johnstone           19   5   6   8  21  -7
+Aberdeen               20   6   3  11  21  -9
+St Mirren              20   6   3  11  21 -17
 Hibernian              18   5   3  10  18  -8
-Aberdeen               19   5   3  11  18 -10
-Kilmarnock             19   5   3  11  18 -14
+Kilmarnock             20   5   3  12  18 -17
 
 Scottish Premiership Fixtures
 -----------------------------
 Saturday, December 26
-  Celtic                 vs    Motherwell
-  Dundee                 vs    St Mirren
-  Falkirk                vs    Dundee United
-  St Johnstone           vs    Aberdeen
-  Kilmarnock             vs    Rangers
+  Celtic                 1–1   Motherwell
+  Dundee                 3–2   St Mirren
+  Falkirk                0–1   Dundee United
+  St Johnstone           2–3   Aberdeen
+  Kilmarnock             1–4   Rangers
 Sunday, December 27
-  Heart of Midlothian    vs    Hibernian
+  Heart of Midlothian    0–0   Hibernian
+Wednesday, December 30
+  Aberdeen               vs    Motherwell
+  Dundee United          vs    Celtic
+  Hibernian              vs    St Mirren
+  Kilmarnock             vs    Falkirk
+  Rangers                vs    Dundee
+  St Johnstone           vs    Heart of Midlothian
 
 
 Liga MX
@@ -332,4 +347,4 @@ ISR Hapoel Be'er            6   0   1   5   1 -12
 ARM Ararat-Armenia          6   0   0   6   0 -13
 
 
-Standings from ESPN.com 12.26.26
+Standings from ESPN.com 12.27.26
