@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated": "2026-12-27 02:01",
+  "updated": "2026-12-28 02:01",
   "babes": [
     {
       "rank": 1,
@@ -400,15 +400,15 @@
   "movies": [
     {
       "title": "No Sleep Till Christmas",
-      "WRS": "0.903",
+      "WRS": "0.908",
       "movie": {
         "rank": 1,
-        "W": 89,
-        "L": 14,
-        "PF:PA%": 67.4,
-        "WRS": 0.903,
+        "W": 93,
+        "L": 15,
+        "PF:PA%": 67.6,
+        "WRS": 0.908,
         "ELO": 1926,
-        "SRS": 2.79
+        "SRS": 2.84
       },
       "hunk": {
         "name": "Billy",
@@ -433,15 +433,15 @@
     },
     {
       "title": "A Dickens of a Holiday!",
-      "WRS": "0.887",
+      "WRS": "0.890",
       "movie": {
         "rank": 2,
-        "W": 81,
-        "L": 15,
-        "PF:PA%": 65.9,
-        "WRS": 0.887,
-        "ELO": 1885,
-        "SRS": 2.58
+        "W": 86,
+        "L": 17,
+        "PF:PA%": 65.6,
+        "WRS": 0.89,
+        "ELO": 1882,
+        "SRS": 2.62
       },
       "hunk": {
         "name": "Jake",
@@ -465,49 +465,16 @@
       }
     },
     {
-      "title": "The Christmas Contract",
-      "WRS": "0.854",
+      "title": "The Nights Before Christmas",
+      "WRS": "0.872",
       "movie": {
         "rank": 3,
-        "W": 58,
-        "L": 15,
-        "PF:PA%": 64.4,
-        "WRS": 0.854,
-        "ELO": 1881,
-        "SRS": 2.51
-      },
-      "hunk": {
-        "name": "Jack",
-        "rank": 10,
-        "W": 43,
-        "L": 29,
-        "PF:PA%": 59.1,
-        "WRS": 0.629,
-        "ELO": 1646,
-        "SRS": 1.46
-      },
-      "babe": {
-        "name": "Jolie",
-        "rank": 1,
-        "W": 82,
-        "L": 11,
-        "PF:PA%": 66.1,
-        "WRS": 0.915,
-        "ELO": 1931,
-        "SRS": 2.51
-      }
-    },
-    {
-      "title": "The Nights Before Christmas",
-      "WRS": "0.851",
-      "movie": {
-        "rank": 4,
-        "W": 59,
-        "L": 16,
-        "PF:PA%": 63.2,
-        "WRS": 0.851,
-        "ELO": 1914,
-        "SRS": 2.38
+        "W": 66,
+        "L": 17,
+        "PF:PA%": 63.0,
+        "WRS": 0.872,
+        "ELO": 1939,
+        "SRS": 2.41
       },
       "hunk": {
         "name": "Marty",
@@ -531,16 +498,49 @@
       }
     },
     {
+      "title": "The Christmas Contract",
+      "WRS": "0.864",
+      "movie": {
+        "rank": 4,
+        "W": 62,
+        "L": 16,
+        "PF:PA%": 64.1,
+        "WRS": 0.864,
+        "ELO": 1885,
+        "SRS": 2.52
+      },
+      "hunk": {
+        "name": "Jack",
+        "rank": 10,
+        "W": 43,
+        "L": 29,
+        "PF:PA%": 59.1,
+        "WRS": 0.629,
+        "ELO": 1646,
+        "SRS": 1.46
+      },
+      "babe": {
+        "name": "Jolie",
+        "rank": 1,
+        "W": 82,
+        "L": 11,
+        "PF:PA%": 66.1,
+        "WRS": 0.915,
+        "ELO": 1931,
+        "SRS": 2.51
+      }
+    },
+    {
       "title": "Snowed Inn Christmas",
-      "WRS": "0.815",
+      "WRS": "0.828",
       "movie": {
         "rank": 5,
-        "W": 68,
-        "L": 22,
-        "PF:PA%": 64.1,
-        "WRS": 0.815,
-        "ELO": 1861,
-        "SRS": 2.38
+        "W": 74,
+        "L": 24,
+        "PF:PA%": 63.7,
+        "WRS": 0.828,
+        "ELO": 1875,
+        "SRS": 2.41
       },
       "hunk": {
         "name": "Kevin",
@@ -564,49 +564,16 @@
       }
     },
     {
-      "title": "Holiday Touchdown: Bears Christmas Story",
-      "WRS": "0.765",
+      "title": "Merry Christmas, Ted Cooper",
+      "WRS": "0.744",
       "movie": {
         "rank": 6,
-        "W": 7,
-        "L": 2,
-        "PF:PA%": 63.5,
-        "WRS": 0.765,
-        "ELO": 1608,
-        "SRS": 2.16
-      },
-      "hunk": {
-        "name": "",
-        "rank": null,
-        "W": null,
-        "L": null,
-        "PF:PA%": null,
-        "WRS": null,
-        "ELO": null,
-        "SRS": null
-      },
-      "babe": {
-        "name": "",
-        "rank": null,
-        "W": null,
-        "L": null,
-        "PF:PA%": null,
-        "WRS": null,
-        "ELO": null,
-        "SRS": null
-      }
-    },
-    {
-      "title": "Merry Christmas, Ted Cooper",
-      "WRS": "0.736",
-      "movie": {
-        "rank": 7,
-        "W": 49,
-        "L": 20,
-        "PF:PA%": 61.9,
-        "WRS": 0.736,
-        "ELO": 1698,
-        "SRS": 1.88
+        "W": 53,
+        "L": 21,
+        "PF:PA%": 62.2,
+        "WRS": 0.744,
+        "ELO": 1702,
+        "SRS": 1.92
       },
       "hunk": {
         "name": "Ted Cooper",
@@ -630,49 +597,49 @@
       }
     },
     {
-      "title": "On the Twelfth Day of Christmas",
-      "WRS": "0.666",
+      "title": "Holiday Touchdown: Bears Christmas Story",
+      "WRS": "0.673",
       "movie": {
-        "rank": 8,
-        "W": 28,
-        "L": 18,
-        "PF:PA%": 55.0,
-        "WRS": 0.666,
-        "ELO": 1670,
-        "SRS": 1.11
+        "rank": 7,
+        "W": 9,
+        "L": 5,
+        "PF:PA%": 62.2,
+        "WRS": 0.673,
+        "ELO": 1597,
+        "SRS": 2.02
       },
       "hunk": {
-        "name": "Mitch",
-        "rank": 14,
-        "W": 26,
-        "L": 29,
-        "PF:PA%": 49.9,
-        "WRS": 0.49,
-        "ELO": 1492,
-        "SRS": 0.05
+        "name": "",
+        "rank": null,
+        "W": null,
+        "L": null,
+        "PF:PA%": null,
+        "WRS": null,
+        "ELO": null,
+        "SRS": null
       },
       "babe": {
-        "name": "Maggie",
-        "rank": 2,
-        "W": 57,
-        "L": 9,
-        "PF:PA%": 64.5,
-        "WRS": 0.899,
-        "ELO": 1881,
-        "SRS": 2.33
+        "name": "",
+        "rank": null,
+        "W": null,
+        "L": null,
+        "PF:PA%": null,
+        "WRS": null,
+        "ELO": null,
+        "SRS": null
       }
     },
     {
       "title": "Crashing Through the Snow",
-      "WRS": "0.619",
+      "WRS": "0.672",
       "movie": {
-        "rank": 9,
-        "W": 22,
-        "L": 15,
-        "PF:PA%": 51.7,
-        "WRS": 0.619,
-        "ELO": 1600,
-        "SRS": 0.45
+        "rank": 8,
+        "W": 28,
+        "L": 16,
+        "PF:PA%": 51.9,
+        "WRS": 0.672,
+        "ELO": 1665,
+        "SRS": 0.57
       },
       "hunk": {
         "name": "Sam",
@@ -696,49 +663,49 @@
       }
     },
     {
-      "title": "Snow Globe Town",
-      "WRS": "0.582",
+      "title": "On the Twelfth Day of Christmas",
+      "WRS": "0.627",
       "movie": {
-        "rank": 10,
-        "W": 27,
-        "L": 19,
-        "PF:PA%": 55.9,
-        "WRS": 0.582,
-        "ELO": 1580,
-        "SRS": 0.77
+        "rank": 9,
+        "W": 28,
+        "L": 22,
+        "PF:PA%": 54.0,
+        "WRS": 0.627,
+        "ELO": 1596,
+        "SRS": 1.02
       },
       "hunk": {
-        "name": "Bert",
-        "rank": 8,
-        "W": 30,
-        "L": 20,
-        "PF:PA%": 56.6,
-        "WRS": 0.661,
-        "ELO": 1670,
-        "SRS": 1.33
+        "name": "Mitch",
+        "rank": 14,
+        "W": 26,
+        "L": 29,
+        "PF:PA%": 49.9,
+        "WRS": 0.49,
+        "ELO": 1492,
+        "SRS": 0.05
       },
       "babe": {
-        "name": "Emily",
-        "rank": 20,
-        "W": 13,
-        "L": 36,
-        "PF:PA%": 41.4,
-        "WRS": 0.298,
-        "ELO": 1328,
-        "SRS": -1.06
+        "name": "Maggie",
+        "rank": 2,
+        "W": 57,
+        "L": 9,
+        "PF:PA%": 64.5,
+        "WRS": 0.899,
+        "ELO": 1881,
+        "SRS": 2.33
       }
     },
     {
       "title": "Single on the 25th",
-      "WRS": "0.578",
+      "WRS": "0.585",
       "movie": {
-        "rank": 11,
-        "W": 51,
-        "L": 38,
+        "rank": 10,
+        "W": 53,
+        "L": 40,
         "PF:PA%": 53.9,
-        "WRS": 0.578,
-        "ELO": 1619,
-        "SRS": 0.53
+        "WRS": 0.585,
+        "ELO": 1606,
+        "SRS": 0.58
       },
       "hunk": {
         "name": "Cooper",
@@ -762,16 +729,49 @@
       }
     },
     {
+      "title": "Snow Globe Town",
+      "WRS": "0.580",
+      "movie": {
+        "rank": 11,
+        "W": 29,
+        "L": 22,
+        "PF:PA%": 55.5,
+        "WRS": 0.58,
+        "ELO": 1569,
+        "SRS": 0.79
+      },
+      "hunk": {
+        "name": "Bert",
+        "rank": 8,
+        "W": 30,
+        "L": 20,
+        "PF:PA%": 56.6,
+        "WRS": 0.661,
+        "ELO": 1670,
+        "SRS": 1.33
+      },
+      "babe": {
+        "name": "Emily",
+        "rank": 20,
+        "W": 13,
+        "L": 36,
+        "PF:PA%": 41.4,
+        "WRS": 0.298,
+        "ELO": 1328,
+        "SRS": -1.06
+      }
+    },
+    {
       "title": "Holiday Date",
-      "WRS": "0.569",
+      "WRS": "0.551",
       "movie": {
         "rank": 12,
-        "W": 17,
-        "L": 13,
-        "PF:PA%": 55.2,
-        "WRS": 0.569,
-        "ELO": 1550,
-        "SRS": 0.73
+        "W": 18,
+        "L": 16,
+        "PF:PA%": 54.2,
+        "WRS": 0.551,
+        "ELO": 1519,
+        "SRS": 0.67
       },
       "hunk": {
         "name": "Joel",
@@ -796,15 +796,15 @@
     },
     {
       "title": "A Heidelburg Holiday",
-      "WRS": "0.459",
+      "WRS": "0.478",
       "movie": {
         "rank": 13,
-        "W": 39,
-        "L": 44,
-        "PF:PA%": 47.0,
-        "WRS": 0.459,
-        "ELO": 1465,
-        "SRS": -0.53
+        "W": 42,
+        "L": 46,
+        "PF:PA%": 47.4,
+        "WRS": 0.478,
+        "ELO": 1490,
+        "SRS": -0.39
       },
       "hunk": {
         "name": "Lukas",
@@ -828,49 +828,16 @@
       }
     },
     {
-      "title": "Mingle All the Way",
-      "WRS": "0.453",
+      "title": "Christmas Getaway",
+      "WRS": "0.472",
       "movie": {
         "rank": 14,
-        "W": 33,
-        "L": 44,
-        "PF:PA%": 49.5,
-        "WRS": 0.453,
-        "ELO": 1411,
-        "SRS": 0.01
-      },
-      "hunk": {
-        "name": "Jeff",
-        "rank": 7,
-        "W": 72,
-        "L": 32,
-        "PF:PA%": 57.7,
-        "WRS": 0.694,
-        "ELO": 1657,
-        "SRS": 1.06
-      },
-      "babe": {
-        "name": "Molly",
-        "rank": 15,
-        "W": 39,
-        "L": 53,
-        "PF:PA%": 47.4,
-        "WRS": 0.427,
-        "ELO": 1456,
-        "SRS": -0.36
-      }
-    },
-    {
-      "title": "Christmas Getaway",
-      "WRS": "0.445",
-      "movie": {
-        "rank": 15,
-        "W": 34,
-        "L": 44,
-        "PF:PA%": 46.2,
-        "WRS": 0.445,
-        "ELO": 1402,
-        "SRS": -0.49
+        "W": 38,
+        "L": 45,
+        "PF:PA%": 46.8,
+        "WRS": 0.472,
+        "ELO": 1462,
+        "SRS": -0.37
       },
       "hunk": {
         "name": "Scott",
@@ -894,16 +861,49 @@
       }
     },
     {
+      "title": "Mingle All the Way",
+      "WRS": "0.462",
+      "movie": {
+        "rank": 15,
+        "W": 35,
+        "L": 46,
+        "PF:PA%": 49.4,
+        "WRS": 0.462,
+        "ELO": 1426,
+        "SRS": 0.04
+      },
+      "hunk": {
+        "name": "Jeff",
+        "rank": 7,
+        "W": 72,
+        "L": 32,
+        "PF:PA%": 57.7,
+        "WRS": 0.694,
+        "ELO": 1657,
+        "SRS": 1.06
+      },
+      "babe": {
+        "name": "Molly",
+        "rank": 15,
+        "W": 39,
+        "L": 53,
+        "PF:PA%": 47.4,
+        "WRS": 0.427,
+        "ELO": 1456,
+        "SRS": -0.36
+      }
+    },
+    {
       "title": "Bramblehouse Christmas",
-      "WRS": "0.413",
+      "WRS": "0.426",
       "movie": {
         "rank": 16,
-        "W": 33,
-        "L": 42,
+        "W": 36,
+        "L": 44,
         "PF:PA%": 48.6,
-        "WRS": 0.413,
-        "ELO": 1366,
-        "SRS": -0.44
+        "WRS": 0.426,
+        "ELO": 1373,
+        "SRS": -0.45
       },
       "hunk": {
         "name": "Finn",
@@ -927,49 +927,16 @@
       }
     },
     {
-      "title": "Naughty or Nice",
-      "WRS": "0.404",
+      "title": "Dashing Through the Snow",
+      "WRS": "0.389",
       "movie": {
         "rank": 17,
-        "W": 2,
-        "L": 4,
-        "PF:PA%": 47.6,
-        "WRS": 0.404,
-        "ELO": 1467,
-        "SRS": -0.07
-      },
-      "hunk": {
-        "name": "",
-        "rank": null,
-        "W": null,
-        "L": null,
-        "PF:PA%": null,
-        "WRS": null,
-        "ELO": null,
-        "SRS": null
-      },
-      "babe": {
-        "name": "Krissy",
-        "rank": 11,
-        "W": 7,
-        "L": 4,
-        "PF:PA%": 51.9,
-        "WRS": 0.578,
-        "ELO": 1531,
-        "SRS": 0.05
-      }
-    },
-    {
-      "title": "Dashing Through the Snow",
-      "WRS": "0.377",
-      "movie": {
-        "rank": 18,
-        "W": 26,
-        "L": 51,
-        "PF:PA%": 41.9,
-        "WRS": 0.377,
-        "ELO": 1395,
-        "SRS": -0.88
+        "W": 27,
+        "L": 54,
+        "PF:PA%": 41.6,
+        "WRS": 0.389,
+        "ELO": 1394,
+        "SRS": -0.83
       },
       "hunk": {
         "name": "Dash",
@@ -993,16 +960,49 @@
       }
     },
     {
+      "title": "Naughty or Nice",
+      "WRS": "0.285",
+      "movie": {
+        "rank": 18,
+        "W": 2,
+        "L": 8,
+        "PF:PA%": 40.0,
+        "WRS": 0.285,
+        "ELO": 1421,
+        "SRS": -1.08
+      },
+      "hunk": {
+        "name": "",
+        "rank": null,
+        "W": null,
+        "L": null,
+        "PF:PA%": null,
+        "WRS": null,
+        "ELO": null,
+        "SRS": null
+      },
+      "babe": {
+        "name": "Krissy",
+        "rank": 11,
+        "W": 7,
+        "L": 4,
+        "PF:PA%": 51.9,
+        "WRS": 0.578,
+        "ELO": 1531,
+        "SRS": 0.05
+      }
+    },
+    {
       "title": "ExMas",
-      "WRS": "0.267",
+      "WRS": "0.271",
       "movie": {
         "rank": 19,
-        "W": 18,
-        "L": 51,
-        "PF:PA%": 42.4,
-        "WRS": 0.267,
-        "ELO": 1291,
-        "SRS": -1.13
+        "W": 19,
+        "L": 54,
+        "PF:PA%": 42.5,
+        "WRS": 0.271,
+        "ELO": 1280,
+        "SRS": -1.11
       },
       "hunk": {
         "name": "Graham",
@@ -1027,15 +1027,15 @@
     },
     {
       "title": "Our Holiday Playbook",
-      "WRS": "0.218",
+      "WRS": "0.226",
       "movie": {
         "rank": 20,
-        "W": 10,
-        "L": 42,
-        "PF:PA%": 39.6,
-        "WRS": 0.218,
-        "ELO": 1273,
-        "SRS": -1.38
+        "W": 11,
+        "L": 45,
+        "PF:PA%": 40.1,
+        "WRS": 0.226,
+        "ELO": 1270,
+        "SRS": -1.29
       },
       "hunk": {
         "name": "Eddie",
@@ -1060,15 +1060,15 @@
     },
     {
       "title": "Winter Wonderlanes",
-      "WRS": "0.201",
+      "WRS": "0.221",
       "movie": {
         "rank": 21,
-        "W": 14,
-        "L": 55,
-        "PF:PA%": 34.0,
-        "WRS": 0.201,
-        "ELO": 1227,
-        "SRS": -2.31
+        "W": 15,
+        "L": 58,
+        "PF:PA%": 33.7,
+        "WRS": 0.221,
+        "ELO": 1244,
+        "SRS": -2.21
       },
       "hunk": {
         "name": "Jason",
@@ -1093,15 +1093,15 @@
     },
     {
       "title": "A Dream of Christmas",
-      "WRS": "0.167",
+      "WRS": "0.181",
       "movie": {
         "rank": 22,
-        "W": 5,
-        "L": 30,
-        "PF:PA%": 30.6,
-        "WRS": 0.167,
-        "ELO": 1208,
-        "SRS": -2.66
+        "W": 6,
+        "L": 33,
+        "PF:PA%": 31.1,
+        "WRS": 0.181,
+        "ELO": 1204,
+        "SRS": -2.53
       },
       "hunk": {
         "name": "Stu",
@@ -1126,15 +1126,15 @@
     },
     {
       "title": "A Christmas List",
-      "WRS": "0.152",
+      "WRS": "0.153",
       "movie": {
         "rank": 23,
         "W": 7,
-        "L": 60,
-        "PF:PA%": 27.7,
-        "WRS": 0.152,
-        "ELO": 1129,
-        "SRS": -2.87
+        "L": 64,
+        "PF:PA%": 28.0,
+        "WRS": 0.153,
+        "ELO": 1115,
+        "SRS": -2.78
       },
       "hunk": {
         "name": "Jamie",
@@ -1158,49 +1158,16 @@
       }
     },
     {
-      "title": "Christmas Incorporated",
-      "WRS": "0.067",
+      "title": "The Most Wonderful Time of the Year",
+      "WRS": "0.075",
       "movie": {
         "rank": 24,
-        "W": 3,
-        "L": 66,
-        "PF:PA%": 24.8,
-        "WRS": 0.067,
-        "ELO": 985,
-        "SRS": -3.44
-      },
-      "hunk": {
-        "name": "William",
-        "rank": 23,
-        "W": 6,
-        "L": 70,
-        "PF:PA%": 29.5,
-        "WRS": 0.111,
-        "ELO": 1133,
-        "SRS": -2.75
-      },
-      "babe": {
-        "name": "Riley",
-        "rank": 12,
-        "W": 47,
-        "L": 45,
-        "PF:PA%": 50.8,
-        "WRS": 0.494,
-        "ELO": 1526,
-        "SRS": 0.03
-      }
-    },
-    {
-      "title": "The Most Wonderful Time of the Year",
-      "WRS": "0.052",
-      "movie": {
-        "rank": 25,
-        "W": 1,
-        "L": 41,
-        "PF:PA%": 20.4,
-        "WRS": 0.052,
-        "ELO": 1089,
-        "SRS": -4.09
+        "W": 2,
+        "L": 44,
+        "PF:PA%": 20.8,
+        "WRS": 0.075,
+        "ELO": 1094,
+        "SRS": -4.0
       },
       "hunk": {
         "name": "Morgan",
@@ -1221,6 +1188,39 @@
         "WRS": 0.032,
         "ELO": 1043,
         "SRS": -3.01
+      }
+    },
+    {
+      "title": "Christmas Incorporated",
+      "WRS": "0.066",
+      "movie": {
+        "rank": 25,
+        "W": 3,
+        "L": 70,
+        "PF:PA%": 25.4,
+        "WRS": 0.066,
+        "ELO": 966,
+        "SRS": -3.38
+      },
+      "hunk": {
+        "name": "William",
+        "rank": 23,
+        "W": 6,
+        "L": 70,
+        "PF:PA%": 29.5,
+        "WRS": 0.111,
+        "ELO": 1133,
+        "SRS": -2.75
+      },
+      "babe": {
+        "name": "Riley",
+        "rank": 12,
+        "W": 47,
+        "L": 45,
+        "PF:PA%": 50.8,
+        "WRS": 0.494,
+        "ELO": 1526,
+        "SRS": 0.03
       }
     }
   ]

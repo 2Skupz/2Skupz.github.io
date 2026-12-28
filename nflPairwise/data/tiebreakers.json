@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-27 06:28",
-  "games_counted": 230,
+  "generated": "2026-12-28 06:28",
+  "games_counted": 239,
   "conferences": {
     "AFC": {
       "teams": [
@@ -9,9 +9,9 @@
           "abbr": "BAL",
           "name": "Baltimore Ravens",
           "division": "North",
-          "record": "4-9-1",
-          "pf": 310,
-          "pa": 366
+          "record": "5-9-1",
+          "pf": 333,
+          "pa": 386
         },
         {
           "abbr": "BUF",
@@ -33,9 +33,9 @@
           "abbr": "CLE",
           "name": "Cleveland Browns",
           "division": "North",
-          "record": "8-6",
-          "pf": 268,
-          "pa": 280
+          "record": "8-7",
+          "pf": 288,
+          "pa": 303
         },
         {
           "abbr": "DEN",
@@ -65,73 +65,73 @@
           "abbr": "JAX",
           "name": "Jacksonville Jaguars",
           "division": "South",
-          "record": "10-4",
-          "pf": 376,
-          "pa": 233
+          "record": "11-4",
+          "pf": 406,
+          "pa": 257
         },
         {
           "abbr": "KC",
           "name": "Kansas City Chiefs",
           "division": "West",
-          "record": "9-5",
-          "pf": 338,
-          "pa": 239
+          "record": "10-5",
+          "pf": 358,
+          "pa": 248
         },
         {
           "abbr": "LAC",
           "name": "Los Angeles Chargers",
           "division": "West",
-          "record": "2-12",
-          "pf": 252,
-          "pa": 370
+          "record": "3-12",
+          "pf": 274,
+          "pa": 390
         },
         {
           "abbr": "LV",
           "name": "Las Vegas Raiders",
           "division": "West",
-          "record": "5-9",
-          "pf": 339,
-          "pa": 412
+          "record": "6-9",
+          "pf": 355,
+          "pa": 422
         },
         {
           "abbr": "MIA",
           "name": "Miami Dolphins",
           "division": "East",
-          "record": "1-13",
-          "pf": 209,
-          "pa": 371
+          "record": "1-14",
+          "pf": 229,
+          "pa": 393
         },
         {
           "abbr": "NE",
           "name": "New England Patriots",
           "division": "East",
-          "record": "8-6",
+          "record": "8-7",
           "pf": 314,
-          "pa": 306
+          "pa": 340
         },
         {
           "abbr": "NYJ",
           "name": "New York Jets",
           "division": "East",
-          "record": "5-9",
-          "pf": 301,
+          "record": "6-9",
+          "pf": 335,
           "pa": 328
         },
         {
           "abbr": "PIT",
           "name": "Pittsburgh Steelers",
           "division": "North",
-          "record": "8-5-1",
-          "pf": 276,
-          "pa": 256
+          "record": "8-6-1",
+          "pf": 282,
+          "pa": 272
         },
         {
           "abbr": "TEN",
           "name": "Tennessee Titans",
           "division": "South",
-          "record": "3-11",
-          "pf": 288,
-          "pa": 392
+          "record": "3-12",
+          "pf": 298,
+          "pa": 408
         }
       ],
       "summary": {
@@ -161,8 +161,8 @@
           "ties": 0
         },
         "HOU": {
-          "wins": 7,
-          "losses": 8,
+          "wins": 5,
+          "losses": 10,
           "ties": 0
         },
         "IND": {
@@ -181,13 +181,13 @@
           "ties": 0
         },
         "LAC": {
-          "wins": 4,
-          "losses": 11,
+          "wins": 5,
+          "losses": 10,
           "ties": 0
         },
         "LV": {
-          "wins": 6,
-          "losses": 9,
+          "wins": 7,
+          "losses": 8,
           "ties": 0
         },
         "MIA": {
@@ -201,8 +201,8 @@
           "ties": 0
         },
         "NYJ": {
-          "wins": 6,
-          "losses": 9,
+          "wins": 7,
+          "losses": 8,
           "ties": 0
         },
         "PIT": {
@@ -211,8 +211,8 @@
           "ties": 0
         },
         "TEN": {
-          "wins": 3,
-          "losses": 12,
+          "wins": 2,
+          "losses": 13,
           "ties": 0
         }
       },
@@ -265,8 +265,16 @@
           "steps": [
             {
               "step": "Head-to-head",
-              "team1": "0-1",
-              "team2": "1-0",
+              "team1": "1-1",
+              "team2": "1-1",
+              "applied": true,
+              "winner": null,
+              "available": true
+            },
+            {
+              "step": "Division record",
+              "team1": "1-2-1",
+              "team2": "3-2",
               "applied": true,
               "winner": "CLE",
               "available": true,
@@ -275,7 +283,7 @@
           ],
           "winner": "CLE",
           "tie": false,
-          "decided_by": "Head-to-head"
+          "decided_by": "Division record"
         },
         {
           "team1": "BAL",
@@ -293,7 +301,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-6-1",
+              "team1": "3-6-1",
               "team2": "7-3",
               "applied": true,
               "winner": "DEN",
@@ -381,7 +389,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-6-1",
+              "team1": "3-6-1",
               "team2": "6-4",
               "applied": true,
               "winner": "KC",
@@ -429,8 +437,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-6-1",
-              "team2": "4-6",
+              "team1": "3-6-1",
+              "team2": "5-6",
               "applied": true,
               "winner": "LV",
               "available": true,
@@ -457,8 +465,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-6-1",
-              "team2": "1-8",
+              "team1": "3-6-1",
+              "team2": "1-9",
               "applied": true,
               "winner": "BAL",
               "available": true,
@@ -485,8 +493,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-6-1",
-              "team2": "8-1",
+              "team1": "3-6-1",
+              "team2": "8-2",
               "applied": true,
               "winner": "NE",
               "available": true,
@@ -513,8 +521,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-6-1",
-              "team2": "4-6",
+              "team1": "3-6-1",
+              "team2": "5-6",
               "applied": true,
               "winner": "NYJ",
               "available": true,
@@ -541,7 +549,7 @@
             },
             {
               "step": "Division record",
-              "team1": "0-2-1",
+              "team1": "1-2-1",
               "team2": "2-2-1",
               "applied": true,
               "winner": "PIT",
@@ -618,7 +626,7 @@
             {
               "step": "Conference record",
               "team1": "8-2",
-              "team2": "5-4",
+              "team2": "5-5",
               "applied": true,
               "winner": "BUF",
               "available": true,
@@ -890,7 +898,7 @@
             {
               "step": "Conference record",
               "team1": "8-2",
-              "team2": "2-7",
+              "team2": "2-8",
               "applied": true,
               "winner": "BUF",
               "available": true,
@@ -1054,7 +1062,7 @@
             {
               "step": "Conference record",
               "team1": "7-3",
-              "team2": "2-7",
+              "team2": "3-7",
               "applied": true,
               "winner": "CIN",
               "available": true,
@@ -1082,7 +1090,7 @@
             {
               "step": "Conference record",
               "team1": "7-3",
-              "team2": "4-6",
+              "team2": "5-6",
               "applied": true,
               "winner": "CIN",
               "available": true,
@@ -1130,7 +1138,7 @@
             {
               "step": "Conference record",
               "team1": "7-3",
-              "team2": "8-1",
+              "team2": "8-2",
               "applied": true,
               "winner": "NE",
               "available": true,
@@ -1158,7 +1166,7 @@
             {
               "step": "Conference record",
               "team1": "7-3",
-              "team2": "4-6",
+              "team2": "5-6",
               "applied": true,
               "winner": "CIN",
               "available": true,
@@ -1193,8 +1201,8 @@
             },
             {
               "step": "Common games",
-              "team1": "6-2",
-              "team2": "6-2-1",
+              "team1": "6-3",
+              "team2": "6-3-1",
               "applied": true,
               "winner": "CIN",
               "available": true,
@@ -1241,7 +1249,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "5-4",
+              "team1": "5-5",
               "team2": "7-3",
               "applied": true,
               "winner": "DEN",
@@ -1289,7 +1297,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "5-4",
+              "team1": "5-5",
               "team2": "2-8",
               "applied": true,
               "winner": "CLE",
@@ -1337,7 +1345,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "5-4",
+              "team1": "5-5",
               "team2": "6-4",
               "applied": true,
               "winner": "KC",
@@ -1365,8 +1373,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "5-4",
-              "team2": "2-7",
+              "team1": "5-5",
+              "team2": "3-7",
               "applied": true,
               "winner": "CLE",
               "available": true,
@@ -1413,8 +1421,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "5-4",
-              "team2": "1-8",
+              "team1": "5-5",
+              "team2": "1-9",
               "applied": true,
               "winner": "CLE",
               "available": true,
@@ -1441,8 +1449,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "5-4",
-              "team2": "8-1",
+              "team1": "5-5",
+              "team2": "8-2",
               "applied": true,
               "winner": "NE",
               "available": true,
@@ -1489,7 +1497,7 @@
             },
             {
               "step": "Division record",
-              "team1": "3-1",
+              "team1": "3-2",
               "team2": "2-2-1",
               "applied": true,
               "winner": "CLE",
@@ -1702,7 +1710,7 @@
             {
               "step": "Conference record",
               "team1": "7-3",
-              "team2": "8-1",
+              "team2": "8-2",
               "applied": true,
               "winner": "NE",
               "available": true,
@@ -1770,7 +1778,7 @@
             {
               "step": "Conference record",
               "team1": "7-3",
-              "team2": "2-7",
+              "team2": "2-8",
               "applied": true,
               "winner": "DEN",
               "available": true,
@@ -1902,16 +1910,24 @@
             {
               "step": "Conference record",
               "team1": "5-6",
-              "team2": "4-6",
+              "team2": "5-6",
               "applied": true,
-              "winner": "HOU",
+              "winner": null,
+              "available": true
+            },
+            {
+              "step": "Common games (min 4)",
+              "team1": "2-2",
+              "team2": "3-2",
+              "applied": true,
+              "winner": "LV",
               "available": true,
               "decisive": true
             }
           ],
-          "winner": "HOU",
+          "winner": "LV",
           "tie": false,
-          "decided_by": "Conference record"
+          "decided_by": "Common games (min 4)"
         },
         {
           "team1": "HOU",
@@ -1930,7 +1946,7 @@
             {
               "step": "Conference record",
               "team1": "5-6",
-              "team2": "1-8",
+              "team2": "1-9",
               "applied": true,
               "winner": "HOU",
               "available": true,
@@ -1958,7 +1974,7 @@
             {
               "step": "Conference record",
               "team1": "5-6",
-              "team2": "8-1",
+              "team2": "8-2",
               "applied": true,
               "winner": "NE",
               "available": true,
@@ -1986,16 +2002,24 @@
             {
               "step": "Conference record",
               "team1": "5-6",
-              "team2": "4-6",
+              "team2": "5-6",
               "applied": true,
-              "winner": "HOU",
+              "winner": null,
+              "available": true
+            },
+            {
+              "step": "Common games (min 4)",
+              "team1": "2-2",
+              "team2": "3-1",
+              "applied": true,
+              "winner": "NYJ",
               "available": true,
               "decisive": true
             }
           ],
-          "winner": "HOU",
+          "winner": "NYJ",
           "tie": false,
-          "decided_by": "Conference record"
+          "decided_by": "Common games (min 4)"
         },
         {
           "team1": "HOU",
@@ -2094,7 +2118,7 @@
             {
               "step": "Conference record",
               "team1": "2-8",
-              "team2": "2-7",
+              "team2": "3-7",
               "applied": true,
               "winner": "LAC",
               "available": true,
@@ -2122,7 +2146,7 @@
             {
               "step": "Conference record",
               "team1": "2-8",
-              "team2": "4-6",
+              "team2": "5-6",
               "applied": true,
               "winner": "LV",
               "available": true,
@@ -2170,7 +2194,7 @@
             {
               "step": "Conference record",
               "team1": "2-8",
-              "team2": "8-1",
+              "team2": "8-2",
               "applied": true,
               "winner": "NE",
               "available": true,
@@ -2198,7 +2222,7 @@
             {
               "step": "Conference record",
               "team1": "2-8",
-              "team2": "4-6",
+              "team2": "5-6",
               "applied": true,
               "winner": "NYJ",
               "available": true,
@@ -2294,7 +2318,7 @@
             {
               "step": "Conference record",
               "team1": "9-2",
-              "team2": "2-7",
+              "team2": "3-7",
               "applied": true,
               "winner": "JAX",
               "available": true,
@@ -2322,7 +2346,7 @@
             {
               "step": "Conference record",
               "team1": "9-2",
-              "team2": "4-6",
+              "team2": "5-6",
               "applied": true,
               "winner": "JAX",
               "available": true,
@@ -2350,7 +2374,7 @@
             {
               "step": "Conference record",
               "team1": "9-2",
-              "team2": "1-8",
+              "team2": "1-9",
               "applied": true,
               "winner": "JAX",
               "available": true,
@@ -2398,7 +2422,7 @@
             {
               "step": "Conference record",
               "team1": "9-2",
-              "team2": "4-6",
+              "team2": "5-6",
               "applied": true,
               "winner": "JAX",
               "available": true,
@@ -2594,7 +2618,7 @@
             {
               "step": "Conference record",
               "team1": "6-4",
-              "team2": "2-7",
+              "team2": "2-8",
               "applied": true,
               "winner": "KC",
               "available": true,
@@ -2641,16 +2665,8 @@
           "steps": [
             {
               "step": "Head-to-head",
-              "team1": "\u2014",
-              "team2": "\u2014",
-              "applied": false,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Conference record",
-              "team1": "2-7",
-              "team2": "1-8",
+              "team1": "1-0",
+              "team2": "0-1",
               "applied": true,
               "winner": "LAC",
               "available": true,
@@ -2659,7 +2675,7 @@
           ],
           "winner": "LAC",
           "tie": false,
-          "decided_by": "Conference record"
+          "decided_by": "Head-to-head"
         },
         {
           "team1": "LAC",
@@ -2717,7 +2733,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-7",
+              "team1": "3-7",
               "team2": "5-4-1",
               "applied": true,
               "winner": "PIT",
@@ -2745,33 +2761,17 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-7",
-              "team2": "2-7",
+              "team1": "3-7",
+              "team2": "2-8",
               "applied": true,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Common games (min 4)",
-              "team1": "1-2",
-              "team2": "0-3",
-              "applied": false,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Strength of victory",
-              "team1": "9-18-1",
-              "team2": "15-29-1",
-              "applied": true,
-              "winner": "TEN",
+              "winner": "LAC",
               "available": true,
               "decisive": true
             }
           ],
-          "winner": "TEN",
+          "winner": "LAC",
           "tie": false,
-          "decided_by": "Strength of victory"
+          "decided_by": "Conference record"
         },
         {
           "team1": "LV",
@@ -2849,7 +2849,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "4-6",
+              "team1": "5-6",
               "team2": "5-4-1",
               "applied": true,
               "winner": "PIT",
@@ -2869,16 +2869,8 @@
           "steps": [
             {
               "step": "Head-to-head",
-              "team1": "\u2014",
-              "team2": "\u2014",
-              "applied": false,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Conference record",
-              "team1": "4-6",
-              "team2": "2-7",
+              "team1": "1-0",
+              "team2": "0-1",
               "applied": true,
               "winner": "LV",
               "available": true,
@@ -2887,7 +2879,7 @@
           ],
           "winner": "LV",
           "tie": false,
-          "decided_by": "Conference record"
+          "decided_by": "Head-to-head"
         },
         {
           "team1": "MIA",
@@ -2926,23 +2918,7 @@
             {
               "step": "Division record",
               "team1": "1-3",
-              "team2": "1-3",
-              "applied": true,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Common games",
-              "team1": "0-8",
-              "team2": "0-8",
-              "applied": true,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Conference record",
-              "team1": "1-8",
-              "team2": "4-6",
+              "team2": "2-3",
               "applied": true,
               "winner": "NYJ",
               "available": true,
@@ -2951,7 +2927,7 @@
           ],
           "winner": "NYJ",
           "tie": false,
-          "decided_by": "Conference record"
+          "decided_by": "Division record"
         },
         {
           "team1": "MIA",
@@ -2969,7 +2945,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "1-8",
+              "team1": "1-9",
               "team2": "5-4-1",
               "applied": true,
               "winner": "PIT",
@@ -2997,8 +2973,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "1-8",
-              "team2": "2-7",
+              "team1": "1-9",
+              "team2": "2-8",
               "applied": true,
               "winner": "TEN",
               "available": true,
@@ -3017,8 +2993,16 @@
           "steps": [
             {
               "step": "Head-to-head",
-              "team1": "1-0",
-              "team2": "0-1",
+              "team1": "1-1",
+              "team2": "1-1",
+              "applied": true,
+              "winner": null,
+              "available": true
+            },
+            {
+              "step": "Division record",
+              "team1": "4-1",
+              "team2": "2-3",
               "applied": true,
               "winner": "NE",
               "available": true,
@@ -3027,7 +3011,7 @@
           ],
           "winner": "NE",
           "tie": false,
-          "decided_by": "Head-to-head"
+          "decided_by": "Division record"
         },
         {
           "team1": "NE",
@@ -3065,8 +3049,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "8-1",
-              "team2": "2-7",
+              "team1": "8-2",
+              "team2": "2-8",
               "applied": true,
               "winner": "NE",
               "available": true,
@@ -3093,7 +3077,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "4-6",
+              "team1": "5-6",
               "team2": "5-4-1",
               "applied": true,
               "winner": "PIT",
@@ -3142,7 +3126,7 @@
             {
               "step": "Conference record",
               "team1": "5-4-1",
-              "team2": "2-7",
+              "team2": "2-8",
               "applied": true,
               "winner": "PIT",
               "available": true,
@@ -3161,25 +3145,25 @@
           "abbr": "ARI",
           "name": "Arizona Cardinals",
           "division": "West",
-          "record": "4-10",
-          "pf": 261,
-          "pa": 423
+          "record": "4-11",
+          "pf": 277,
+          "pa": 464
         },
         {
           "abbr": "ATL",
           "name": "Atlanta Falcons",
           "division": "South",
-          "record": "4-10",
-          "pf": 262,
-          "pa": 354
+          "record": "4-11",
+          "pf": 271,
+          "pa": 380
         },
         {
           "abbr": "CAR",
           "name": "Carolina Panthers",
           "division": "South",
-          "record": "8-6",
-          "pf": 406,
-          "pa": 374
+          "record": "9-6",
+          "pf": 422,
+          "pa": 380
         },
         {
           "abbr": "CHI",
@@ -3193,9 +3177,9 @@
           "abbr": "DAL",
           "name": "Dallas Cowboys",
           "division": "East",
-          "record": "5-9",
-          "pf": 408,
-          "pa": 417
+          "record": "5-10",
+          "pf": 432,
+          "pa": 447
         },
         {
           "abbr": "DET",
@@ -3233,9 +3217,9 @@
           "abbr": "NO",
           "name": "New Orleans Saints",
           "division": "South",
-          "record": "4-10",
-          "pf": 311,
-          "pa": 381
+          "record": "5-10",
+          "pf": 352,
+          "pa": 397
         },
         {
           "abbr": "NYG",
@@ -3265,17 +3249,17 @@
           "abbr": "SF",
           "name": "San Francisco 49ers",
           "division": "West",
-          "record": "13-1",
-          "pf": 427,
-          "pa": 279
+          "record": "13-2",
+          "pf": 436,
+          "pa": 299
         },
         {
           "abbr": "TB",
           "name": "Tampa Bay Buccaneers",
           "division": "South",
-          "record": "5-9",
-          "pf": 316,
-          "pa": 323
+          "record": "6-9",
+          "pf": 342,
+          "pa": 332
         },
         {
           "abbr": "WAS",
@@ -3288,8 +3272,8 @@
       ],
       "summary": {
         "ARI": {
-          "wins": 3,
-          "losses": 12,
+          "wins": 2,
+          "losses": 13,
           "ties": 0
         },
         "ATL": {
@@ -3333,13 +3317,13 @@
           "ties": 0
         },
         "NO": {
-          "wins": 4,
-          "losses": 11,
+          "wins": 5,
+          "losses": 10,
           "ties": 0
         },
         "NYG": {
-          "wins": 4,
-          "losses": 11,
+          "wins": 3,
+          "losses": 12,
           "ties": 0
         },
         "PHI": {
@@ -3358,8 +3342,8 @@
           "ties": 0
         },
         "TB": {
-          "wins": 4,
-          "losses": 11,
+          "wins": 5,
+          "losses": 10,
           "ties": 0
         },
         "WAS": {
@@ -3385,8 +3369,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-7",
-              "team2": "4-5",
+              "team1": "3-8",
+              "team2": "4-6",
               "applied": true,
               "winner": "ATL",
               "available": true,
@@ -3413,7 +3397,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-7",
+              "team1": "3-8",
               "team2": "6-4",
               "applied": true,
               "winner": "CAR",
@@ -3441,7 +3425,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-7",
+              "team1": "3-8",
               "team2": "8-2",
               "applied": true,
               "winner": "CHI",
@@ -3509,7 +3493,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-7",
+              "team1": "3-8",
               "team2": "5-6",
               "applied": true,
               "winner": "GB",
@@ -3573,7 +3557,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-7",
+              "team1": "3-8",
               "team2": "7-4",
               "applied": true,
               "winner": "MIN",
@@ -3593,25 +3577,17 @@
           "steps": [
             {
               "step": "Head-to-head",
-              "team1": "\u2014",
-              "team2": "\u2014",
-              "applied": false,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Conference record",
-              "team1": "3-7",
-              "team2": "2-7",
+              "team1": "0-1",
+              "team2": "1-0",
               "applied": true,
-              "winner": "ARI",
+              "winner": "NO",
               "available": true,
               "decisive": true
             }
           ],
-          "winner": "ARI",
+          "winner": "NO",
           "tie": false,
-          "decided_by": "Conference record"
+          "decided_by": "Head-to-head"
         },
         {
           "team1": "ARI",
@@ -3709,8 +3685,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-7",
-              "team2": "3-6",
+              "team1": "3-8",
+              "team2": "4-6",
               "applied": true,
               "winner": "TB",
               "available": true,
@@ -3797,7 +3773,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "4-5",
+              "team1": "4-6",
               "team2": "2-8",
               "applied": true,
               "winner": "ATL",
@@ -3865,7 +3841,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "4-5",
+              "team1": "4-6",
               "team2": "6-4",
               "applied": true,
               "winner": "LAR",
@@ -3933,7 +3909,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "4-5",
+              "team1": "4-6",
               "team2": "3-5-1",
               "applied": true,
               "winner": "ATL",
@@ -3961,7 +3937,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "4-5",
+              "team1": "4-6",
               "team2": "2-8",
               "applied": true,
               "winner": "ATL",
@@ -3989,7 +3965,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "4-5",
+              "team1": "4-6",
               "team2": "6-4",
               "applied": true,
               "winner": "SEA",
@@ -4029,8 +4005,8 @@
           "steps": [
             {
               "step": "Head-to-head",
-              "team1": "0-1",
-              "team2": "1-0",
+              "team1": "0-2",
+              "team2": "2-0",
               "applied": true,
               "winner": "TB",
               "available": true,
@@ -4181,8 +4157,8 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "46-67-1",
-              "team2": "43-70-2",
+              "team1": "58-74-2",
+              "team2": "45-72-2",
               "applied": true,
               "winner": "CAR",
               "available": true,
@@ -4313,8 +4289,8 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "46-67-1",
-              "team2": "57-84-1",
+              "team1": "58-74-2",
+              "team2": "60-88-1",
               "applied": true,
               "winner": "CAR",
               "available": true,
@@ -4370,7 +4346,7 @@
             {
               "step": "Division record",
               "team1": "4-1",
-              "team2": "2-2",
+              "team2": "3-2",
               "applied": true,
               "winner": "CAR",
               "available": true,
@@ -4810,7 +4786,7 @@
             {
               "step": "Conference record",
               "team1": "2-8",
-              "team2": "2-7",
+              "team2": "3-7",
               "applied": true,
               "winner": "NO",
               "available": true,
@@ -5462,7 +5438,7 @@
             {
               "step": "Conference record",
               "team1": "6-4",
-              "team2": "2-7",
+              "team2": "3-7",
               "applied": true,
               "winner": "LAR",
               "available": true,
@@ -5570,7 +5546,7 @@
             {
               "step": "Conference record",
               "team1": "6-4",
-              "team2": "3-6",
+              "team2": "4-6",
               "applied": true,
               "winner": "LAR",
               "available": true,
@@ -5801,7 +5777,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-7",
+              "team1": "3-7",
               "team2": "2-8",
               "applied": true,
               "winner": "NO",
@@ -5829,7 +5805,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-7",
+              "team1": "3-7",
               "team2": "6-4",
               "applied": true,
               "winner": "SEA",
@@ -5857,7 +5833,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-7",
+              "team1": "3-7",
               "team2": "9-1",
               "applied": true,
               "winner": "SF",
@@ -5905,7 +5881,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "2-7",
+              "team1": "3-7",
               "team2": "5-5-1",
               "applied": true,
               "winner": "WAS",
@@ -5994,14 +5970,14 @@
             {
               "step": "Conference record",
               "team1": "3-5-1",
-              "team2": "3-6",
+              "team2": "4-6",
               "applied": true,
-              "winner": "NYG",
+              "winner": "TB",
               "available": true,
               "decisive": true
             }
           ],
-          "winner": "NYG",
+          "winner": "TB",
           "tie": false,
           "decided_by": "Conference record"
         },
@@ -6090,7 +6066,7 @@
             {
               "step": "Conference record",
               "team1": "2-8",
-              "team2": "3-6",
+              "team2": "4-6",
               "applied": true,
               "winner": "TB",
               "available": true,
@@ -6166,7 +6142,7 @@
             {
               "step": "Conference record",
               "team1": "6-4",
-              "team2": "3-6",
+              "team2": "4-6",
               "applied": true,
               "winner": "SEA",
               "available": true,
@@ -6214,7 +6190,7 @@
             {
               "step": "Conference record",
               "team1": "9-1",
-              "team2": "3-6",
+              "team2": "4-6",
               "applied": true,
               "winner": "SF",
               "available": true,
@@ -6261,7 +6237,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6",
+              "team1": "4-6",
               "team2": "5-5-1",
               "applied": true,
               "winner": "WAS",
