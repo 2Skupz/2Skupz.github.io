@@ -88,18 +88,25 @@ function displayMatchup(a, b, { m, flipped }) {
 
     // Step rows, in the order they were evaluated. Values are stored with
     // team1 on the left; swap when the user's Team 1 is the stored team2.
-    const rows = m.steps.map(step => {
+    // Every criterion is shown. The deciding one is highlighted; criteria
+    // after it are dimmed, since they did not decide this matchup.
+    const decisiveIdx = m.steps.findIndex(s => s.decisive);
+    const rows = m.steps.map((step, i) => {
         const leftVal = flipped ? step.team2 : step.team1;
         const rightVal = flipped ? step.team1 : step.team2;
         const leftWins = step.winner === left;
         const rightWins = step.winner === right;
-        const cls = step.applied ? '' : ' step-na';
+        let cls = step.applied ? '' : ' step-na';
+        if (i === decisiveIdx) cls += ' decisive';
+        else if (decisiveIdx !== -1 && i > decisiveIdx) cls += ' after-decider';
         const note = !step.applied && step.team1 !== 'not tracked' ? ' <span class="step-note">not applied (no games, or below minimum)</span>' : '';
         const naNote = step.team1 === 'not tracked' ? '<span class="step-note">not in data</span>' : '';
+        const badge = i === decisiveIdx ? '<span class="decider-badge">Decides it</span>' : '';
+        const afterNote = decisiveIdx !== -1 && i > decisiveIdx ? ' <span class="step-note">after the decider</span>' : '';
         return `
             <div class="tiebreaker-row${cls}">
                 <div class="record ${leftWins ? 'winner' : ''}">${leftVal === 'not tracked' ? '—' : leftVal}${naNote}</div>
-                <div class="label">${step.step}${note}</div>
+                <div class="label">${badge}${step.step}${note}${afterNote}</div>
                 <div class="record ${rightWins ? 'winner' : ''}">${rightVal === 'not tracked' ? '—' : rightVal}</div>
             </div>`;
     }).join('');
@@ -120,6 +127,16 @@ function renderAll() {
     renderTiebreakerMatrix();
     document.getElementById('footnote').textContent = `Generated ${DATA.generated}`;
 }
+
+// Clicking a grid cell (row team vs column team) opens that matchup above.
+document.addEventListener('click', e => {
+    const cell = e.target.closest('.matrix-winner-cell');
+    if (!cell || !cell.dataset.a) return;
+    document.getElementById('team1').value = cell.dataset.a;
+    document.getElementById('team2').value = cell.dataset.b;
+    showMatchup();
+    document.getElementById('results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
 
 function renderTiebreakerMatrix() {
     const matrix = document.getElementById('tiebreakerMatrix');
@@ -156,7 +173,7 @@ function renderTiebreakerMatrix() {
                 (winner ? `${winner} wins, decided by ${m.decided_by}` : `tie (${m.decided_by})`);
             const label = winner ? winner : 'Tie';
             const cls = winner === row.abbr ? 'row-wins' : (winner ? 'col-wins' : 'tie');
-            html += `<div class="matrix-cell matrix-winner-cell ${cls}" title="${tip}">${label}</div>`;
+            html += `<div class="matrix-cell matrix-winner-cell ${cls}" title="${tip}" data-a="${row.abbr}" data-b="${col.abbr}">${label}</div>`;
         });
     });
 

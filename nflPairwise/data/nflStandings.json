@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-28 06:28",
-  "games_counted": 239,
+  "generated": "2026-12-29 06:28",
+  "games_counted": 240,
   "AFC": {
     "has_ties": true,
     "divisions": {
@@ -815,27 +815,29 @@
           "diff": "+89",
           "rank": 1,
           "in_wc": false,
+          "tie_number": 1,
           "gb": "-"
         },
         {
           "abbr": "DET",
           "name": "Detroit Lions",
           "division": "North",
-          "tb_w": 11,
+          "tb_w": 12,
           "tb_t": 0,
           "tb_l": 3,
-          "tb_pct": ".786",
-          "w": 11,
+          "tb_pct": ".800",
+          "w": 12,
           "l": 3,
           "t": 0,
-          "pct": ".786",
+          "pct": ".800",
           "div": "3-1",
-          "conf": "7-2",
-          "streak": "W3",
-          "diff": "+82",
+          "conf": "8-2",
+          "streak": "W4",
+          "diff": "+89",
           "rank": 2,
           "in_wc": true,
-          "gb": "0.5"
+          "tie_number": 1,
+          "gb": "-"
         },
         {
           "abbr": "MIN",
@@ -885,16 +887,16 @@
           "division": "East",
           "tb_w": 8,
           "tb_t": 1,
-          "tb_l": 5,
-          "tb_pct": ".607",
+          "tb_l": 6,
+          "tb_pct": ".567",
           "w": 8,
-          "l": 5,
+          "l": 6,
           "t": 1,
-          "pct": ".607",
+          "pct": ".567",
           "div": "2-1-1",
-          "conf": "3-5-1",
-          "streak": "W1",
-          "diff": "-14",
+          "conf": "3-6-1",
+          "streak": "L1",
+          "diff": "-21",
           "rank": 1,
           "in_wc": false,
           "gb": "-"
@@ -917,7 +919,7 @@
           "diff": "-13",
           "rank": 2,
           "in_wc": false,
-          "gb": "1.5"
+          "gb": "1"
         },
         {
           "abbr": "DAL",
@@ -937,7 +939,7 @@
           "diff": "-15",
           "rank": 3,
           "in_wc": false,
-          "gb": "4"
+          "gb": "3.5"
         },
         {
           "abbr": "PHI",
@@ -957,7 +959,7 @@
           "diff": "-109",
           "rank": 4,
           "in_wc": false,
-          "gb": "5"
+          "gb": "4.5"
         }
       ],
       "South": [
@@ -1081,24 +1083,6 @@
         "rank": 2
       },
       {
-        "abbr": "NYG",
-        "name": "New York Giants",
-        "division": "East",
-        "tb_w": 8,
-        "tb_t": 1,
-        "tb_l": 5,
-        "tb_pct": ".607",
-        "w": 8,
-        "l": 5,
-        "t": 1,
-        "pct": ".607",
-        "div": "2-1-1",
-        "conf": "3-5-1",
-        "streak": "W1",
-        "diff": "-14",
-        "rank": 3
-      },
-      {
         "abbr": "CAR",
         "name": "Carolina Panthers",
         "division": "South",
@@ -1114,6 +1098,24 @@
         "conf": "6-4",
         "streak": "W3",
         "diff": "+42",
+        "rank": 3
+      },
+      {
+        "abbr": "NYG",
+        "name": "New York Giants",
+        "division": "East",
+        "tb_w": 8,
+        "tb_t": 1,
+        "tb_l": 6,
+        "tb_pct": ".567",
+        "w": 8,
+        "l": 6,
+        "t": 1,
+        "pct": ".567",
+        "div": "2-1-1",
+        "conf": "3-6-1",
+        "streak": "L1",
+        "diff": "-21",
         "rank": 4
       }
     ],
@@ -1122,18 +1124,18 @@
         "abbr": "DET",
         "name": "Detroit Lions",
         "division": "North",
-        "tb_w": 11,
+        "tb_w": 12,
         "tb_t": 0,
         "tb_l": 3,
-        "tb_pct": ".786",
-        "w": 11,
+        "tb_pct": ".800",
+        "w": 12,
         "l": 3,
         "t": 0,
-        "pct": ".786",
+        "pct": ".800",
         "div": "3-1",
-        "conf": "7-2",
-        "streak": "W3",
-        "diff": "+82",
+        "conf": "8-2",
+        "streak": "W4",
+        "diff": "+89",
         "wc_rank": 1,
         "in_wc": true,
         "wcgb": "-"
@@ -1156,8 +1158,8 @@
         "diff": "+43",
         "wc_rank": 2,
         "in_wc": true,
-        "tie_number": 1,
-        "wcgb": "1.5"
+        "tie_number": 2,
+        "wcgb": "2"
       },
       {
         "abbr": "SEA",
@@ -1177,8 +1179,8 @@
         "diff": "+114",
         "wc_rank": 3,
         "in_wc": true,
-        "tie_number": 1,
-        "wcgb": "1.5"
+        "tie_number": 2,
+        "wcgb": "2"
       },
       {
         "abbr": "LAR",
@@ -1198,8 +1200,8 @@
         "diff": "+52",
         "wc_rank": 4,
         "in_wc": false,
-        "tie_number": 2,
-        "wcgb": "3.5"
+        "tie_number": 3,
+        "wcgb": "4"
       },
       {
         "abbr": "GB",
@@ -1219,8 +1221,8 @@
         "diff": "+21",
         "wc_rank": 5,
         "in_wc": false,
-        "tie_number": 2,
-        "wcgb": "3.5"
+        "tie_number": 3,
+        "wcgb": "4"
       },
       {
         "abbr": "WAS",
@@ -1240,7 +1242,7 @@
         "diff": "-13",
         "wc_rank": 6,
         "in_wc": false,
-        "wcgb": "4"
+        "wcgb": "4.5"
       },
       {
         "abbr": "TB",
@@ -1260,7 +1262,7 @@
         "diff": "+10",
         "wc_rank": 7,
         "in_wc": false,
-        "wcgb": "5.5"
+        "wcgb": "6"
       },
       {
         "abbr": "NO",
@@ -1280,8 +1282,8 @@
         "diff": "-45",
         "wc_rank": 8,
         "in_wc": false,
-        "tie_number": 3,
-        "wcgb": "6.5"
+        "tie_number": 4,
+        "wcgb": "7"
       },
       {
         "abbr": "DAL",
@@ -1301,8 +1303,8 @@
         "diff": "-15",
         "wc_rank": 9,
         "in_wc": false,
-        "tie_number": 3,
-        "wcgb": "6.5"
+        "tie_number": 4,
+        "wcgb": "7"
       },
       {
         "abbr": "ATL",
@@ -1322,8 +1324,8 @@
         "diff": "-109",
         "wc_rank": 10,
         "in_wc": false,
-        "tie_number": 4,
-        "wcgb": "7.5"
+        "tie_number": 5,
+        "wcgb": "8"
       },
       {
         "abbr": "ARI",
@@ -1343,8 +1345,8 @@
         "diff": "-187",
         "wc_rank": 11,
         "in_wc": false,
-        "tie_number": 4,
-        "wcgb": "7.5"
+        "tie_number": 5,
+        "wcgb": "8"
       },
       {
         "abbr": "PHI",
@@ -1364,11 +1366,23 @@
         "diff": "-109",
         "wc_rank": 12,
         "in_wc": false,
-        "tie_number": 4,
-        "wcgb": "7.5"
+        "tie_number": 5,
+        "wcgb": "8"
       }
     ],
     "ties": [
+      {
+        "teams": [
+          "CHI",
+          "DET"
+        ],
+        "record": "12-3",
+        "steps": [
+          "CHI over DET on head-to-head (1-0)"
+        ],
+        "number": 1,
+        "label": "NFC North"
+      },
       {
         "teams": [
           "MIN",
@@ -1378,7 +1392,7 @@
         "steps": [
           "MIN over SEA on conference record (7-4 vs. 6-4)"
         ],
-        "number": 1,
+        "number": 2,
         "label": "NFC Wild Card"
       },
       {
@@ -1390,7 +1404,7 @@
         "steps": [
           "LAR over GB on head-to-head (1-0)"
         ],
-        "number": 2,
+        "number": 3,
         "label": "NFC Wild Card"
       },
       {
@@ -1402,7 +1416,7 @@
         "steps": [
           "NO over DAL on conference record (3-7 vs. 2-8)"
         ],
-        "number": 3,
+        "number": 4,
         "label": "NFC Wild Card"
       },
       {
@@ -1415,7 +1429,7 @@
         "steps": [
           "Record against each other: ARI 1-1, PHI 0-2, ATL 2-0"
         ],
-        "number": 4,
+        "number": 5,
         "label": "NFC Wild Card"
       }
     ]

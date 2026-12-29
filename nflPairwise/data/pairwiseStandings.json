@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-28 06:28",
-  "games_counted": 239,
+  "generated": "2026-12-29 06:28",
+  "games_counted": 240,
   "AFC": {
     "has_ties": false,
     "divisions": {
@@ -1068,7 +1068,7 @@
             "name": "Detroit Lions",
             "seed": 5
           },
-          "note": "DET over WAS on conference record (7-2 vs. 5-5-1)"
+          "note": "DET over WAS on conference record (8-2 vs. 5-5-1)"
         }
       ],
       "divisional": [

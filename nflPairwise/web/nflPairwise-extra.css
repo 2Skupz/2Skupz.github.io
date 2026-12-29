@@ -38,6 +38,32 @@
     opacity: 0.55;
 }
 
+/* The criterion that decides the matchup */
+.tiebreaker-row.decisive {
+    background: #f0fdf4;
+    border: 1px solid #86efac;
+    border-radius: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.decider-badge {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 6px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #166534;
+    color: white;
+    font-size: 0.62rem;
+    letter-spacing: 0.06em;
+}
+
+/* Criteria after the decider: shown for look-ahead, not used */
+.tiebreaker-row.after-decider {
+    opacity: 0.6;
+}
+
 .step-note {
     display: block;
     font-size: 0.65rem;
