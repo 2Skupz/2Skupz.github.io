@@ -1,0 +1,17 @@
+{
+  "updated": "2026-12-31",
+  "champion": {
+    "name": "BYU",
+    "image": "https://2skupz.github.io/theChamp.jpeg",
+    "reign_number": 5,
+    "won_belt": "Nov 14, 2026",
+    "won_score": "28-7",
+    "won_over": "Baylor",
+    "current_reign_games": 4,
+    "national_titles": 1,
+    "national_title_years": "1996",
+    "bouts_record": "15-7",
+    "as_holder": "10-4",
+    "as_challenger": "5-3"
+  }
+}
