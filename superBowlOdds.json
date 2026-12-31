@@ -1,0 +1,106 @@
+{
+  "title": "Super Bowl Odds",
+  "subtitle": "Top 14 by Super Bowl odds",
+  "footer": "2026 NFL",
+  "updated": "Dec 31",
+  "teams": [
+    {
+      "rank": 1,
+      "team": "Buffalo",
+      "record": "13-2",
+      "ppi": "+8.71",
+      "champs": "22.4%"
+    },
+    {
+      "rank": 2,
+      "team": "San Francisco",
+      "record": "13-2",
+      "ppi": "+8.59",
+      "champs": "20.8%"
+    },
+    {
+      "rank": 3,
+      "team": "Jacksonville",
+      "record": "11-4",
+      "ppi": "+8.27",
+      "champs": "12.0%"
+    },
+    {
+      "rank": 4,
+      "team": "Chicago",
+      "record": "12-3",
+      "ppi": "+7.25",
+      "champs": "9.9%"
+    },
+    {
+      "rank": 5,
+      "team": "Detroit",
+      "record": "12-3",
+      "ppi": "+5.51",
+      "champs": "6.0%"
+    },
+    {
+      "rank": 6,
+      "team": "Kansas City",
+      "record": "10-5",
+      "ppi": "+7.03",
+      "champs": "5.0%"
+    },
+    {
+      "rank": 7,
+      "team": "Denver",
+      "record": "11-4",
+      "ppi": "+3.44",
+      "champs": "4.8%"
+    },
+    {
+      "rank": 8,
+      "team": "Seattle",
+      "record": "10-5",
+      "ppi": "+6.96",
+      "champs": "4.3%"
+    },
+    {
+      "rank": 9,
+      "team": "Cincinnati",
+      "record": "10-5",
+      "ppi": "+3.91",
+      "champs": "4.2%"
+    },
+    {
+      "rank": 10,
+      "team": "Carolina",
+      "record": "9-6",
+      "ppi": "+3.10",
+      "champs": "3.9%"
+    },
+    {
+      "rank": 11,
+      "team": "Minnesota",
+      "record": "10-5",
+      "ppi": "+4.22",
+      "champs": "3.2%"
+    },
+    {
+      "rank": 12,
+      "team": "NY Giants",
+      "record": "8-6-1",
+      "ppi": "-2.29",
+      "champs": "1.4%"
+    },
+    {
+      "rank": 13,
+      "team": "New England",
+      "record": "8-7",
+      "ppi": "+0.88",
+      "champs": "0.9%"
+    },
+    {
+      "rank": 14,
+      "team": "Pittsburgh",
+      "record": "8-6-1",
+      "ppi": "+0.27",
+      "champs": "0.7%"
+    }
+  ]
+}
