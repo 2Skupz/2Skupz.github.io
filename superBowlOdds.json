@@ -9,6 +9,9 @@
       "team": "Buffalo",
       "record": "13-2",
       "ppi": "+8.71",
+      "seed1": "96.9%",
+      "div": "100.0%",
+      "playoffs": "100.0%",
       "champs": "22.4%"
     },
     {
@@ -16,6 +19,9 @@
       "team": "San Francisco",
       "record": "13-2",
       "ppi": "+8.59",
+      "seed1": "81.7%",
+      "div": "100.0%",
+      "playoffs": "100.0%",
       "champs": "20.8%"
     },
     {
@@ -23,6 +29,9 @@
       "team": "Jacksonville",
       "record": "11-4",
       "ppi": "+8.27",
+      "seed1": "3.1%",
+      "div": "100.0%",
+      "playoffs": "100.0%",
       "champs": "12.0%"
     },
     {
@@ -30,6 +39,9 @@
       "team": "Chicago",
       "record": "12-3",
       "ppi": "+7.25",
+      "seed1": "11.4%",
+      "div": "63.0%",
+      "playoffs": "100.0%",
       "champs": "9.9%"
     },
     {
@@ -37,6 +49,9 @@
       "team": "Detroit",
       "record": "12-3",
       "ppi": "+5.51",
+      "seed1": "6.9%",
+      "div": "37.0%",
+      "playoffs": "100.0%",
       "champs": "6.0%"
     },
     {
@@ -44,6 +59,9 @@
       "team": "Kansas City",
       "record": "10-5",
       "ppi": "+7.03",
+      "seed1": "0%",
+      "div": "12.0%",
+      "playoffs": "99.9%",
       "champs": "5.0%"
     },
     {
@@ -51,6 +69,9 @@
       "team": "Denver",
       "record": "11-4",
       "ppi": "+3.44",
+      "seed1": "0%",
+      "div": "88.0%",
+      "playoffs": "100.0%",
       "champs": "4.8%"
     },
     {
@@ -58,6 +79,9 @@
       "team": "Seattle",
       "record": "10-5",
       "ppi": "+6.96",
+      "seed1": "0%",
+      "div": "0%",
+      "playoffs": "91.5%",
       "champs": "4.3%"
     },
     {
@@ -65,6 +89,9 @@
       "team": "Cincinnati",
       "record": "10-5",
       "ppi": "+3.91",
+      "seed1": "0%",
+      "div": "94.1%",
+      "playoffs": "99.5%",
       "champs": "4.2%"
     },
     {
@@ -72,6 +99,9 @@
       "team": "Carolina",
       "record": "9-6",
       "ppi": "+3.10",
+      "seed1": "0%",
+      "div": "100.0%",
+      "playoffs": "100.0%",
       "champs": "3.9%"
     },
     {
@@ -79,6 +109,9 @@
       "team": "Minnesota",
       "record": "10-5",
       "ppi": "+4.22",
+      "seed1": "0%",
+      "div": "0%",
+      "playoffs": "97.0%",
       "champs": "3.2%"
     },
     {
@@ -86,6 +119,9 @@
       "team": "NY Giants",
       "record": "8-6-1",
       "ppi": "-2.29",
+      "seed1": "0%",
+      "div": "91.1%",
+      "playoffs": "91.1%",
       "champs": "1.4%"
     },
     {
@@ -93,6 +129,9 @@
       "team": "New England",
       "record": "8-7",
       "ppi": "+0.88",
+      "seed1": "0%",
+      "div": "0%",
+      "playoffs": "82.9%",
       "champs": "0.9%"
     },
     {
@@ -100,6 +139,9 @@
       "team": "Pittsburgh",
       "record": "8-6-1",
       "ppi": "+0.27",
+      "seed1": "0%",
+      "div": "2.0%",
+      "playoffs": "79.4%",
       "champs": "0.7%"
     }
   ]
