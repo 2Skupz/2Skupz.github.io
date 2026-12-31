@@ -1,41 +1,45 @@
-<div class="view view--full" style="width:800px;height:480px;overflow:hidden;box-sizing:border-box;padding:24px 28px;font-family:inherit;display:flex;gap:28px;">
+<div class="view view--full" style="position:relative;width:800px;height:480px;overflow:hidden;box-sizing:border-box;font-family:inherit;">
 
-  <div style="width:340px;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;">
-    <img src="{{ champion.image }}" alt="Ali standing over Liston" style="width:340px;height:auto;display:block;border:3px solid #000;" />
-    <span style="font-size:13px;margin-top:6px;text-align:center;">{{ champion.won_belt }} · Won over {{ champion.won_over }} {{ champion.won_score }}</span>
+  <div style="position:absolute;left:28px;top:28px;width:300px;">
+    <img src="{{ champion.image }}" alt="Ali standing over Liston" style="display:block;width:300px;height:auto;border:3px solid #000;" />
+    <div style="font-size:13px;margin-top:8px;text-align:center;">{{ champion.won_belt }} · Won over {{ champion.won_over }} {{ champion.won_score }}</div>
+
+    <div style="margin-top:12px;border-top:2px solid #000;padding-top:4px;">
+      <div style="font-size:11px;text-transform:uppercase;">Current reign</div>
+      {% for g in champion.current_reign limit:10 %}
+        <div style="font-size:13px;line-height:17px;white-space:nowrap;overflow:hidden;">{{ g.date }} {{ g.result }} vs {{ g.opponent }} {{ g.score }}</div>
+      {% endfor %}
+    </div>
   </div>
 
-  <div style="flex:1;min-width:0;display:flex;flex-direction:column;">
-    <div style="font-size:16px;letter-spacing:2px;text-transform:uppercase;border-bottom:3px solid #000;padding-bottom:4px;">Heavyweight Champion of College Football</div>
+  <div style="position:absolute;left:356px;top:28px;width:416px;">
+    <div style="font-size:14px;letter-spacing:1px;text-transform:uppercase;border-bottom:3px solid #000;padding-bottom:4px;">Heavyweight Champion of College Football</div>
 
-    <div style="font-size:96px;line-height:100px;font-weight:bold;margin-top:6px;">{{ champion.name }}</div>
-    <div style="font-size:26px;margin-top:2px;">Reign #{{ champion.reign_number }}</div>
+    <div style="font-size:88px;line-height:92px;font-weight:bold;margin-top:4px;">{{ champion.name }}</div>
+    <div style="font-size:24px;line-height:28px;">Reign #{{ champion.reign_number }}</div>
 
-    <div style="display:flex;gap:14px;margin-top:22px;">
-      <div style="flex:1;border:2px solid #000;padding:8px 10px;">
-        <div style="font-size:12px;text-transform:uppercase;">Current reign</div>
-        <div style="font-size:34px;font-weight:bold;">{{ champion.current_reign_games }} games</div>
-      </div>
-      <div style="flex:1;border:2px solid #000;padding:8px 10px;">
-        <div style="font-size:12px;text-transform:uppercase;">National titles</div>
-        <div style="font-size:34px;font-weight:bold;">{{ champion.national_titles }} <span style="font-size:16px;font-weight:normal;">({{ champion.national_title_years }})</span></div>
-      </div>
-    </div>
-
-    <div style="display:flex;gap:14px;margin-top:14px;">
-      <div style="flex:1;border:2px solid #000;padding:8px 10px;">
-        <div style="font-size:12px;text-transform:uppercase;">Bouts</div>
-        <div style="font-size:34px;font-weight:bold;">{{ champion.bouts_record }}</div>
-      </div>
-      <div style="flex:1;border:2px solid #000;padding:8px 10px;">
-        <div style="font-size:12px;text-transform:uppercase;">As belt holder</div>
-        <div style="font-size:34px;font-weight:bold;">{{ champion.as_holder }}</div>
-      </div>
-      <div style="flex:1;border:2px solid #000;padding:8px 10px;">
-        <div style="font-size:12px;text-transform:uppercase;">As challenger</div>
-        <div style="font-size:34px;font-weight:bold;">{{ champion.as_challenger }}</div>
-      </div>
-    </div>
+    <table style="width:100%;border-collapse:separate;border-spacing:10px 10px;margin:14px -10px 0 -10px;">
+      <tr>
+        <td style="width:50%;border:2px solid #000;padding:6px 8px;vertical-align:top;">
+          <div style="font-size:11px;text-transform:uppercase;">Current reign</div>
+          <div style="font-size:28px;line-height:32px;font-weight:bold;">{{ champion.current_reign_games }} games</div>
+        </td>
+        <td style="width:50%;border:2px solid #000;padding:6px 8px;vertical-align:top;">
+          <div style="font-size:11px;text-transform:uppercase;">National titles</div>
+          <div style="font-size:28px;line-height:32px;font-weight:bold;">{{ champion.national_titles }} <span style="font-size:14px;font-weight:normal;">({{ champion.national_title_years }})</span></div>
+        </td>
+      </tr>
+      <tr>
+        <td style="border:2px solid #000;padding:6px 8px;vertical-align:top;">
+          <div style="font-size:11px;text-transform:uppercase;">Bouts</div>
+          <div style="font-size:28px;line-height:32px;font-weight:bold;">{{ champion.bouts_record }}</div>
+        </td>
+        <td style="border:2px solid #000;padding:6px 8px;vertical-align:top;">
+          <div style="font-size:11px;text-transform:uppercase;">Holder / Challenger</div>
+          <div style="font-size:28px;line-height:32px;font-weight:bold;">{{ champion.as_holder }} / {{ champion.as_challenger }}</div>
+        </td>
+      </tr>
+    </table>
   </div>
 
 </div>

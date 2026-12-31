@@ -8,6 +8,12 @@
     "won_score": "28-7",
     "won_over": "Baylor",
     "current_reign_games": 4,
+    "current_reign": [
+      {"date": "Nov 14", "opponent": "Baylor", "result": "W", "score": "28-7"},
+      {"date": "Nov 21", "opponent": "Kansas", "result": "W", "score": "31-29"},
+      {"date": "Nov 28", "opponent": "Cincinnati", "result": "W", "score": "42-10"},
+      {"date": "Dec 18", "opponent": "Indiana", "result": "W", "score": "31-21"}
+    ],
     "national_titles": 1,
     "national_title_years": "1996",
     "bouts_record": "15-7",
