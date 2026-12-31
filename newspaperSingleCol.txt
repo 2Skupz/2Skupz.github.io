@@ -85,45 +85,41 @@ M'gladbach             14   1   3  10   6 -17
 Premier League
 --------------
 Squad                  MP   W   D   L  Pt  GD
-Arsenal                17  11   5   1  38  14
+Arsenal                18  12   5   1  41  15
 Manchester City        18  10   5   3  35  12
 Brighton & Hove Albion 18  10   4   4  34  25
+Liverpool              18   9   6   3  33  10
 Leeds United           18   8   6   4  30  13
-Liverpool              17   8   6   3  30   7
-Aston Villa            17   7   7   3  28   8
-Brentford              17   6   8   3  26  12
-Chelsea                17   8   2   7  26   3
-Newcastle United       17   7   4   6  25   3
+Brentford              18   7   8   3  29  14
+Chelsea                18   9   2   7  29   7
+Aston Villa            18   7   7   4  28   5
+Newcastle United       18   7   5   6  26   3
+AFC Bournemouth        18   7   5   6  26   1
 Hull City              18   6   7   5  25   1
 Tottenham Hotspur      18   6   6   6  24   1
-AFC Bournemouth        17   6   5   6  23  -1
+Nottingham Forest      18   4   7   7  19  -6
 Everton                18   4   7   7  19  -7
-Nottingham Forest      17   4   6   7  18  -6
-Sunderland             17   4   5   8  17  -9
-Coventry City          17   5   1  11  16 -19
-Manchester United      17   3   5   9  14 -12
-Fulham                 17   2   7   8  13 -12
-Crystal Palace         17   3   4  10  13 -16
-Ipswich Town           17   3   4  10  13 -17
+Manchester United      18   4   5   9  17 -10
+Sunderland             18   4   5   9  17 -11
+Coventry City          18   5   1  12  16 -21
+Fulham                 18   2   7   9  13 -13
+Crystal Palace         18   3   4  11  13 -18
+Ipswich Town           18   3   4  11  13 -21
 
 Premier League Fixtures
 -----------------------
-Sunday, December 27
-  Coventry City          1–3   Chelsea
-  Manchester United      2–0   Nottingham Forest
-  Crystal Palace         1–1   Arsenal
 Tuesday, December 29
   Hull City              0–5   Leeds United
   Tottenham Hotspur      1–1   Brighton & Hove Albion
   Everton                0–0   Manchester City
 Wednesday, December 30
-  Coventry City          vs    Brentford
-  Crystal Palace         vs    AFC Bournemouth
-  Fulham                 vs    Arsenal
-  Manchester United      vs    Sunderland
-  Newcastle United       vs    Nottingham Forest
-  Aston Villa            vs    Liverpool
-  Ipswich Town           vs    Chelsea
+  Coventry City          1–3   Brentford
+  Crystal Palace         0–2   AFC Bournemouth
+  Fulham                 1–2   Arsenal
+  Manchester United      2–0   Sunderland
+  Newcastle United       2–2   Nottingham Forest
+  Aston Villa            2–5   Liverpool
+  Ipswich Town           0–4   Chelsea
 Friday, January 01
   Leeds United           vs    Everton
 Saturday, January 02
@@ -134,6 +130,9 @@ Saturday, January 02
   Nottingham Forest      vs    Fulham
   Sunderland             vs    Hull City
   AFC Bournemouth        vs    Aston Villa
+Sunday, January 03
+  Chelsea                vs    Newcastle United
+  Manchester City        vs    Tottenham Hotspur
 
 
 Ligue 1
@@ -166,6 +165,11 @@ Saturday, January 02
   Lorient                vs    AJ Auxerre
   Toulouse               vs    Angers
   Troyes                 vs    Stade Rennais
+Sunday, January 03
+  Le Mans                vs    Lyon
+  Lille                  vs    Strasbourg
+  Paris FC               vs    Le Havre AC
+  Lens                   vs    Paris S-G
 
 
 Serie A
@@ -200,6 +204,12 @@ Saturday, January 02
   Torino                 vs    Venezia
   AS Roma                vs    Frosinone
   Monza                  vs    AC Milan
+Sunday, January 03
+  Internazionale         vs    Sassuolo
+  Como                   vs    Lecce
+  Udinese                vs    Atalanta
+  Parma                  vs    Napoli
+  Bologna                vs    Juventus
 
 
 La Liga
@@ -233,63 +243,70 @@ Saturday, January 02
   Levante                vs    Valencia
   Real Sociedad          vs    Osasuna
   Espanyol               vs    Barcelona
+Sunday, January 03
+  Villarreal             vs    Sevilla
+  Real Madrid            vs    Getafe
+  Málaga                 vs    Elche
+  Racing Santander       vs    Athletic Club
+  Celta Vigo             vs    Deportivo
 
 
 Scottish Premiership
 --------------------
 Squad                  MP   W   D   L  Pt  GD
-Rangers                19  15   3   1  48  25
-Celtic                 19  14   2   3  44  28
-Heart of Midlothian    19  12   2   5  38  23
-Dundee United          19   8   5   6  29  -3
-Falkirk                20   7   6   7  27   4
-Dundee                 20   7   2  11  23 -12
-Motherwell             20   5   6   9  21  -6
-St Johnstone           19   5   6   8  21  -7
-Aberdeen               20   6   3  11  21  -9
-St Mirren              20   6   3  11  21 -17
-Hibernian              19   5   3  11  18  -9
-Kilmarnock             20   5   3  12  18 -17
+Rangers                20  16   3   1  51  28
+Celtic                 20  15   2   3  47  29
+Heart of Midlothian    20  12   3   5  39  23
+Dundee United          20   8   5   7  29  -4
+Falkirk                21   7   6   8  27   3
+Dundee                 21   7   2  12  23 -15
+Motherwell             21   5   7   9  22  -6
+St Johnstone           20   5   7   8  22  -7
+Aberdeen               21   6   4  11  22  -9
+Hibernian              20   6   3  11  21  -8
+Kilmarnock             21   6   3  12  21 -16
+St Mirren              21   6   3  12  21 -18
 
 Scottish Premiership Fixtures
 -----------------------------
-Sunday, December 27
-  Heart of Midlothian    1–0   Hibernian
 Wednesday, December 30
-  Aberdeen               vs    Motherwell
-  Dundee United          vs    Celtic
-  Hibernian              vs    St Mirren
-  Kilmarnock             vs    Falkirk
-  Rangers                vs    Dundee
-  St Johnstone           vs    Heart of Midlothian
+  Aberdeen               1–1   Motherwell
+  Dundee United          1–2   Celtic
+  Hibernian              1–0   St Mirren
+  Kilmarnock             2–1   Falkirk
+  Rangers                3–0   Dundee
+  St Johnstone           0–0   Heart of Midlothian
 Saturday, January 02
   Dundee                 vs    Dundee United
   Falkirk                vs    Hibernian
   Heart of Midlothian    vs    Kilmarnock
   Motherwell             vs    St Johnstone
+Sunday, January 03
+  Rangers                vs    Celtic
+  St Mirren              vs    Aberdeen
 
 
 Liga MX
 -------
 Squad                  MP   W   D   L  Pt  GD
-Guadalajara            17   9   6   2  33  12
-Cruz Azul              17  10   2   5  32  10
-América                17   8   6   3  30  14
-Atlas                  17   8   4   5  28  -3
-Toluca                 17   7   6   4  27  12
-Monterrey              17   8   3   6  27   4
-León                   17   7   5   5  26   3
-Pachuca                17   7   4   6  25  11
-Tijuana                17   6   7   4  25   4
-Santos                 17   8   1   8  25   2
-Pumas UNAM             17   5   6   6  21  -4
-Querétaro              17   6   3   8  21  -6
-Puebla                 17   5   5   7  20  -4
-Atlético San Luis      17   5   5   7  20  -5
-Tigres UANL            17   4   6   7  18  -7
-Necaxa                 17   3   5   9  14 -11
-Atlante                17   3   5   9  14 -11
-FC Juárez              17   3   3  11  12 -21
+Atlante                 0   0   0   0   0   0
+Atlas                   0   0   0   0   0   0
+Atlético San Luis       0   0   0   0   0   0
+América                 0   0   0   0   0   0
+Cruz Azul               0   0   0   0   0   0
+Guadalajara             0   0   0   0   0   0
+FC Juárez               0   0   0   0   0   0
+León                    0   0   0   0   0   0
+Monterrey               0   0   0   0   0   0
+Necaxa                  0   0   0   0   0   0
+Pachuca                 0   0   0   0   0   0
+Puebla                  0   0   0   0   0   0
+Pumas UNAM              0   0   0   0   0   0
+Querétaro               0   0   0   0   0   0
+Santos                  0   0   0   0   0   0
+Tigres UANL             0   0   0   0   0   0
+Tijuana                 0   0   0   0   0   0
+Toluca                  0   0   0   0   0   0
 
 
 Champions League
@@ -374,4 +391,4 @@ ISR Hapoel Be'er            6   0   1   5   1 -12
 ARM Ararat-Armenia          6   0   0   6   0 -13
 
 
-Standings from ESPN.com 12.30.26
+Standings from ESPN.com 12.31.26
