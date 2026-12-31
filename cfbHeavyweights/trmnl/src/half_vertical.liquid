@@ -1,0 +1,16 @@
+<div class="view view--half_vertical" style="width:400px;height:480px;overflow:hidden;box-sizing:border-box;padding:18px 20px;font-family:inherit;display:flex;flex-direction:column;">
+
+  <img src="{{ champion.image }}" alt="Ali standing over Liston" style="width:360px;height:auto;display:block;border:3px solid #000;" />
+
+  <div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-top:12px;border-bottom:2px solid #000;padding-bottom:3px;">Heavyweight Champion</div>
+  <div style="font-size:64px;line-height:68px;font-weight:bold;">{{ champion.name }}</div>
+  <div style="font-size:18px;">Reign #{{ champion.reign_number }} · Won {{ champion.won_belt }}</div>
+
+  <div style="margin-top:10px;font-size:15px;line-height:22px;">
+    <div><b>{{ champion.current_reign_games }}</b> games this reign</div>
+    <div><b>{{ champion.national_titles }}</b> national title ({{ champion.national_title_years }})</div>
+    <div><b>{{ champion.bouts_record }}</b> in bouts</div>
+    <div>Holder {{ champion.as_holder }} · Challenger {{ champion.as_challenger }}</div>
+  </div>
+
+</div>
