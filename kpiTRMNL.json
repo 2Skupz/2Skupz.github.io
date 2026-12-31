@@ -1,0 +1,67 @@
+{
+  "sport": "Women's Ice Hockey D1",
+  "show_draws": true,
+  "as_of": "Dec 31, 2026",
+  "rows": [
+    {
+      "rank": 1,
+      "name": "Wisconsin",
+      "record": "16-0-2",
+      "kpi": 974
+    },
+    {
+      "rank": 2,
+      "name": "Ohio St",
+      "record": "15-0-1",
+      "kpi": 958
+    },
+    {
+      "rank": 3,
+      "name": "Clarkson",
+      "record": "17-0-3",
+      "kpi": 875
+    },
+    {
+      "rank": 4,
+      "name": "Minnesota",
+      "record": "16-0-4",
+      "kpi": 866
+    },
+    {
+      "rank": 5,
+      "name": "Northeastern",
+      "record": "15-2-2",
+      "kpi": 849
+    },
+    {
+      "rank": 6,
+      "name": "UConn",
+      "record": "13-3-2",
+      "kpi": 832
+    },
+    {
+      "rank": 7,
+      "name": "Penn St",
+      "record": "16-0-3",
+      "kpi": 804
+    },
+    {
+      "rank": 8,
+      "name": "Quinnipiac",
+      "record": "12-1-5",
+      "kpi": 790
+    },
+    {
+      "rank": 9,
+      "name": "Princeton",
+      "record": "11-0-5",
+      "kpi": 779
+    },
+    {
+      "rank": 10,
+      "name": "Minn Duluth",
+      "record": "8-0-8",
+      "kpi": 728
+    }
+  ]
+}
