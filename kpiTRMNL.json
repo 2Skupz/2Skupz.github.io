@@ -1,71 +1,71 @@
 {
-  "generated": "Dec 31, 2026",
+  "generated": "Jan 01, 2027",
   "sports": [
     {
       "key": "mcbD1",
       "sport": "Men's Basketball D1",
       "show_draws": false,
-      "as_of": "Dec 31, 2026",
+      "as_of": "Jan 01, 2027",
       "rows": [
         {
           "rank": 1,
           "name": "Illinois",
           "record": "12-1",
-          "kpi": 961
+          "kpi": 960
         },
         {
           "rank": 2,
           "name": "Houston",
           "record": "13-1",
-          "kpi": 933
+          "kpi": 935
         },
         {
           "rank": 3,
+          "name": "LSU",
+          "record": "14-0",
+          "kpi": 881
+        },
+        {
+          "rank": 4,
           "name": "Indiana",
           "record": "14-0",
           "kpi": 880
         },
         {
-          "rank": 4,
-          "name": "LSU",
-          "record": "14-0",
-          "kpi": 876
-        },
-        {
           "rank": 5,
           "name": "UCLA",
           "record": "13-1",
-          "kpi": 865
+          "kpi": 864
         },
         {
           "rank": 6,
+          "name": "Kansas",
+          "record": "12-2",
+          "kpi": 860
+        },
+        {
+          "rank": 7,
           "name": "Texas",
           "record": "14-0",
           "kpi": 859
         },
         {
-          "rank": 7,
-          "name": "Kansas",
-          "record": "12-2",
-          "kpi": 858
-        },
-        {
           "rank": 8,
-          "name": "Vanderbilt",
-          "record": "14-0",
-          "kpi": 849
+          "name": "Arizona",
+          "record": "12-2",
+          "kpi": 853
         },
         {
           "rank": 9,
-          "name": "Arizona",
-          "record": "12-2",
-          "kpi": 847
+          "name": "Vanderbilt",
+          "record": "14-0",
+          "kpi": 845
         },
         {
           "rank": 10,
           "name": "Virginia",
           "record": "13-1",
-          "kpi": 839
+          "kpi": 837
         }
       ]
     },
@@ -73,66 +73,66 @@
       "key": "wcbD1",
       "sport": "Women's Basketball D1",
       "show_draws": false,
-      "as_of": "Dec 31, 2026",
+      "as_of": "Jan 01, 2027",
       "rows": [
         {
           "rank": 1,
           "name": "South Carolina",
-          "record": "16-0",
-          "kpi": 996
+          "record": "17-0",
+          "kpi": 1000
         },
         {
           "rank": 2,
           "name": "Michigan",
           "record": "13-0",
-          "kpi": 958
+          "kpi": 951
         },
         {
           "rank": 3,
           "name": "USC",
           "record": "14-1",
-          "kpi": 942
+          "kpi": 940
         },
         {
           "rank": 4,
           "name": "Texas",
-          "record": "16-0",
-          "kpi": 936
+          "record": "17-0",
+          "kpi": 937
         },
         {
           "rank": 5,
           "name": "LSU",
-          "record": "15-0",
-          "kpi": 918
+          "record": "16-0",
+          "kpi": 923
         },
         {
           "rank": 6,
           "name": "Connecticut",
-          "record": "10-5",
-          "kpi": 881
+          "record": "11-5",
+          "kpi": 889
         },
         {
           "rank": 7,
           "name": "Notre Dame",
-          "record": "12-2",
-          "kpi": 868
+          "record": "13-2",
+          "kpi": 871
         },
         {
           "rank": 8,
           "name": "Iowa",
           "record": "13-1",
-          "kpi": 862
+          "kpi": 857
         },
         {
           "rank": 9,
           "name": "UCLA",
           "record": "11-3",
-          "kpi": 835
+          "kpi": 838
         },
         {
           "rank": 10,
-          "name": "Ohio St",
-          "record": "12-2",
+          "name": "Virginia Tech",
+          "record": "16-0",
           "kpi": 825
         }
       ]
@@ -141,19 +141,19 @@
       "key": "mihD1",
       "sport": "Men's Ice Hockey D1",
       "show_draws": true,
-      "as_of": "Dec 31, 2026",
+      "as_of": "Jan 01, 2027",
       "rows": [
         {
           "rank": 1,
           "name": "Providence",
           "record": "14-0-2",
-          "kpi": 1000
+          "kpi": 999
         },
         {
           "rank": 2,
           "name": "Wisconsin",
           "record": "15-2-3",
-          "kpi": 971
+          "kpi": 977
         },
         {
           "rank": 3,
@@ -163,45 +163,45 @@
         },
         {
           "rank": 4,
-          "name": "Quinnipiac",
-          "record": "12-1-4",
-          "kpi": 911
+          "name": "Michigan",
+          "record": "13-0-4",
+          "kpi": 916
         },
         {
           "rank": 5,
-          "name": "Michigan",
-          "record": "13-0-4",
-          "kpi": 909
+          "name": "Quinnipiac",
+          "record": "12-1-4",
+          "kpi": 910
         },
         {
           "rank": 6,
           "name": "Minn Duluth",
           "record": "13-3-4",
-          "kpi": 892
+          "kpi": 888
         },
         {
           "rank": 7,
           "name": "Augustana SD",
           "record": "15-3-3",
-          "kpi": 852
+          "kpi": 849
         },
         {
           "rank": 8,
-          "name": "Omaha",
-          "record": "12-2-5",
-          "kpi": 831
+          "name": "North Dakota",
+          "record": "12-2-6",
+          "kpi": 827
         },
         {
           "rank": 9,
-          "name": "North Dakota",
-          "record": "12-2-6",
-          "kpi": 831
+          "name": "Omaha",
+          "record": "12-2-5",
+          "kpi": 827
         },
         {
           "rank": 10,
           "name": "Western Mich",
           "record": "11-2-6",
-          "kpi": 818
+          "kpi": 811
         }
       ]
     },
@@ -209,7 +209,7 @@
       "key": "wihD1",
       "sport": "Women's Ice Hockey D1",
       "show_draws": true,
-      "as_of": "Dec 31, 2026",
+      "as_of": "Jan 01, 2027",
       "rows": [
         {
           "rank": 1,
@@ -221,55 +221,191 @@
           "rank": 2,
           "name": "Ohio St",
           "record": "15-0-1",
-          "kpi": 958
+          "kpi": 959
         },
         {
           "rank": 3,
-          "name": "Clarkson",
-          "record": "17-0-3",
-          "kpi": 875
+          "name": "Minnesota",
+          "record": "16-0-4",
+          "kpi": 868
         },
         {
           "rank": 4,
-          "name": "Minnesota",
-          "record": "16-0-4",
-          "kpi": 866
+          "name": "Clarkson",
+          "record": "17-0-3",
+          "kpi": 865
         },
         {
           "rank": 5,
           "name": "Northeastern",
           "record": "15-2-2",
-          "kpi": 849
+          "kpi": 838
         },
         {
           "rank": 6,
           "name": "UConn",
           "record": "13-3-2",
-          "kpi": 832
+          "kpi": 821
         },
         {
           "rank": 7,
           "name": "Penn St",
           "record": "16-0-3",
-          "kpi": 804
+          "kpi": 797
         },
         {
           "rank": 8,
           "name": "Quinnipiac",
           "record": "12-1-5",
-          "kpi": 790
+          "kpi": 781
         },
         {
           "rank": 9,
           "name": "Princeton",
           "record": "11-0-5",
-          "kpi": 779
+          "kpi": 770
         },
         {
           "rank": 10,
           "name": "Minn Duluth",
           "record": "8-0-8",
-          "kpi": 728
+          "kpi": 732
+        }
+      ]
+    },
+    {
+      "key": "mtenD1",
+      "sport": "Men's Tennis D1",
+      "show_draws": false,
+      "as_of": "Jan 01, 2027",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Virginia",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 2,
+          "name": "Texas",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 3,
+          "name": "TCU",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 4,
+          "name": "Wake Forest",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 5,
+          "name": "Mississippi State",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 6,
+          "name": "Ohio State",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 7,
+          "name": "Arizona",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 8,
+          "name": "San Diego",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 9,
+          "name": "UCF",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 10,
+          "name": "Cornell",
+          "record": "0-0",
+          "kpi": 0
+        }
+      ]
+    },
+    {
+      "key": "wtenD1",
+      "sport": "Women's Tennis D1",
+      "show_draws": false,
+      "as_of": "Jan 01, 2027",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Texas A&M",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 2,
+          "name": "Ohio State",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 3,
+          "name": "Georgia",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 4,
+          "name": "Auburn",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 5,
+          "name": "North Carolina",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 6,
+          "name": "Oklahoma",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 7,
+          "name": "Virginia",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 8,
+          "name": "Pepperdine",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 9,
+          "name": "Michigan",
+          "record": "0-0",
+          "kpi": 0
+        },
+        {
+          "rank": 10,
+          "name": "LSU",
+          "record": "0-0",
+          "kpi": 0
         }
       ]
     }
