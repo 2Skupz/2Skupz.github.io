@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-31 06:28",
-  "games_counted": 240,
+  "generated": "2027-01-01 06:28",
+  "games_counted": 241,
   "conferences": {
     "AFC": {
       "teams": [
@@ -9,9 +9,9 @@
           "abbr": "BAL",
           "name": "Baltimore Ravens",
           "division": "North",
-          "record": "5-9-1",
-          "pf": 333,
-          "pa": 386
+          "record": "5-10-1",
+          "pf": 363,
+          "pa": 423
         },
         {
           "abbr": "BUF",
@@ -25,9 +25,9 @@
           "abbr": "CIN",
           "name": "Cincinnati Bengals",
           "division": "North",
-          "record": "10-5",
-          "pf": 418,
-          "pa": 339
+          "record": "11-5",
+          "pf": 455,
+          "pa": 369
         },
         {
           "abbr": "CLE",
@@ -146,8 +146,8 @@
           "ties": 0
         },
         "CIN": {
-          "wins": 10,
-          "losses": 5,
+          "wins": 11,
+          "losses": 4,
           "ties": 0
         },
         "CLE": {
@@ -156,8 +156,8 @@
           "ties": 0
         },
         "DEN": {
-          "wins": 12,
-          "losses": 3,
+          "wins": 11,
+          "losses": 4,
           "ties": 0
         },
         "HOU": {
@@ -234,7 +234,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "8-2",
               "applied": true,
               "winner": "BUF",
@@ -251,15 +251,15 @@
             {
               "step": "Strength of victory",
               "team1": "24-51",
-              "team2": "98-96-1",
+              "team2": "98-97-1",
               "applied": true,
               "winner": "BUF",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "114-110-1",
+              "team1": "115-126-1",
+              "team2": "114-111-1",
               "applied": true,
               "winner": "BUF",
               "available": true
@@ -277,8 +277,8 @@
           "steps": [
             {
               "step": "Head-to-head",
-              "team1": "0-1",
-              "team2": "1-0",
+              "team1": "0-2",
+              "team2": "2-0",
               "applied": true,
               "winner": "CIN",
               "available": true,
@@ -286,8 +286,8 @@
             },
             {
               "step": "Division record",
-              "team1": "1-2-1",
-              "team2": "2-2",
+              "team1": "1-3-1",
+              "team2": "3-2",
               "applied": true,
               "winner": "CIN",
               "available": true
@@ -302,8 +302,8 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
-              "team2": "7-3",
+              "team1": "3-7-1",
+              "team2": "8-3",
               "applied": true,
               "winner": "CIN",
               "available": true
@@ -311,15 +311,15 @@
             {
               "step": "Strength of victory",
               "team1": "24-51",
-              "team2": "52-96-2",
+              "team2": "57-107-3",
               "applied": true,
               "winner": "CIN",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "95-126-4",
+              "team1": "115-126-1",
+              "team2": "100-137-5",
               "applied": true,
               "winner": "BAL",
               "available": true
@@ -345,7 +345,7 @@
             },
             {
               "step": "Division record",
-              "team1": "1-2-1",
+              "team1": "1-3-1",
               "team2": "3-2",
               "applied": true,
               "winner": "CLE",
@@ -354,7 +354,7 @@
             },
             {
               "step": "Common games",
-              "team1": "2-6-1",
+              "team1": "2-7-1",
               "team2": "7-3",
               "applied": true,
               "winner": "CLE",
@@ -362,7 +362,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "5-5",
               "applied": true,
               "winner": "CLE",
@@ -371,15 +371,15 @@
             {
               "step": "Strength of victory",
               "team1": "24-51",
-              "team2": "51-67-2",
+              "team2": "52-68-2",
               "applied": true,
               "winner": "CLE",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "100-120-5",
+              "team1": "115-126-1",
+              "team2": "101-122-5",
               "applied": true,
               "winner": "BAL",
               "available": true
@@ -405,7 +405,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "7-3",
               "applied": true,
               "winner": "DEN",
@@ -430,7 +430,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
+              "team1": "115-126-1",
               "team2": "118-106-1",
               "applied": true,
               "winner": "DEN",
@@ -458,7 +458,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "5-6",
               "applied": true,
               "winner": "HOU",
@@ -466,7 +466,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "4-5-1",
+              "team1": "4-6-1",
               "team2": "4-7",
               "applied": true,
               "winner": "BAL",
@@ -475,17 +475,17 @@
             {
               "step": "Strength of victory",
               "team1": "24-51",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "HOU",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "104-117-4",
+              "team1": "115-126-1",
+              "team2": "105-118-4",
               "applied": true,
-              "winner": "HOU",
+              "winner": "BAL",
               "available": true
             }
           ],
@@ -510,7 +510,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "2-8",
               "applied": true,
               "winner": "BAL",
@@ -518,7 +518,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "2-3-1",
+              "team1": "2-4-1",
               "team2": "1-7",
               "applied": true,
               "winner": "BAL",
@@ -534,8 +534,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "97-124-4",
+              "team1": "115-126-1",
+              "team2": "98-125-4",
               "applied": true,
               "winner": "BAL",
               "available": true
@@ -562,7 +562,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "9-2",
               "applied": true,
               "winner": "JAX",
@@ -570,7 +570,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "4-3-1",
+              "team1": "4-4-1",
               "team2": "8-1",
               "applied": true,
               "winner": "JAX",
@@ -579,15 +579,15 @@
             {
               "step": "Strength of victory",
               "team1": "24-51",
-              "team2": "64-99-2",
+              "team2": "65-100-2",
               "applied": true,
               "winner": "JAX",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "101-121-3",
+              "team1": "115-126-1",
+              "team2": "102-122-3",
               "applied": true,
               "winner": "BAL",
               "available": true
@@ -613,7 +613,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "6-4",
               "applied": true,
               "winner": "KC",
@@ -622,7 +622,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "2-3",
+              "team1": "2-4",
               "team2": "3-2",
               "applied": true,
               "winner": "KC",
@@ -638,8 +638,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "112-113",
+              "team1": "115-126-1",
+              "team2": "113-113",
               "applied": true,
               "winner": "KC",
               "available": true
@@ -666,7 +666,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "3-7",
               "applied": true,
               "winner": "BAL",
@@ -683,15 +683,15 @@
             {
               "step": "Strength of victory",
               "team1": "24-51",
-              "team2": "12-32-1",
+              "team2": "12-33-1",
               "applied": true,
               "winner": "BAL",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "113-111-1",
+              "team1": "115-126-1",
+              "team2": "113-112-1",
               "applied": true,
               "winner": "LAC",
               "available": true
@@ -717,7 +717,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "5-6",
               "applied": true,
               "winner": "LV",
@@ -742,7 +742,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
+              "team1": "115-126-1",
               "team2": "113-112",
               "applied": true,
               "winner": "LV",
@@ -769,7 +769,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "1-9",
               "applied": true,
               "winner": "BAL",
@@ -778,7 +778,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "1-3",
+              "team1": "1-4",
               "team2": "0-4",
               "applied": true,
               "winner": "BAL",
@@ -794,8 +794,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "132-93",
+              "team1": "115-126-1",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -821,7 +821,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "8-2",
               "applied": true,
               "winner": "NE",
@@ -846,7 +846,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
+              "team1": "115-126-1",
               "team2": "129-95-1",
               "applied": true,
               "winner": "NE",
@@ -873,7 +873,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "5-6",
               "applied": true,
               "winner": "NYJ",
@@ -898,7 +898,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
+              "team1": "115-126-1",
               "team2": "108-117",
               "applied": true,
               "winner": "NYJ",
@@ -925,7 +925,7 @@
             },
             {
               "step": "Division record",
-              "team1": "1-2-1",
+              "team1": "1-3-1",
               "team2": "2-2-1",
               "applied": true,
               "winner": "PIT",
@@ -934,7 +934,7 @@
             },
             {
               "step": "Common games",
-              "team1": "3-7",
+              "team1": "3-8",
               "team2": "7-4",
               "applied": true,
               "winner": "PIT",
@@ -942,7 +942,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "5-4-1",
               "applied": true,
               "winner": "PIT",
@@ -951,15 +951,15 @@
             {
               "step": "Strength of victory",
               "team1": "24-51",
-              "team2": "54-66",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "109-115-1",
+              "team1": "115-126-1",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -986,7 +986,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "3-6-1",
+              "team1": "3-7-1",
               "team2": "2-8",
               "applied": true,
               "winner": "BAL",
@@ -994,7 +994,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "3-4",
+              "team1": "3-5",
               "team2": "2-6",
               "applied": true,
               "winner": "BAL",
@@ -1010,8 +1010,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "103-121-1",
-              "team2": "107-115-3",
+              "team1": "115-126-1",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "TEN",
               "available": true
@@ -1038,7 +1038,7 @@
             {
               "step": "Conference record",
               "team1": "8-2",
-              "team2": "7-3",
+              "team2": "8-3",
               "applied": true,
               "winner": "BUF",
               "available": true,
@@ -1047,23 +1047,23 @@
             {
               "step": "Common games (min 4)",
               "team1": "4-0",
-              "team2": "4-0",
+              "team2": "5-0",
               "applied": true,
               "winner": null,
               "available": true
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
-              "team2": "52-96-2",
+              "team1": "98-97-1",
+              "team2": "57-107-3",
               "applied": true,
               "winner": "BUF",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
-              "team2": "95-126-4",
+              "team1": "114-111-1",
+              "team2": "100-137-5",
               "applied": true,
               "winner": "BUF",
               "available": true
@@ -1106,16 +1106,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
-              "team2": "51-67-2",
+              "team1": "98-97-1",
+              "team2": "52-68-2",
               "applied": true,
               "winner": "BUF",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
-              "team2": "100-120-5",
+              "team1": "114-111-1",
+              "team2": "101-122-5",
               "applied": true,
               "winner": "BUF",
               "available": true
@@ -1158,7 +1158,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
+              "team1": "98-97-1",
               "team2": "74-91",
               "applied": true,
               "winner": "BUF",
@@ -1166,7 +1166,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
+              "team1": "114-111-1",
               "team2": "118-106-1",
               "applied": true,
               "winner": "DEN",
@@ -1210,16 +1210,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
-              "team2": "30-59-1",
+              "team1": "98-97-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "BUF",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
-              "team2": "104-117-4",
+              "team1": "114-111-1",
+              "team2": "105-118-4",
               "applied": true,
               "winner": "BUF",
               "available": true
@@ -1262,7 +1262,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
+              "team1": "98-97-1",
               "team2": "18-41-1",
               "applied": true,
               "winner": "BUF",
@@ -1270,8 +1270,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
-              "team2": "97-124-4",
+              "team1": "114-111-1",
+              "team2": "98-125-4",
               "applied": true,
               "winner": "BUF",
               "available": true
@@ -1314,16 +1314,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
-              "team2": "64-99-2",
+              "team1": "98-97-1",
+              "team2": "65-100-2",
               "applied": true,
               "winner": "BUF",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
-              "team2": "101-121-3",
+              "team1": "114-111-1",
+              "team2": "102-122-3",
               "applied": true,
               "winner": "BUF",
               "available": true
@@ -1366,7 +1366,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
+              "team1": "98-97-1",
               "team2": "60-90",
               "applied": true,
               "winner": "BUF",
@@ -1374,8 +1374,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
-              "team2": "112-113",
+              "team1": "114-111-1",
+              "team2": "113-113",
               "applied": true,
               "winner": "BUF",
               "available": true
@@ -1418,16 +1418,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
-              "team2": "12-32-1",
+              "team1": "98-97-1",
+              "team2": "12-33-1",
               "applied": true,
               "winner": "BUF",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
-              "team2": "113-111-1",
+              "team1": "114-111-1",
+              "team2": "113-112-1",
               "applied": true,
               "winner": "BUF",
               "available": true
@@ -1470,7 +1470,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
+              "team1": "98-97-1",
               "team2": "26-64",
               "applied": true,
               "winner": "BUF",
@@ -1478,7 +1478,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
+              "team1": "114-111-1",
               "team2": "113-112",
               "applied": true,
               "winner": "BUF",
@@ -1530,7 +1530,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
+              "team1": "98-97-1",
               "team2": "6-9",
               "applied": true,
               "winner": "BUF",
@@ -1538,8 +1538,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
-              "team2": "132-93",
+              "team1": "114-111-1",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -1590,15 +1590,15 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
+              "team1": "98-97-1",
               "team2": "60-59-1",
               "applied": true,
-              "winner": "BUF",
+              "winner": "NE",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
+              "team1": "114-111-1",
               "team2": "129-95-1",
               "applied": true,
               "winner": "NE",
@@ -1650,7 +1650,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
+              "team1": "98-97-1",
               "team2": "27-63",
               "applied": true,
               "winner": "BUF",
@@ -1658,7 +1658,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
+              "team1": "114-111-1",
               "team2": "108-117",
               "applied": true,
               "winner": "BUF",
@@ -1702,16 +1702,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
-              "team2": "54-66",
+              "team1": "98-97-1",
+              "team2": "55-66",
               "applied": true,
               "winner": "BUF",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
-              "team2": "109-115-1",
+              "team1": "114-111-1",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "BUF",
               "available": true
@@ -1754,7 +1754,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "98-96-1",
+              "team1": "98-97-1",
               "team2": "15-29-1",
               "applied": true,
               "winner": "BUF",
@@ -1762,8 +1762,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-110-1",
-              "team2": "107-115-3",
+              "team1": "114-111-1",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "BUF",
               "available": true
@@ -1790,15 +1790,15 @@
             },
             {
               "step": "Division record",
-              "team1": "2-2",
+              "team1": "3-2",
               "team2": "3-2",
               "applied": true,
-              "winner": "CLE",
+              "winner": null,
               "available": true
             },
             {
               "step": "Common games",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "7-4",
               "applied": true,
               "winner": "CIN",
@@ -1806,7 +1806,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "5-5",
               "applied": true,
               "winner": "CIN",
@@ -1814,16 +1814,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
-              "team2": "51-67-2",
+              "team1": "57-107-3",
+              "team2": "52-68-2",
               "applied": true,
               "winner": "CLE",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
-              "team2": "100-120-5",
+              "team1": "100-137-5",
+              "team2": "101-122-5",
               "applied": true,
               "winner": "CLE",
               "available": true
@@ -1849,11 +1849,12 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "7-3",
               "applied": true,
-              "winner": null,
-              "available": true
+              "winner": "CIN",
+              "available": true,
+              "decisive": true
             },
             {
               "step": "Common games (min 4)",
@@ -1861,12 +1862,11 @@
               "team2": "4-2",
               "applied": true,
               "winner": "DEN",
-              "available": true,
-              "decisive": true
+              "available": true
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
+              "team1": "57-107-3",
               "team2": "74-91",
               "applied": true,
               "winner": "DEN",
@@ -1874,16 +1874,16 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
+              "team1": "100-137-5",
               "team2": "118-106-1",
               "applied": true,
               "winner": "DEN",
               "available": true
             }
           ],
-          "winner": "DEN",
+          "winner": "CIN",
           "tie": false,
-          "decided_by": "Common games (min 4)"
+          "decided_by": "Conference record"
         },
         {
           "team1": "CIN",
@@ -1902,7 +1902,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "5-6",
               "applied": true,
               "winner": "CIN",
@@ -1910,7 +1910,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "4-4",
+              "team1": "5-4",
               "team2": "4-5",
               "applied": true,
               "winner": "CIN",
@@ -1918,16 +1918,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
-              "team2": "30-59-1",
+              "team1": "57-107-3",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "CIN",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
-              "team2": "104-117-4",
+              "team1": "100-137-5",
+              "team2": "105-118-4",
               "applied": true,
               "winner": "HOU",
               "available": true
@@ -1954,7 +1954,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "2-8",
               "applied": true,
               "winner": "CIN",
@@ -1962,7 +1962,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "6-3",
+              "team1": "7-3",
               "team2": "3-7",
               "applied": true,
               "winner": "CIN",
@@ -1970,7 +1970,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
+              "team1": "57-107-3",
               "team2": "18-41-1",
               "applied": true,
               "winner": "CIN",
@@ -1978,8 +1978,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
-              "team2": "97-124-4",
+              "team1": "100-137-5",
+              "team2": "98-125-4",
               "applied": true,
               "winner": "IND",
               "available": true
@@ -2006,7 +2006,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "9-2",
               "applied": true,
               "winner": "JAX",
@@ -2014,7 +2014,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "5-2",
+              "team1": "6-2",
               "team2": "7-1",
               "applied": true,
               "winner": "JAX",
@@ -2022,16 +2022,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
-              "team2": "64-99-2",
+              "team1": "57-107-3",
+              "team2": "65-100-2",
               "applied": true,
               "winner": "JAX",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
-              "team2": "101-121-3",
+              "team1": "100-137-5",
+              "team2": "102-122-3",
               "applied": true,
               "winner": "JAX",
               "available": true
@@ -2058,7 +2058,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "6-4",
               "applied": true,
               "winner": "CIN",
@@ -2074,7 +2074,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
+              "team1": "57-107-3",
               "team2": "60-90",
               "applied": true,
               "winner": "KC",
@@ -2082,8 +2082,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
-              "team2": "112-113",
+              "team1": "100-137-5",
+              "team2": "113-113",
               "applied": true,
               "winner": "KC",
               "available": true
@@ -2109,7 +2109,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "3-7",
               "applied": true,
               "winner": "CIN",
@@ -2118,7 +2118,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "5-0",
+              "team1": "6-0",
               "team2": "2-3",
               "applied": true,
               "winner": "CIN",
@@ -2126,16 +2126,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
-              "team2": "12-32-1",
+              "team1": "57-107-3",
+              "team2": "12-33-1",
               "applied": true,
               "winner": "CIN",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
-              "team2": "113-111-1",
+              "team1": "100-137-5",
+              "team2": "113-112-1",
               "applied": true,
               "winner": "LAC",
               "available": true
@@ -2161,7 +2161,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "5-6",
               "applied": true,
               "winner": "CIN",
@@ -2178,7 +2178,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
+              "team1": "57-107-3",
               "team2": "26-64",
               "applied": true,
               "winner": "CIN",
@@ -2186,7 +2186,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
+              "team1": "100-137-5",
               "team2": "113-112",
               "applied": true,
               "winner": "LV",
@@ -2214,7 +2214,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "1-9",
               "applied": true,
               "winner": "CIN",
@@ -2230,7 +2230,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
+              "team1": "57-107-3",
               "team2": "6-9",
               "applied": true,
               "winner": "MIA",
@@ -2238,8 +2238,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
-              "team2": "132-93",
+              "team1": "100-137-5",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -2265,7 +2265,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "8-2",
               "applied": true,
               "winner": "NE",
@@ -2282,7 +2282,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
+              "team1": "57-107-3",
               "team2": "60-59-1",
               "applied": true,
               "winner": "NE",
@@ -2290,7 +2290,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
+              "team1": "100-137-5",
               "team2": "129-95-1",
               "applied": true,
               "winner": "NE",
@@ -2317,7 +2317,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "5-6",
               "applied": true,
               "winner": "CIN",
@@ -2334,7 +2334,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
+              "team1": "57-107-3",
               "team2": "27-63",
               "applied": true,
               "winner": "CIN",
@@ -2342,7 +2342,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
+              "team1": "100-137-5",
               "team2": "108-117",
               "applied": true,
               "winner": "NYJ",
@@ -2369,24 +2369,24 @@
             },
             {
               "step": "Division record",
-              "team1": "2-2",
+              "team1": "3-2",
               "team2": "2-2-1",
-              "applied": true,
-              "winner": null,
-              "available": true
-            },
-            {
-              "step": "Common games",
-              "team1": "6-3",
-              "team2": "6-3-1",
               "applied": true,
               "winner": "CIN",
               "available": true,
               "decisive": true
             },
             {
-              "step": "Conference record",
+              "step": "Common games",
               "team1": "7-3",
+              "team2": "6-3-1",
+              "applied": true,
+              "winner": "CIN",
+              "available": true
+            },
+            {
+              "step": "Conference record",
+              "team1": "8-3",
               "team2": "5-4-1",
               "applied": true,
               "winner": "CIN",
@@ -2394,16 +2394,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
-              "team2": "54-66",
+              "team1": "57-107-3",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
-              "team2": "109-115-1",
+              "team1": "100-137-5",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -2411,7 +2411,7 @@
           ],
           "winner": "CIN",
           "tie": false,
-          "decided_by": "Common games"
+          "decided_by": "Division record"
         },
         {
           "team1": "CIN",
@@ -2430,7 +2430,7 @@
             },
             {
               "step": "Conference record",
-              "team1": "7-3",
+              "team1": "8-3",
               "team2": "2-8",
               "applied": true,
               "winner": "CIN",
@@ -2438,7 +2438,7 @@
             },
             {
               "step": "Common games (min 4)",
-              "team1": "3-3",
+              "team1": "4-3",
               "team2": "3-5",
               "applied": true,
               "winner": "CIN",
@@ -2446,7 +2446,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "52-96-2",
+              "team1": "57-107-3",
               "team2": "15-29-1",
               "applied": true,
               "winner": "CIN",
@@ -2454,8 +2454,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "95-126-4",
-              "team2": "107-115-3",
+              "team1": "100-137-5",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "TEN",
               "available": true
@@ -2498,7 +2498,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
+              "team1": "52-68-2",
               "team2": "74-91",
               "applied": true,
               "winner": "DEN",
@@ -2506,7 +2506,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
+              "team1": "101-122-5",
               "team2": "118-106-1",
               "applied": true,
               "winner": "DEN",
@@ -2550,16 +2550,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
-              "team2": "30-59-1",
+              "team1": "52-68-2",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "CLE",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
-              "team2": "104-117-4",
+              "team1": "101-122-5",
+              "team2": "105-118-4",
               "applied": true,
               "winner": "HOU",
               "available": true
@@ -2602,7 +2602,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
+              "team1": "52-68-2",
               "team2": "18-41-1",
               "applied": true,
               "winner": "CLE",
@@ -2610,8 +2610,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
-              "team2": "97-124-4",
+              "team1": "101-122-5",
+              "team2": "98-125-4",
               "applied": true,
               "winner": "CLE",
               "available": true
@@ -2654,18 +2654,18 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
-              "team2": "64-99-2",
+              "team1": "52-68-2",
+              "team2": "65-100-2",
               "applied": true,
               "winner": "CLE",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
-              "team2": "101-121-3",
+              "team1": "101-122-5",
+              "team2": "102-122-3",
               "applied": true,
-              "winner": null,
+              "winner": "JAX",
               "available": true
             }
           ],
@@ -2706,7 +2706,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
+              "team1": "52-68-2",
               "team2": "60-90",
               "applied": true,
               "winner": "CLE",
@@ -2714,8 +2714,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
-              "team2": "112-113",
+              "team1": "101-122-5",
+              "team2": "113-113",
               "applied": true,
               "winner": "KC",
               "available": true
@@ -2758,16 +2758,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
-              "team2": "12-32-1",
+              "team1": "52-68-2",
+              "team2": "12-33-1",
               "applied": true,
               "winner": "CLE",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
-              "team2": "113-111-1",
+              "team1": "101-122-5",
+              "team2": "113-112-1",
               "applied": true,
               "winner": "LAC",
               "available": true
@@ -2810,7 +2810,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
+              "team1": "52-68-2",
               "team2": "26-64",
               "applied": true,
               "winner": "CLE",
@@ -2818,7 +2818,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
+              "team1": "101-122-5",
               "team2": "113-112",
               "applied": true,
               "winner": "LV",
@@ -2862,7 +2862,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
+              "team1": "52-68-2",
               "team2": "6-9",
               "applied": true,
               "winner": "CLE",
@@ -2870,8 +2870,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
-              "team2": "132-93",
+              "team1": "101-122-5",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -2914,7 +2914,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
+              "team1": "52-68-2",
               "team2": "60-59-1",
               "applied": true,
               "winner": "NE",
@@ -2922,7 +2922,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
+              "team1": "101-122-5",
               "team2": "129-95-1",
               "applied": true,
               "winner": "NE",
@@ -2966,7 +2966,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
+              "team1": "52-68-2",
               "team2": "27-63",
               "applied": true,
               "winner": "CLE",
@@ -2974,7 +2974,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
+              "team1": "101-122-5",
               "team2": "108-117",
               "applied": true,
               "winner": "NYJ",
@@ -3026,16 +3026,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
-              "team2": "54-66",
+              "team1": "52-68-2",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
-              "team2": "109-115-1",
+              "team1": "101-122-5",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -3078,7 +3078,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "51-67-2",
+              "team1": "52-68-2",
               "team2": "15-29-1",
               "applied": true,
               "winner": "CLE",
@@ -3086,8 +3086,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "100-120-5",
-              "team2": "107-115-3",
+              "team1": "101-122-5",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "TEN",
               "available": true
@@ -3131,7 +3131,7 @@
             {
               "step": "Strength of victory",
               "team1": "74-91",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "DEN",
               "available": true
@@ -3139,7 +3139,7 @@
             {
               "step": "Strength of schedule",
               "team1": "118-106-1",
-              "team2": "104-117-4",
+              "team2": "105-118-4",
               "applied": true,
               "winner": "DEN",
               "available": true
@@ -3191,7 +3191,7 @@
             {
               "step": "Strength of schedule",
               "team1": "118-106-1",
-              "team2": "97-124-4",
+              "team2": "98-125-4",
               "applied": true,
               "winner": "DEN",
               "available": true
@@ -3235,7 +3235,7 @@
             {
               "step": "Strength of victory",
               "team1": "74-91",
-              "team2": "64-99-2",
+              "team2": "65-100-2",
               "applied": true,
               "winner": "DEN",
               "available": true
@@ -3243,7 +3243,7 @@
             {
               "step": "Strength of schedule",
               "team1": "118-106-1",
-              "team2": "101-121-3",
+              "team2": "102-122-3",
               "applied": true,
               "winner": "DEN",
               "available": true
@@ -3303,7 +3303,7 @@
             {
               "step": "Strength of schedule",
               "team1": "118-106-1",
-              "team2": "112-113",
+              "team2": "113-113",
               "applied": true,
               "winner": "DEN",
               "available": true
@@ -3355,7 +3355,7 @@
             {
               "step": "Strength of victory",
               "team1": "74-91",
-              "team2": "12-32-1",
+              "team2": "12-33-1",
               "applied": true,
               "winner": "DEN",
               "available": true
@@ -3363,7 +3363,7 @@
             {
               "step": "Strength of schedule",
               "team1": "118-106-1",
-              "team2": "113-111-1",
+              "team2": "113-112-1",
               "applied": true,
               "winner": "DEN",
               "available": true
@@ -3475,7 +3475,7 @@
             {
               "step": "Strength of schedule",
               "team1": "118-106-1",
-              "team2": "132-93",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -3623,7 +3623,7 @@
             {
               "step": "Strength of victory",
               "team1": "74-91",
-              "team2": "54-66",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -3631,7 +3631,7 @@
             {
               "step": "Strength of schedule",
               "team1": "118-106-1",
-              "team2": "109-115-1",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "DEN",
               "available": true
@@ -3683,7 +3683,7 @@
             {
               "step": "Strength of schedule",
               "team1": "118-106-1",
-              "team2": "107-115-3",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "DEN",
               "available": true
@@ -3734,7 +3734,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
+              "team1": "30-60-1",
               "team2": "18-41-1",
               "applied": true,
               "winner": "HOU",
@@ -3742,8 +3742,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "104-117-4",
-              "team2": "97-124-4",
+              "team1": "105-118-4",
+              "team2": "98-125-4",
               "applied": true,
               "winner": "HOU",
               "available": true
@@ -3794,16 +3794,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
-              "team2": "64-99-2",
+              "team1": "30-60-1",
+              "team2": "65-100-2",
               "applied": true,
               "winner": "JAX",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "104-117-4",
-              "team2": "101-121-3",
+              "team1": "105-118-4",
+              "team2": "102-122-3",
               "applied": true,
               "winner": "HOU",
               "available": true
@@ -3846,7 +3846,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
+              "team1": "30-60-1",
               "team2": "60-90",
               "applied": true,
               "winner": "KC",
@@ -3854,8 +3854,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "104-117-4",
-              "team2": "112-113",
+              "team1": "105-118-4",
+              "team2": "113-113",
               "applied": true,
               "winner": "KC",
               "available": true
@@ -3898,16 +3898,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
-              "team2": "12-32-1",
+              "team1": "30-60-1",
+              "team2": "12-33-1",
               "applied": true,
               "winner": "HOU",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "104-117-4",
-              "team2": "113-111-1",
+              "team1": "105-118-4",
+              "team2": "113-112-1",
               "applied": true,
               "winner": "LAC",
               "available": true
@@ -3950,7 +3950,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
+              "team1": "30-60-1",
               "team2": "26-64",
               "applied": true,
               "winner": "HOU",
@@ -3958,7 +3958,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "104-117-4",
+              "team1": "105-118-4",
               "team2": "113-112",
               "applied": true,
               "winner": "LV",
@@ -4002,7 +4002,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
+              "team1": "30-60-1",
               "team2": "6-9",
               "applied": true,
               "winner": "MIA",
@@ -4010,8 +4010,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "104-117-4",
-              "team2": "132-93",
+              "team1": "105-118-4",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -4054,7 +4054,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
+              "team1": "30-60-1",
               "team2": "60-59-1",
               "applied": true,
               "winner": "NE",
@@ -4062,7 +4062,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "104-117-4",
+              "team1": "105-118-4",
               "team2": "129-95-1",
               "applied": true,
               "winner": "NE",
@@ -4106,7 +4106,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
+              "team1": "30-60-1",
               "team2": "27-63",
               "applied": true,
               "winner": "HOU",
@@ -4114,7 +4114,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "104-117-4",
+              "team1": "105-118-4",
               "team2": "108-117",
               "applied": true,
               "winner": "NYJ",
@@ -4158,16 +4158,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
-              "team2": "54-66",
+              "team1": "30-60-1",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "104-117-4",
-              "team2": "109-115-1",
+              "team1": "105-118-4",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -4218,7 +4218,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
+              "team1": "30-60-1",
               "team2": "15-29-1",
               "applied": true,
               "winner": "TEN",
@@ -4226,8 +4226,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "104-117-4",
-              "team2": "107-115-3",
+              "team1": "105-118-4",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "TEN",
               "available": true
@@ -4279,15 +4279,15 @@
             {
               "step": "Strength of victory",
               "team1": "18-41-1",
-              "team2": "64-99-2",
+              "team2": "65-100-2",
               "applied": true,
               "winner": "JAX",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "97-124-4",
-              "team2": "101-121-3",
+              "team1": "98-125-4",
+              "team2": "102-122-3",
               "applied": true,
               "winner": "JAX",
               "available": true
@@ -4338,8 +4338,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "97-124-4",
-              "team2": "112-113",
+              "team1": "98-125-4",
+              "team2": "113-113",
               "applied": true,
               "winner": "KC",
               "available": true
@@ -4383,15 +4383,15 @@
             {
               "step": "Strength of victory",
               "team1": "18-41-1",
-              "team2": "12-32-1",
+              "team2": "12-33-1",
               "applied": true,
               "winner": "IND",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "97-124-4",
-              "team2": "113-111-1",
+              "team1": "98-125-4",
+              "team2": "113-112-1",
               "applied": true,
               "winner": "LAC",
               "available": true
@@ -4442,7 +4442,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "97-124-4",
+              "team1": "98-125-4",
               "team2": "113-112",
               "applied": true,
               "winner": "LV",
@@ -4494,8 +4494,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "97-124-4",
-              "team2": "132-93",
+              "team1": "98-125-4",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -4546,7 +4546,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "97-124-4",
+              "team1": "98-125-4",
               "team2": "129-95-1",
               "applied": true,
               "winner": "NE",
@@ -4598,7 +4598,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "97-124-4",
+              "team1": "98-125-4",
               "team2": "108-117",
               "applied": true,
               "winner": "NYJ",
@@ -4643,15 +4643,15 @@
             {
               "step": "Strength of victory",
               "team1": "18-41-1",
-              "team2": "54-66",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "97-124-4",
-              "team2": "109-115-1",
+              "team1": "98-125-4",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -4710,8 +4710,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "97-124-4",
-              "team2": "107-115-3",
+              "team1": "98-125-4",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "TEN",
               "available": true
@@ -4754,7 +4754,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "64-99-2",
+              "team1": "65-100-2",
               "team2": "60-90",
               "applied": true,
               "winner": "KC",
@@ -4762,8 +4762,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
-              "team2": "112-113",
+              "team1": "102-122-3",
+              "team2": "113-113",
               "applied": true,
               "winner": "KC",
               "available": true
@@ -4806,16 +4806,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "64-99-2",
-              "team2": "12-32-1",
+              "team1": "65-100-2",
+              "team2": "12-33-1",
               "applied": true,
               "winner": "JAX",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
-              "team2": "113-111-1",
+              "team1": "102-122-3",
+              "team2": "113-112-1",
               "applied": true,
               "winner": "LAC",
               "available": true
@@ -4858,7 +4858,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "64-99-2",
+              "team1": "65-100-2",
               "team2": "26-64",
               "applied": true,
               "winner": "JAX",
@@ -4866,7 +4866,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "102-122-3",
               "team2": "113-112",
               "applied": true,
               "winner": "LV",
@@ -4910,7 +4910,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "64-99-2",
+              "team1": "65-100-2",
               "team2": "6-9",
               "applied": true,
               "winner": "MIA",
@@ -4918,8 +4918,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
-              "team2": "132-93",
+              "team1": "102-122-3",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -4962,7 +4962,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "64-99-2",
+              "team1": "65-100-2",
               "team2": "60-59-1",
               "applied": true,
               "winner": "NE",
@@ -4970,7 +4970,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "102-122-3",
               "team2": "129-95-1",
               "applied": true,
               "winner": "NE",
@@ -5014,7 +5014,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "64-99-2",
+              "team1": "65-100-2",
               "team2": "27-63",
               "applied": true,
               "winner": "JAX",
@@ -5022,7 +5022,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "102-122-3",
               "team2": "108-117",
               "applied": true,
               "winner": "NYJ",
@@ -5066,16 +5066,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "64-99-2",
-              "team2": "54-66",
+              "team1": "65-100-2",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
-              "team2": "109-115-1",
+              "team1": "102-122-3",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -5126,7 +5126,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "64-99-2",
+              "team1": "65-100-2",
               "team2": "15-29-1",
               "applied": true,
               "winner": "JAX",
@@ -5134,8 +5134,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
-              "team2": "107-115-3",
+              "team1": "102-122-3",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "TEN",
               "available": true
@@ -5187,15 +5187,15 @@
             {
               "step": "Strength of victory",
               "team1": "60-90",
-              "team2": "12-32-1",
+              "team2": "12-33-1",
               "applied": true,
               "winner": "KC",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "112-113",
-              "team2": "113-111-1",
+              "team1": "113-113",
+              "team2": "113-112-1",
               "applied": true,
               "winner": "LAC",
               "available": true
@@ -5254,7 +5254,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "112-113",
+              "team1": "113-113",
               "team2": "113-112",
               "applied": true,
               "winner": "LV",
@@ -5306,8 +5306,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "112-113",
-              "team2": "132-93",
+              "team1": "113-113",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -5358,7 +5358,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "112-113",
+              "team1": "113-113",
               "team2": "129-95-1",
               "applied": true,
               "winner": "NE",
@@ -5410,7 +5410,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "112-113",
+              "team1": "113-113",
               "team2": "108-117",
               "applied": true,
               "winner": "KC",
@@ -5455,15 +5455,15 @@
             {
               "step": "Strength of victory",
               "team1": "60-90",
-              "team2": "54-66",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "112-113",
-              "team2": "109-115-1",
+              "team1": "113-113",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "KC",
               "available": true
@@ -5514,8 +5514,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "112-113",
-              "team2": "107-115-3",
+              "team1": "113-113",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "KC",
               "available": true
@@ -5566,7 +5566,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "12-32-1",
+              "team1": "12-33-1",
               "team2": "26-64",
               "applied": true,
               "winner": "LV",
@@ -5574,10 +5574,10 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "113-111-1",
+              "team1": "113-112-1",
               "team2": "113-112",
               "applied": true,
-              "winner": "LAC",
+              "winner": "LV",
               "available": true
             }
           ],
@@ -5618,7 +5618,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "12-32-1",
+              "team1": "12-33-1",
               "team2": "6-9",
               "applied": true,
               "winner": "MIA",
@@ -5626,8 +5626,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "113-111-1",
-              "team2": "132-93",
+              "team1": "113-112-1",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -5670,7 +5670,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "12-32-1",
+              "team1": "12-33-1",
               "team2": "60-59-1",
               "applied": true,
               "winner": "NE",
@@ -5678,7 +5678,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "113-111-1",
+              "team1": "113-112-1",
               "team2": "129-95-1",
               "applied": true,
               "winner": "NE",
@@ -5722,7 +5722,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "12-32-1",
+              "team1": "12-33-1",
               "team2": "27-63",
               "applied": true,
               "winner": "NYJ",
@@ -5730,7 +5730,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "113-111-1",
+              "team1": "113-112-1",
               "team2": "108-117",
               "applied": true,
               "winner": "LAC",
@@ -5774,16 +5774,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "12-32-1",
-              "team2": "54-66",
+              "team1": "12-33-1",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "113-111-1",
-              "team2": "109-115-1",
+              "team1": "113-112-1",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "LAC",
               "available": true
@@ -5826,7 +5826,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "12-32-1",
+              "team1": "12-33-1",
               "team2": "15-29-1",
               "applied": true,
               "winner": "TEN",
@@ -5834,8 +5834,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "113-111-1",
-              "team2": "107-115-3",
+              "team1": "113-112-1",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "LAC",
               "available": true
@@ -5887,7 +5887,7 @@
             {
               "step": "Strength of schedule",
               "team1": "113-112",
-              "team2": "132-93",
+              "team2": "133-93",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -6035,7 +6035,7 @@
             {
               "step": "Strength of victory",
               "team1": "26-64",
-              "team2": "54-66",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -6043,7 +6043,7 @@
             {
               "step": "Strength of schedule",
               "team1": "113-112",
-              "team2": "109-115-1",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "LV",
               "available": true
@@ -6095,7 +6095,7 @@
             {
               "step": "Strength of schedule",
               "team1": "113-112",
-              "team2": "107-115-3",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "LV",
               "available": true
@@ -6154,7 +6154,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "132-93",
+              "team1": "133-93",
               "team2": "129-95-1",
               "applied": true,
               "winner": "MIA",
@@ -6214,7 +6214,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "132-93",
+              "team1": "133-93",
               "team2": "108-117",
               "applied": true,
               "winner": "MIA",
@@ -6259,15 +6259,15 @@
             {
               "step": "Strength of victory",
               "team1": "6-9",
-              "team2": "54-66",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "132-93",
-              "team2": "109-115-1",
+              "team1": "133-93",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -6318,8 +6318,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "132-93",
-              "team2": "107-115-3",
+              "team1": "133-93",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "MIA",
               "available": true
@@ -6423,7 +6423,7 @@
             {
               "step": "Strength of victory",
               "team1": "60-59-1",
-              "team2": "54-66",
+              "team2": "55-66",
               "applied": true,
               "winner": "NE",
               "available": true
@@ -6431,7 +6431,7 @@
             {
               "step": "Strength of schedule",
               "team1": "129-95-1",
-              "team2": "109-115-1",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "NE",
               "available": true
@@ -6483,7 +6483,7 @@
             {
               "step": "Strength of schedule",
               "team1": "129-95-1",
-              "team2": "107-115-3",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "NE",
               "available": true
@@ -6527,7 +6527,7 @@
             {
               "step": "Strength of victory",
               "team1": "27-63",
-              "team2": "54-66",
+              "team2": "55-66",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -6535,7 +6535,7 @@
             {
               "step": "Strength of schedule",
               "team1": "108-117",
-              "team2": "109-115-1",
+              "team2": "111-116-1",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -6587,7 +6587,7 @@
             {
               "step": "Strength of schedule",
               "team1": "108-117",
-              "team2": "107-115-3",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "TEN",
               "available": true
@@ -6630,7 +6630,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "54-66",
+              "team1": "55-66",
               "team2": "15-29-1",
               "applied": true,
               "winner": "PIT",
@@ -6638,8 +6638,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "109-115-1",
-              "team2": "107-115-3",
+              "team1": "111-116-1",
+              "team2": "108-116-3",
               "applied": true,
               "winner": "PIT",
               "available": true
@@ -6907,7 +6907,7 @@
             {
               "step": "Strength of schedule",
               "team1": "120-103-2",
-              "team2": "129-93-3",
+              "team2": "130-94-3",
               "applied": true,
               "winner": "ATL",
               "available": true
@@ -6951,7 +6951,7 @@
             {
               "step": "Strength of victory",
               "team1": "20-40",
-              "team2": "59-74-2",
+              "team2": "60-75-2",
               "applied": true,
               "winner": "CAR",
               "available": true
@@ -6959,7 +6959,7 @@
             {
               "step": "Strength of schedule",
               "team1": "120-103-2",
-              "team2": "114-109-2",
+              "team2": "115-110-2",
               "applied": true,
               "winner": "ARI",
               "available": true
@@ -7063,7 +7063,7 @@
             {
               "step": "Strength of schedule",
               "team1": "120-103-2",
-              "team2": "101-121-3",
+              "team2": "101-122-3",
               "applied": true,
               "winner": "ARI",
               "available": true
@@ -7323,7 +7323,7 @@
             {
               "step": "Strength of victory",
               "team1": "20-40",
-              "team2": "31-42-2",
+              "team2": "31-43-2",
               "applied": true,
               "winner": "NO",
               "available": true
@@ -7331,7 +7331,7 @@
             {
               "step": "Strength of schedule",
               "team1": "120-103-2",
-              "team2": "119-103-3",
+              "team2": "120-104-3",
               "applied": true,
               "winner": "ARI",
               "available": true
@@ -7599,7 +7599,7 @@
             {
               "step": "Strength of victory",
               "team1": "20-40",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "TB",
               "available": true
@@ -7607,7 +7607,7 @@
             {
               "step": "Strength of schedule",
               "team1": "120-103-2",
-              "team2": "112-111-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "ARI",
               "available": true
@@ -7651,7 +7651,7 @@
             {
               "step": "Strength of victory",
               "team1": "20-40",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
@@ -7659,7 +7659,7 @@
             {
               "step": "Strength of schedule",
               "team1": "120-103-2",
-              "team2": "101-122-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "ARI",
               "available": true
@@ -7711,15 +7711,15 @@
             {
               "step": "Strength of victory",
               "team1": "33-26-1",
-              "team2": "59-74-2",
+              "team2": "60-75-2",
               "applied": true,
               "winner": "ATL",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
-              "team2": "114-109-2",
+              "team1": "130-94-3",
+              "team2": "115-110-2",
               "applied": true,
               "winner": "ATL",
               "available": true
@@ -7770,7 +7770,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
+              "team1": "130-94-3",
               "team2": "115-110",
               "applied": true,
               "winner": "ATL",
@@ -7822,8 +7822,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
-              "team2": "101-121-3",
+              "team1": "130-94-3",
+              "team2": "101-122-3",
               "applied": true,
               "winner": "ATL",
               "available": true
@@ -7874,7 +7874,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
+              "team1": "130-94-3",
               "team2": "107-117-1",
               "applied": true,
               "winner": "ATL",
@@ -7926,7 +7926,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
+              "team1": "130-94-3",
               "team2": "121-104",
               "applied": true,
               "winner": "ATL",
@@ -7978,7 +7978,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
+              "team1": "130-94-3",
               "team2": "119-104-2",
               "applied": true,
               "winner": "ATL",
@@ -8030,7 +8030,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
+              "team1": "130-94-3",
               "team2": "122-102-1",
               "applied": true,
               "winner": "ATL",
@@ -8083,15 +8083,15 @@
             {
               "step": "Strength of victory",
               "team1": "33-26-1",
-              "team2": "31-42-2",
+              "team2": "31-43-2",
               "applied": true,
               "winner": "ATL",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
-              "team2": "119-103-3",
+              "team1": "130-94-3",
+              "team2": "120-104-3",
               "applied": true,
               "winner": "ATL",
               "available": true
@@ -8142,7 +8142,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
+              "team1": "130-94-3",
               "team2": "107-116-2",
               "applied": true,
               "winner": "ATL",
@@ -8194,7 +8194,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
+              "team1": "130-94-3",
               "team2": "107-114-4",
               "applied": true,
               "winner": "ATL",
@@ -8246,7 +8246,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
+              "team1": "130-94-3",
               "team2": "116-107-2",
               "applied": true,
               "winner": "ATL",
@@ -8298,7 +8298,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
+              "team1": "130-94-3",
               "team2": "105-118-2",
               "applied": true,
               "winner": "ATL",
@@ -8351,15 +8351,15 @@
             {
               "step": "Strength of victory",
               "team1": "33-26-1",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "ATL",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
-              "team2": "112-111-2",
+              "team1": "130-94-3",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "ATL",
               "available": true
@@ -8403,15 +8403,15 @@
             {
               "step": "Strength of victory",
               "team1": "33-26-1",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "ATL",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "129-93-3",
-              "team2": "101-122-2",
+              "team1": "130-94-3",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "ATL",
               "available": true
@@ -8454,7 +8454,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
+              "team1": "60-75-2",
               "team2": "84-96",
               "applied": true,
               "winner": "CHI",
@@ -8462,10 +8462,10 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
+              "team1": "115-110-2",
               "team2": "115-110",
               "applied": true,
-              "winner": null,
+              "winner": "CHI",
               "available": true
             }
           ],
@@ -8506,7 +8506,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
+              "team1": "60-75-2",
               "team2": "24-50-1",
               "applied": true,
               "winner": "CAR",
@@ -8514,8 +8514,8 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
-              "team2": "101-121-3",
+              "team1": "115-110-2",
+              "team2": "101-122-3",
               "applied": true,
               "winner": "CAR",
               "available": true
@@ -8558,7 +8558,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
+              "team1": "60-75-2",
               "team2": "73-106-1",
               "applied": true,
               "winner": "CAR",
@@ -8566,7 +8566,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
+              "team1": "115-110-2",
               "team2": "107-117-1",
               "applied": true,
               "winner": "CAR",
@@ -8610,7 +8610,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
+              "team1": "60-75-2",
               "team2": "52-68",
               "applied": true,
               "winner": "CAR",
@@ -8618,7 +8618,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
+              "team1": "115-110-2",
               "team2": "121-104",
               "applied": true,
               "winner": "GB",
@@ -8661,7 +8661,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
+              "team1": "60-75-2",
               "team2": "45-73-2",
               "applied": true,
               "winner": "CAR",
@@ -8670,7 +8670,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
+              "team1": "115-110-2",
               "team2": "119-104-2",
               "applied": true,
               "winner": "LAR",
@@ -8714,7 +8714,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
+              "team1": "60-75-2",
               "team2": "65-85",
               "applied": true,
               "winner": "CAR",
@@ -8722,7 +8722,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
+              "team1": "115-110-2",
               "team2": "122-102-1",
               "applied": true,
               "winner": "MIN",
@@ -8774,16 +8774,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
-              "team2": "31-42-2",
+              "team1": "60-75-2",
+              "team2": "31-43-2",
               "applied": true,
               "winner": "CAR",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
-              "team2": "119-103-3",
+              "team1": "115-110-2",
+              "team2": "120-104-3",
               "applied": true,
               "winner": "NO",
               "available": true
@@ -8826,7 +8826,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
+              "team1": "60-75-2",
               "team2": "45-75",
               "applied": true,
               "winner": "CAR",
@@ -8834,7 +8834,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
+              "team1": "115-110-2",
               "team2": "107-116-2",
               "applied": true,
               "winner": "CAR",
@@ -8878,7 +8878,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
+              "team1": "60-75-2",
               "team2": "23-35-2",
               "applied": true,
               "winner": "CAR",
@@ -8886,7 +8886,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
+              "team1": "115-110-2",
               "team2": "107-114-4",
               "applied": true,
               "winner": "CAR",
@@ -8929,7 +8929,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
+              "team1": "60-75-2",
               "team2": "60-89-1",
               "applied": true,
               "winner": "CAR",
@@ -8938,7 +8938,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
+              "team1": "115-110-2",
               "team2": "116-107-2",
               "applied": true,
               "winner": "SEA",
@@ -8982,7 +8982,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
+              "team1": "60-75-2",
               "team2": "91-102-2",
               "applied": true,
               "winner": "SF",
@@ -8990,7 +8990,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
+              "team1": "115-110-2",
               "team2": "105-118-2",
               "applied": true,
               "winner": "CAR",
@@ -9042,16 +9042,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
-              "team2": "30-59-1",
+              "team1": "60-75-2",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "CAR",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
-              "team2": "112-111-2",
+              "team1": "115-110-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "CAR",
               "available": true
@@ -9094,16 +9094,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "59-74-2",
-              "team2": "52-52-1",
+              "team1": "60-75-2",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "114-109-2",
-              "team2": "101-122-2",
+              "team1": "115-110-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "CAR",
               "available": true
@@ -9155,7 +9155,7 @@
             {
               "step": "Strength of schedule",
               "team1": "115-110",
-              "team2": "101-121-3",
+              "team2": "101-122-3",
               "applied": true,
               "winner": "CHI",
               "available": true
@@ -9431,7 +9431,7 @@
             {
               "step": "Strength of victory",
               "team1": "84-96",
-              "team2": "31-42-2",
+              "team2": "31-43-2",
               "applied": true,
               "winner": "CHI",
               "available": true
@@ -9439,7 +9439,7 @@
             {
               "step": "Strength of schedule",
               "team1": "115-110",
-              "team2": "119-103-3",
+              "team2": "120-104-3",
               "applied": true,
               "winner": "NO",
               "available": true
@@ -9691,7 +9691,7 @@
             {
               "step": "Strength of victory",
               "team1": "84-96",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "CHI",
               "available": true
@@ -9699,7 +9699,7 @@
             {
               "step": "Strength of schedule",
               "team1": "115-110",
-              "team2": "112-111-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "CHI",
               "available": true
@@ -9743,7 +9743,7 @@
             {
               "step": "Strength of victory",
               "team1": "84-96",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
@@ -9751,7 +9751,7 @@
             {
               "step": "Strength of schedule",
               "team1": "115-110",
-              "team2": "101-122-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "CHI",
               "available": true
@@ -9802,7 +9802,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "101-122-3",
               "team2": "107-117-1",
               "applied": true,
               "winner": "DET",
@@ -9854,7 +9854,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "101-122-3",
               "team2": "121-104",
               "applied": true,
               "winner": "GB",
@@ -9906,7 +9906,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "101-122-3",
               "team2": "119-104-2",
               "applied": true,
               "winner": "LAR",
@@ -9958,7 +9958,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "101-122-3",
               "team2": "122-102-1",
               "applied": true,
               "winner": "MIN",
@@ -10003,15 +10003,15 @@
             {
               "step": "Strength of victory",
               "team1": "24-50-1",
-              "team2": "31-42-2",
+              "team2": "31-43-2",
               "applied": true,
               "winner": "NO",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
-              "team2": "119-103-3",
+              "team1": "101-122-3",
+              "team2": "120-104-3",
               "applied": true,
               "winner": "NO",
               "available": true
@@ -10070,7 +10070,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "101-122-3",
               "team2": "107-116-2",
               "applied": true,
               "winner": "NYG",
@@ -10130,7 +10130,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "101-122-3",
               "team2": "107-114-4",
               "applied": true,
               "winner": "PHI",
@@ -10182,7 +10182,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "101-122-3",
               "team2": "116-107-2",
               "applied": true,
               "winner": "SEA",
@@ -10234,7 +10234,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
+              "team1": "101-122-3",
               "team2": "105-118-2",
               "applied": true,
               "winner": "SF",
@@ -10279,15 +10279,15 @@
             {
               "step": "Strength of victory",
               "team1": "24-50-1",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "TB",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
-              "team2": "112-111-2",
+              "team1": "101-122-3",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "TB",
               "available": true
@@ -10339,17 +10339,17 @@
             {
               "step": "Strength of victory",
               "team1": "24-50-1",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "101-121-3",
-              "team2": "101-122-2",
+              "team1": "101-122-3",
+              "team2": "102-122-2",
               "applied": true,
-              "winner": "DAL",
+              "winner": "WAS",
               "available": true
             }
           ],
@@ -10563,7 +10563,7 @@
             {
               "step": "Strength of victory",
               "team1": "73-106-1",
-              "team2": "31-42-2",
+              "team2": "31-43-2",
               "applied": true,
               "winner": "NO",
               "available": true
@@ -10571,7 +10571,7 @@
             {
               "step": "Strength of schedule",
               "team1": "107-117-1",
-              "team2": "119-103-3",
+              "team2": "120-104-3",
               "applied": true,
               "winner": "NO",
               "available": true
@@ -10823,7 +10823,7 @@
             {
               "step": "Strength of victory",
               "team1": "73-106-1",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "DET",
               "available": true
@@ -10831,7 +10831,7 @@
             {
               "step": "Strength of schedule",
               "team1": "107-117-1",
-              "team2": "112-111-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "TB",
               "available": true
@@ -10875,7 +10875,7 @@
             {
               "step": "Strength of victory",
               "team1": "73-106-1",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
@@ -10883,7 +10883,7 @@
             {
               "step": "Strength of schedule",
               "team1": "107-117-1",
-              "team2": "101-122-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "DET",
               "available": true
@@ -11039,7 +11039,7 @@
             {
               "step": "Strength of victory",
               "team1": "52-68",
-              "team2": "31-42-2",
+              "team2": "31-43-2",
               "applied": true,
               "winner": "GB",
               "available": true
@@ -11047,7 +11047,7 @@
             {
               "step": "Strength of schedule",
               "team1": "121-104",
-              "team2": "119-103-3",
+              "team2": "120-104-3",
               "applied": true,
               "winner": "GB",
               "available": true
@@ -11299,7 +11299,7 @@
             {
               "step": "Strength of victory",
               "team1": "52-68",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "GB",
               "available": true
@@ -11307,7 +11307,7 @@
             {
               "step": "Strength of schedule",
               "team1": "121-104",
-              "team2": "112-111-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "GB",
               "available": true
@@ -11351,7 +11351,7 @@
             {
               "step": "Strength of victory",
               "team1": "52-68",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
@@ -11359,7 +11359,7 @@
             {
               "step": "Strength of schedule",
               "team1": "121-104",
-              "team2": "101-122-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "GB",
               "available": true
@@ -11455,7 +11455,7 @@
             {
               "step": "Strength of victory",
               "team1": "45-73-2",
-              "team2": "31-42-2",
+              "team2": "31-43-2",
               "applied": true,
               "winner": "NO",
               "available": true
@@ -11463,7 +11463,7 @@
             {
               "step": "Strength of schedule",
               "team1": "119-104-2",
-              "team2": "119-103-3",
+              "team2": "120-104-3",
               "applied": true,
               "winner": "NO",
               "available": true
@@ -11731,7 +11731,7 @@
             {
               "step": "Strength of victory",
               "team1": "45-73-2",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "LAR",
               "available": true
@@ -11739,7 +11739,7 @@
             {
               "step": "Strength of schedule",
               "team1": "119-104-2",
-              "team2": "112-111-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "LAR",
               "available": true
@@ -11783,7 +11783,7 @@
             {
               "step": "Strength of victory",
               "team1": "45-73-2",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
@@ -11791,7 +11791,7 @@
             {
               "step": "Strength of schedule",
               "team1": "119-104-2",
-              "team2": "101-122-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "LAR",
               "available": true
@@ -11835,7 +11835,7 @@
             {
               "step": "Strength of victory",
               "team1": "65-85",
-              "team2": "31-42-2",
+              "team2": "31-43-2",
               "applied": true,
               "winner": "MIN",
               "available": true
@@ -11843,7 +11843,7 @@
             {
               "step": "Strength of schedule",
               "team1": "122-102-1",
-              "team2": "119-103-3",
+              "team2": "120-104-3",
               "applied": true,
               "winner": "MIN",
               "available": true
@@ -12095,7 +12095,7 @@
             {
               "step": "Strength of victory",
               "team1": "65-85",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "MIN",
               "available": true
@@ -12103,7 +12103,7 @@
             {
               "step": "Strength of schedule",
               "team1": "122-102-1",
-              "team2": "112-111-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "MIN",
               "available": true
@@ -12147,7 +12147,7 @@
             {
               "step": "Strength of victory",
               "team1": "65-85",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
@@ -12155,7 +12155,7 @@
             {
               "step": "Strength of schedule",
               "team1": "122-102-1",
-              "team2": "101-122-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "MIN",
               "available": true
@@ -12198,7 +12198,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "31-42-2",
+              "team1": "31-43-2",
               "team2": "45-75",
               "applied": true,
               "winner": "NO",
@@ -12206,7 +12206,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "119-103-3",
+              "team1": "120-104-3",
               "team2": "107-116-2",
               "applied": true,
               "winner": "NO",
@@ -12250,7 +12250,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "31-42-2",
+              "team1": "31-43-2",
               "team2": "23-35-2",
               "applied": true,
               "winner": "NO",
@@ -12258,7 +12258,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "119-103-3",
+              "team1": "120-104-3",
               "team2": "107-114-4",
               "applied": true,
               "winner": "NO",
@@ -12302,7 +12302,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "31-42-2",
+              "team1": "31-43-2",
               "team2": "60-89-1",
               "applied": true,
               "winner": "NO",
@@ -12310,7 +12310,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "119-103-3",
+              "team1": "120-104-3",
               "team2": "116-107-2",
               "applied": true,
               "winner": "NO",
@@ -12354,7 +12354,7 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "31-42-2",
+              "team1": "31-43-2",
               "team2": "91-102-2",
               "applied": true,
               "winner": "SF",
@@ -12362,7 +12362,7 @@
             },
             {
               "step": "Strength of schedule",
-              "team1": "119-103-3",
+              "team1": "120-104-3",
               "team2": "105-118-2",
               "applied": true,
               "winner": "NO",
@@ -12414,16 +12414,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "31-42-2",
-              "team2": "30-59-1",
+              "team1": "31-43-2",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "NO",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "119-103-3",
-              "team2": "112-111-2",
+              "team1": "120-104-3",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "NO",
               "available": true
@@ -12466,16 +12466,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "31-42-2",
-              "team2": "52-52-1",
+              "team1": "31-43-2",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "119-103-3",
-              "team2": "101-122-2",
+              "team1": "120-104-3",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "NO",
               "available": true
@@ -12683,7 +12683,7 @@
             {
               "step": "Strength of victory",
               "team1": "45-75",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "NYG",
               "available": true
@@ -12691,7 +12691,7 @@
             {
               "step": "Strength of schedule",
               "team1": "107-116-2",
-              "team2": "112-111-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "TB",
               "available": true
@@ -12743,7 +12743,7 @@
             {
               "step": "Strength of victory",
               "team1": "45-75",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
@@ -12751,7 +12751,7 @@
             {
               "step": "Strength of schedule",
               "team1": "107-116-2",
-              "team2": "101-122-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "NYG",
               "available": true
@@ -12899,7 +12899,7 @@
             {
               "step": "Strength of victory",
               "team1": "23-35-2",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "PHI",
               "available": true
@@ -12907,7 +12907,7 @@
             {
               "step": "Strength of schedule",
               "team1": "107-114-4",
-              "team2": "112-111-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "TB",
               "available": true
@@ -12959,7 +12959,7 @@
             {
               "step": "Strength of victory",
               "team1": "23-35-2",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
@@ -12967,7 +12967,7 @@
             {
               "step": "Strength of schedule",
               "team1": "107-114-4",
-              "team2": "101-122-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "PHI",
               "available": true
@@ -13071,7 +13071,7 @@
             {
               "step": "Strength of victory",
               "team1": "60-89-1",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "SEA",
               "available": true
@@ -13079,7 +13079,7 @@
             {
               "step": "Strength of schedule",
               "team1": "116-107-2",
-              "team2": "112-111-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "SEA",
               "available": true
@@ -13123,7 +13123,7 @@
             {
               "step": "Strength of victory",
               "team1": "60-89-1",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
@@ -13131,7 +13131,7 @@
             {
               "step": "Strength of schedule",
               "team1": "116-107-2",
-              "team2": "101-122-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "SEA",
               "available": true
@@ -13175,7 +13175,7 @@
             {
               "step": "Strength of victory",
               "team1": "91-102-2",
-              "team2": "30-59-1",
+              "team2": "30-60-1",
               "applied": true,
               "winner": "SF",
               "available": true
@@ -13183,7 +13183,7 @@
             {
               "step": "Strength of schedule",
               "team1": "105-118-2",
-              "team2": "112-111-2",
+              "team2": "113-112-2",
               "applied": true,
               "winner": "TB",
               "available": true
@@ -13227,7 +13227,7 @@
             {
               "step": "Strength of victory",
               "team1": "91-102-2",
-              "team2": "52-52-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
@@ -13235,7 +13235,7 @@
             {
               "step": "Strength of schedule",
               "team1": "105-118-2",
-              "team2": "101-122-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "SF",
               "available": true
@@ -13278,16 +13278,16 @@
             },
             {
               "step": "Strength of victory",
-              "team1": "30-59-1",
-              "team2": "52-52-1",
+              "team1": "30-60-1",
+              "team2": "53-52-1",
               "applied": true,
               "winner": "WAS",
               "available": true
             },
             {
               "step": "Strength of schedule",
-              "team1": "112-111-2",
-              "team2": "101-122-2",
+              "team1": "113-112-2",
+              "team2": "102-122-2",
               "applied": true,
               "winner": "TB",
               "available": true

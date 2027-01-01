@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "generated": "2026-12-31 06:28",
-  "games_counted": 240,
+  "generated": "2027-01-01 06:28",
+  "games_counted": 241,
   "AFC": {
     "has_ties": false,
     "divisions": {
@@ -10,10 +10,10 @@
           "abbr": "DEN",
           "name": "Denver Broncos",
           "division": "West",
-          "tb_w": 12,
+          "tb_w": 11,
           "tb_t": 0,
-          "tb_l": 3,
-          "tb_pct": ".800",
+          "tb_l": 4,
+          "tb_pct": ".733",
           "rank": 1,
           "in_wc": false
         },
@@ -56,10 +56,10 @@
           "abbr": "CIN",
           "name": "Cincinnati Bengals",
           "division": "North",
-          "tb_w": 10,
+          "tb_w": 11,
           "tb_t": 0,
-          "tb_l": 5,
-          "tb_pct": ".667",
+          "tb_l": 4,
+          "tb_pct": ".733",
           "rank": 1,
           "in_wc": false
         },
@@ -214,24 +214,26 @@
         "tie_number": 1
       },
       {
-        "abbr": "DEN",
-        "name": "Denver Broncos",
-        "division": "West",
-        "tb_w": 12,
-        "tb_t": 0,
-        "tb_l": 3,
-        "tb_pct": ".800",
-        "rank": 3
-      },
-      {
         "abbr": "CIN",
         "name": "Cincinnati Bengals",
         "division": "North",
-        "tb_w": 10,
+        "tb_w": 11,
         "tb_t": 0,
-        "tb_l": 5,
-        "tb_pct": ".667",
-        "rank": 4
+        "tb_l": 4,
+        "tb_pct": ".733",
+        "rank": 3,
+        "tie_number": 2
+      },
+      {
+        "abbr": "DEN",
+        "name": "Denver Broncos",
+        "division": "West",
+        "tb_w": 11,
+        "tb_t": 0,
+        "tb_l": 4,
+        "tb_pct": ".733",
+        "rank": 4,
+        "tie_number": 2
       }
     ],
     "wildcard": [
@@ -289,7 +291,7 @@
         "tb_pct": ".467",
         "wc_rank": 5,
         "in_wc": false,
-        "tie_number": 2
+        "tie_number": 3
       },
       {
         "abbr": "NYJ",
@@ -301,7 +303,7 @@
         "tb_pct": ".467",
         "wc_rank": 6,
         "in_wc": false,
-        "tie_number": 2
+        "tie_number": 3
       },
       {
         "abbr": "HOU",
@@ -313,7 +315,7 @@
         "tb_pct": ".333",
         "wc_rank": 7,
         "in_wc": false,
-        "tie_number": 3
+        "tie_number": 4
       },
       {
         "abbr": "LAC",
@@ -325,7 +327,7 @@
         "tb_pct": ".333",
         "wc_rank": 8,
         "in_wc": false,
-        "tie_number": 3
+        "tie_number": 4
       },
       {
         "abbr": "BAL",
@@ -387,6 +389,18 @@
       },
       {
         "teams": [
+          "CIN",
+          "DEN"
+        ],
+        "record": "11-4",
+        "steps": [
+          "CIN over DEN on conference record (8-3 vs. 7-3)"
+        ],
+        "number": 2,
+        "label": "AFC Division Leaders"
+      },
+      {
+        "teams": [
           "LV",
           "NYJ"
         ],
@@ -394,7 +408,7 @@
         "steps": [
           "LV over NYJ on head-to-head (1-0)"
         ],
-        "number": 2,
+        "number": 3,
         "label": "AFC Wild Card"
       },
       {
@@ -406,7 +420,7 @@
         "steps": [
           "HOU over LAC on head-to-head (1-0)"
         ],
-        "number": 3,
+        "number": 4,
         "label": "AFC Wild Card"
       }
     ],
@@ -435,8 +449,8 @@
         {
           "teams": [
             {
-              "abbr": "DEN",
-              "name": "Denver Broncos",
+              "abbr": "CIN",
+              "name": "Cincinnati Bengals",
               "seed": 3
             },
             {
@@ -446,17 +460,17 @@
             }
           ],
           "winner": {
-            "abbr": "DEN",
-            "name": "Denver Broncos",
+            "abbr": "CIN",
+            "name": "Cincinnati Bengals",
             "seed": 3
           },
-          "note": "DEN over KC on division record (4-1 vs. 3-1)"
+          "note": "CIN over KC on head-to-head (1-0)"
         },
         {
           "teams": [
             {
-              "abbr": "CIN",
-              "name": "Cincinnati Bengals",
+              "abbr": "DEN",
+              "name": "Denver Broncos",
               "seed": 4
             },
             {
@@ -470,7 +484,7 @@
             "name": "Buffalo Bills",
             "seed": 5
           },
-          "note": "BUF over CIN on conference record (8-2 vs. 7-3)"
+          "note": "BUF over DEN on head-to-head (1-0)"
         }
       ],
       "divisional": [
@@ -502,8 +516,8 @@
               "seed": 2
             },
             {
-              "abbr": "DEN",
-              "name": "Denver Broncos",
+              "abbr": "CIN",
+              "name": "Cincinnati Bengals",
               "seed": 3
             }
           ],
@@ -512,7 +526,7 @@
             "name": "New England Patriots",
             "seed": 2
           },
-          "note": "NE over DEN on conference record (8-2 vs. 7-3)"
+          "note": "NE over CIN on conference record (8-2 vs. 8-3)"
         }
       ],
       "championship": [
